@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "refresh_interval_days": 90,
+  "refresh_note": "Negyedévente frissítendő: a sources[].url oldalakat újra kell nézni, a bands és a cakes.json market_prices értékeit új date mezővel felülírni.",
+  "sources": [
+    {
+      "id": "zila",
+      "name": "Zila Kávéház – tortaárlista",
+      "url": "https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+      "type": "cukraszda",
+      "city": "Budapest",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "sommer",
+      "name": "Sommer Cukrászda – torták",
+      "url": "https://sommer-cukraszda.hu/termekek/tortak/",
+      "type": "cukraszda",
+      "city": "Budapest / Pest megye",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "formatorta",
+      "name": "Ági varázsa cukrászműhely – egyedi torta árak (szeletár + díszítési felárak)",
+      "url": "https://forma-torta.hu/egyedi-torta",
+      "type": "egyedi_tortas",
+      "city": "Országos",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "arlexikon",
+      "name": "Árlexikon – Mennyibe kerül egy születésnapi torta?",
+      "url": "https://arlexikon.hu/mennyibe-kerul-egy-szuletesnapi-torta-rendelesre/",
+      "type": "osszesites",
+      "city": "Országos",
+      "accessed": "2026-12-13",
+      "published": "2025-10-20"
+    },
+    {
+      "id": "aria",
+      "name": "Aria Hotel Budapest – tortabrossúra 2025",
+      "url": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf",
+      "type": "premium_hotel",
+      "city": "Budapest",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "penzcentrum",
+      "name": "Pénzcentrum – Ország Tortája szeletárak 2025",
+      "url": "https://www.penzcentrum.hu/otthon/20250817/itt-a-friss-arlista-ennyibe-kerulhet-az-orszag-tortaja-2025-ben-szeletenkent-a-magyar-cukraszdakban-1183837",
+      "type": "osszesites",
+      "city": "Országos",
+      "accessed": "2026-12-13",
+      "published": "2025-08-17"
+    },
+    {
+      "id": "nyugatifeny",
+      "name": "Nyugati Fény – alapanyagárak az árrésstop kivezetése után (Privátbankár/Roksh adatok)",
+      "url": "https://nyugatifeny.hu/2026/12/09/brutalis-igy-valtoztak-az-arak-miutan-kivezette-a-kormany-az-arresstopot",
+      "type": "alapanyag_ar",
+      "city": "Országos",
+      "accessed": "2026-12-13",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "egrielet_ksh",
+      "name": "Egri Élet – KSH átlagárak 2026. január (liszt, cukor, olaj, tojás)",
+      "url": "https://egrielet.hu/2026/03/01/ennyibe-kerulhet-a-liszt-a-cukor-az-etolaj-es-a-tojas-marciustol/",
+      "type": "alapanyag_ar",
+      "city": "Országos",
+      "accessed": "2026-12-13",
+      "published": "2026-03-01"
+    }
+  ],
+  "segments": [
+    {
+      "id": "cukraszda_klasszikus",
+      "name": "Cukrászda – klasszikus torta (egyszerű díszítés)"
+    },
+    {
+      "id": "cukraszda_egyedi",
+      "name": "Cukrászda / tortaműhely – egyedi díszített torta"
+    },
+    {
+      "id": "hazi_tortas",
+      "name": "Házi / otthoni tortakészítő (kisvállalkozó, őstermelő)"
+    },
+    {
+      "id": "premium",
+      "name": "Prémium (szálloda, francia mousse, esküvői)"
+    }
+  ],
+  "bands": [
+    {
+      "segment": "cukraszda_klasszikus",
+      "slices": 8,
+      "min_huf": 7400,
+      "typical_huf": 9200,
+      "max_huf": 10300,
+      "source_ids": [
+        "zila",
+        "sommer",
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Zila 10 szelet 8 300–11 900 Ft arányosítva; Sommer 18 cm/8 szelet 9 190 Ft"
+    },
+    {
+      "segment": "cukraszda_klasszikus",
+      "slices": 12,
+      "min_huf": 11000,
+      "typical_huf": 12800,
+      "max_huf": 15000,
+      "source_ids": [
+        "zila",
+        "sommer",
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Sommer 20 cm/12 szelet 12 190 Ft; Zila ~830–1 190 Ft/szelet"
+    },
+    {
+      "segment": "cukraszda_klasszikus",
+      "slices": 16,
+      "min_huf": 13200,
+      "typical_huf": 15500,
+      "max_huf": 19000,
+      "source_ids": [
+        "zila",
+        "sommer",
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Zila 16 szelet 13 200–18 900 Ft"
+    },
+    {
+      "segment": "cukraszda_klasszikus",
+      "slices": 20,
+      "min_huf": 16000,
+      "typical_huf": 19000,
+      "max_huf": 24000,
+      "source_ids": [
+        "zila",
+        "sommer",
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Sommer 22 szelet 19 190 Ft; Árlexikon 20–24 szelet 18–25 eFt"
+    },
+    {
+      "segment": "cukraszda_egyedi",
+      "slices": 8,
+      "min_huf": 12000,
+      "typical_huf": 16000,
+      "max_huf": 20000,
+      "source_ids": [
+        "arlexikon",
+        "formatorta"
+      ],
+      "date": "2026-12",
+      "note": "Árlexikon 8–10 szelet díszített 12–20 eFt"
+    },
+    {
+      "segment": "cukraszda_egyedi",
+      "slices": 12,
+      "min_huf": 18000,
+      "typical_huf": 22000,
+      "max_huf": 28000,
+      "source_ids": [
+        "arlexikon",
+        "formatorta"
+      ],
+      "date": "2026-12",
+      "note": ""
+    },
+    {
+      "segment": "cukraszda_egyedi",
+      "slices": 16,
+      "min_huf": 22000,
+      "typical_huf": 27000,
+      "max_huf": 34000,
+      "source_ids": [
+        "arlexikon",
+        "formatorta"
+      ],
+      "date": "2026-12",
+      "note": "Árlexikon 12–16 szelet 18–28 eFt; nagy figuránként +4 000 Ft"
+    },
+    {
+      "segment": "cukraszda_egyedi",
+      "slices": 20,
+      "min_huf": 25000,
+      "typical_huf": 32000,
+      "max_huf": 40000,
+      "source_ids": [
+        "arlexikon",
+        "formatorta"
+      ],
+      "date": "2026-12",
+      "note": "Árlexikon 20–24 szelet 25–40 eFt"
+    },
+    {
+      "segment": "hazi_tortas",
+      "slices": 8,
+      "min_huf": 7000,
+      "typical_huf": 9500,
+      "max_huf": 13000,
+      "source_ids": [
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Becslés: cukrászdai ár ~75–90%-a, 900–1 300 Ft/szelet"
+    },
+    {
+      "segment": "hazi_tortas",
+      "slices": 12,
+      "min_huf": 10000,
+      "typical_huf": 13500,
+      "max_huf": 18000,
+      "source_ids": [
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Becslés"
+    },
+    {
+      "segment": "hazi_tortas",
+      "slices": 16,
+      "min_huf": 13000,
+      "typical_huf": 17500,
+      "max_huf": 24000,
+      "source_ids": [
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Becslés"
+    },
+    {
+      "segment": "hazi_tortas",
+      "slices": 20,
+      "min_huf": 16000,
+      "typical_huf": 21500,
+      "max_huf": 30000,
+      "source_ids": [
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Becslés"
+    },
+    {
+      "segment": "premium",
+      "slices": 8,
+      "min_huf": 14400,
+      "typical_huf": 20000,
+      "max_huf": 24000,
+      "source_ids": [
+        "zila",
+        "aria"
+      ],
+      "date": "2026-12",
+      "note": "Zila prémium 12 szelet 18–20 eFt arányosítva; Aria Hotel 8 szelet 24 000 Ft"
+    },
+    {
+      "segment": "premium",
+      "slices": 12,
+      "min_huf": 18000,
+      "typical_huf": 24000,
+      "max_huf": 36000,
+      "source_ids": [
+        "zila",
+        "aria"
+      ],
+      "date": "2026-12",
+      "note": "Aria Hotel 3 000 Ft/szelet"
+    },
+    {
+      "segment": "premium",
+      "slices": 16,
+      "min_huf": 24000,
+      "typical_huf": 32000,
+      "max_huf": 48000,
+      "source_ids": [
+        "zila",
+        "aria"
+      ],
+      "date": "2026-12",
+      "note": ""
+    },
+    {
+      "segment": "premium",
+      "slices": 20,
+      "min_huf": 30000,
+      "typical_huf": 40000,
+      "max_huf": 60000,
+      "source_ids": [
+        "zila",
+        "aria"
+      ],
+      "date": "2026-12",
+      "note": ""
+    }
+  ],
+  "slice_price": {
+    "min_huf": 800,
+    "typical_huf": 1150,
+    "max_huf": 3000,
+    "note": "Cukrászdai klasszikus torta 830–1 200 Ft/szelet (Zila, Sommer); egyedi díszített 1 000–2 000+ Ft/szelet (Árlexikon); prémium szálloda 3 000 Ft/szelet (Aria); Ország Tortája szelet a pultban ~1 500–2 000 Ft (Pénzcentrum 2025).",
+    "source_ids": [
+      "zila",
+      "sommer",
+      "arlexikon",
+      "aria",
+      "penzcentrum"
+    ],
+    "date": "2026-12"
+  },
+  "surcharges": [
+    {
+      "id": "ostyakep",
+      "name": "Fotós ostyakép",
+      "min_huf": 1200,
+      "max_huf": 5000,
+      "source_ids": [
+        "arlexikon",
+        "formatorta"
+      ]
+    },
+    {
+      "id": "figura_kicsi",
+      "name": "Egyszerű figura (10 cm-ig)",
+      "min_huf": 600,
+      "max_huf": 1500,
+      "source_ids": [
+        "formatorta"
+      ]
+    },
+    {
+      "id": "figura_nagy",
+      "name": "Részletes figura (10 cm felett)",
+      "min_huf": 4000,
+      "max_huf": 8000,
+      "source_ids": [
+        "formatorta"
+      ]
+    },
+    {
+      "id": "formatorta",
+      "name": "Egyedi formájú formatorta díszítése",
+      "min_huf": 12500,
+      "max_huf": 25000,
+      "source_ids": [
+        "formatorta"
+      ]
+    },
+    {
+      "id": "macaron_valogatas",
+      "name": "Macaron (darab)",
+      "min_huf": 600,
+      "max_huf": 900,
+      "source_ids": [
+        "formatorta"
+      ]
+    },
+    {
+      "id": "mentes",
+      "name": "Glutén-/laktóz-/cukormentes felár",
+      "percent_min": 10,
+      "percent_max": 30,
+      "source_ids": [
+        "arlexikon"
+      ]
+    },
+    {
+      "id": "surgos",
+      "name": "Sürgős (24–48 órás) rendelés",
+      "percent_min": 20,
+      "percent_max": 30,
+      "source_ids": [
+        "arlexikon"
+      ]
+    },
+    {
+      "id": "kiszallitas",
+      "name": "Kiszállítás",
+      "min_huf": 2000,
+      "max_huf": 5000,
+      "source_ids": [
+        "arlexikon"
+      ]
+    },
+    {
+      "id": "gyertya_felirat",
+      "name": "Gyertya / felirat / tűzijáték (darab)",
+      "min_huf": 500,
+      "max_huf": 1000,
+      "source_ids": [
+        "aria"
+      ]
+    }
+  ]
+}

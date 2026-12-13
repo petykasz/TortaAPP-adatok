@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "tools": [
+    {
+      "id": "robotgep",
+      "name": "Konyhai robotgép (pl. KitchenAid jellegű)",
+      "price_huf": 150000,
+      "expected_uses": 800
+    },
+    {
+      "id": "kezi_mixer",
+      "name": "Kézi mixer",
+      "price_huf": 15000,
+      "expected_uses": 300
+    },
+    {
+      "id": "botmixer",
+      "name": "Botmixer",
+      "price_huf": 15000,
+      "expected_uses": 400
+    },
+    {
+      "id": "suto",
+      "name": "Sütő (energiával együtt, egy sütés)",
+      "price_huf": 250000,
+      "expected_uses": 2000
+    },
+    {
+      "id": "tortaforma_22",
+      "name": "Kapcsos tortaforma (22 cm)",
+      "price_huf": 5000,
+      "expected_uses": 300
+    },
+    {
+      "id": "tortakarika_allithato",
+      "name": "Állítható tortakarika",
+      "price_huf": 4000,
+      "expected_uses": 300
+    },
+    {
+      "id": "szilikon_forma",
+      "name": "Szilikon mousse/betét forma",
+      "price_huf": 6000,
+      "expected_uses": 150
+    },
+    {
+      "id": "forgotanyer",
+      "name": "Forgó tortatányér",
+      "price_huf": 10000,
+      "expected_uses": 800
+    },
+    {
+      "id": "kenoles_spatula",
+      "name": "Kenőkés / spatula készlet",
+      "price_huf": 4000,
+      "expected_uses": 500
+    },
+    {
+      "id": "kaparo_simito",
+      "name": "Torta élező / simító kártya",
+      "price_huf": 2500,
+      "expected_uses": 400
+    },
+    {
+      "id": "habzsak_csorek",
+      "name": "Habzsák + csőrkészlet",
+      "price_huf": 8000,
+      "expected_uses": 300
+    },
+    {
+      "id": "fondant_nyujto",
+      "name": "Fondant nyújtófa + szilikon alátét",
+      "price_huf": 8000,
+      "expected_uses": 300
+    },
+    {
+      "id": "fondant_simito",
+      "name": "Fondant simító",
+      "price_huf": 2000,
+      "expected_uses": 300
+    },
+    {
+      "id": "kiszuro_keszlet",
+      "name": "Kiszúró / modellező készlet",
+      "price_huf": 8000,
+      "expected_uses": 300
+    },
+    {
+      "id": "acetatfolia",
+      "name": "Acetátfólia tekercs",
+      "price_huf": 3500,
+      "expected_uses": 40
+    },
+    {
+      "id": "homero",
+      "name": "Konyhai hőmérő",
+      "price_huf": 5000,
+      "expected_uses": 500
+    },
+    {
+      "id": "merleg",
+      "name": "Digitális konyhai mérleg",
+      "price_huf": 6000,
+      "expected_uses": 1000
+    },
+    {
+      "id": "szitak_tal",
+      "name": "Tálak, szita, habverő készlet",
+      "price_huf": 15000,
+      "expected_uses": 1000
+    },
+    {
+      "id": "airbrush_gep",
+      "name": "Airbrush gép",
+      "price_huf": 40000,
+      "expected_uses": 300
+    },
+    {
+      "id": "tortakarton_doboz",
+      "name": "Tortakarton + tortadoboz (egyszeri, fogyó)",
+      "price_huf": 900,
+      "expected_uses": 1
+    },
+    {
+      "id": "hutoszekreny",
+      "name": "Hűtő (részarány)",
+      "price_huf": 200000,
+      "expected_uses": 3000
+    }
+  ]
+}

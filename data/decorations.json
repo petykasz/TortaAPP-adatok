@@ -1,0 +1,846 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "decorations": [
+    {
+      "id": "figura_fondant_kicsi",
+      "name": "Fondant figura kicsi (10 cm-ig, egyszerű)",
+      "category": "figura",
+      "unit": "db",
+      "unit_price_huf": 250,
+      "labor_minutes_per_unit": 30,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 0.5
+        }
+      ],
+      "market_price_huf": 613,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "figura_fondant_nagy",
+      "name": "Fondant figura nagy / részletes (10 cm felett)",
+      "category": "figura",
+      "unit": "db",
+      "unit_price_huf": 700,
+      "labor_minutes_per_unit": 120,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 1
+        }
+      ],
+      "market_price_huf": 4179,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "figura_marcipan",
+      "name": "Marcipán figura",
+      "category": "figura",
+      "unit": "db",
+      "unit_price_huf": 350,
+      "labor_minutes_per_unit": 40,
+      "ingredients": [
+        {
+          "ingredient_id": "marcipan",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 0.5
+        }
+      ]
+    },
+    {
+      "id": "figura_csoki",
+      "name": "Csokoládé figura (öntött)",
+      "category": "figura",
+      "unit": "db",
+      "unit_price_huf": 300,
+      "labor_minutes_per_unit": 20,
+      "ingredients": [
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "figura_jatek_vasarolt",
+      "name": "Műanyag játékfigura (vásárolt, nem ehető)",
+      "category": "figura",
+      "unit": "db",
+      "unit_price_huf": 1500,
+      "labor_minutes_per_unit": 2
+    },
+    {
+      "id": "figura_3d_formatorta",
+      "name": "3D formatorta kialakítás (autó, kastély stb.)",
+      "category": "figura",
+      "unit": "db",
+      "unit_price_huf": 2000,
+      "labor_minutes_per_unit": 240,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 2
+        }
+      ],
+      "market_price_huf": 12500,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "habcsok_mini",
+      "name": "Mini habcsók",
+      "category": "habcsok",
+      "unit": "db",
+      "unit_price_huf": 15,
+      "labor_minutes_per_unit": 1,
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 0.1
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "habcsok_szines_csavart",
+      "name": "Színes csavart habcsók (közepes)",
+      "category": "habcsok",
+      "unit": "db",
+      "unit_price_huf": 40,
+      "labor_minutes_per_unit": 2,
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 0.2
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 0.05
+        }
+      ]
+    },
+    {
+      "id": "habcsok_nyalokas",
+      "name": "Habcsók nyalóka",
+      "category": "habcsok",
+      "unit": "db",
+      "unit_price_huf": 80,
+      "labor_minutes_per_unit": 4,
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 0.3
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "id": "svajci_habkorona",
+      "name": "Svájci / olasz habkorona leégetve (teljes tető)",
+      "category": "habcsok",
+      "unit": "torta",
+      "unit_price_huf": 350,
+      "labor_minutes_per_unit": 25,
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "macaron_hazi",
+      "name": "Macaron (házi, töltött)",
+      "category": "macaron",
+      "unit": "db",
+      "unit_price_huf": 120,
+      "labor_minutes_per_unit": 6,
+      "ingredients": [
+        {
+          "ingredient_id": "mandulaliszt",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 0.15
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 3
+        }
+      ],
+      "market_price_huf": 631,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "macaron_vasarolt",
+      "name": "Macaron (vásárolt)",
+      "category": "macaron",
+      "unit": "db",
+      "unit_price_huf": 350,
+      "labor_minutes_per_unit": 0,
+      "market_price_huf": 631,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "csoki_drip",
+      "name": "Csokoládé csurgatás (drip)",
+      "category": "drip",
+      "unit": "torta",
+      "unit_price_huf": 350,
+      "labor_minutes_per_unit": 15,
+      "ingredients": [
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "drip_szines",
+      "name": "Színes fehércsokis csurgatás",
+      "category": "drip",
+      "unit": "torta",
+      "unit_price_huf": 400,
+      "labor_minutes_per_unit": 20,
+      "ingredients": [
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tukorglazur",
+      "name": "Tükörglazúr (teljes bevonat)",
+      "category": "csokoladedisz",
+      "unit": "torta",
+      "unit_price_huf": 1200,
+      "labor_minutes_per_unit": 40,
+      "ingredients": [
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "glukozszirup",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "csoki_forgacs",
+      "name": "Csokoládéforgács / reszelék",
+      "category": "csokoladedisz",
+      "unit": "torta",
+      "unit_price_huf": 300,
+      "labor_minutes_per_unit": 10,
+      "ingredients": [
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 50
+        }
+      ]
+    },
+    {
+      "id": "csoki_lap_vitorla",
+      "name": "Csokoládé lapok / vitorlák",
+      "category": "csokoladedisz",
+      "unit": "db",
+      "unit_price_huf": 80,
+      "labor_minutes_per_unit": 5,
+      "ingredients": [
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "csoki_kerites",
+      "name": "Csokoládé kerítés / keret (oldal)",
+      "category": "csokoladedisz",
+      "unit": "torta",
+      "unit_price_huf": 900,
+      "labor_minutes_per_unit": 40,
+      "ingredients": [
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "csoki_golyok_bonbon",
+      "name": "Bonbon / trüffel golyó",
+      "category": "csokoladedisz",
+      "unit": "db",
+      "unit_price_huf": 90,
+      "labor_minutes_per_unit": 5,
+      "ingredients": [
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "csoki_szelet_vasarolt",
+      "name": "Vásárolt csokiszelet díszítésre (pl. KitKat körbe)",
+      "category": "csokoladedisz",
+      "unit": "csomag",
+      "unit_price_huf": 500,
+      "labor_minutes_per_unit": 5
+    },
+    {
+      "id": "royal_icing",
+      "name": "Royal icing (tojásfehérjés cukormáz) díszítés",
+      "category": "cukormaz",
+      "unit": "torta",
+      "unit_price_huf": 200,
+      "labor_minutes_per_unit": 30,
+      "ingredients": [
+        {
+          "ingredient_id": "porcukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "cukormaz_felirat",
+      "name": "Cukormázas / csokis felirat",
+      "category": "felirat_topper",
+      "unit": "db",
+      "unit_price_huf": 50,
+      "labor_minutes_per_unit": 10,
+      "ingredients": [
+        {
+          "ingredient_id": "porcukor",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "vajkrem_rozsa",
+      "name": "Vajkrém rózsa / spriccelt díszítés",
+      "category": "cukormaz",
+      "unit": "torta",
+      "unit_price_huf": 600,
+      "labor_minutes_per_unit": 30,
+      "ingredients": [
+        {
+          "ingredient_id": "vaj",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tejszin_spricc",
+      "name": "Tejszínhab spriccelés (rozetták)",
+      "category": "cukormaz",
+      "unit": "torta",
+      "unit_price_huf": 400,
+      "labor_minutes_per_unit": 15,
+      "ingredients": [
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "habfixalo",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "fondant_bevonat",
+      "name": "Fondant bevonat (teljes torta)",
+      "category": "fondant",
+      "unit": "torta",
+      "unit_price_huf": 2800,
+      "labor_minutes_per_unit": 60,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 700
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "fondant_minta",
+      "name": "Fondant kivágott minták (csillag, pötty, levél)",
+      "category": "fondant",
+      "unit": "torta",
+      "unit_price_huf": 400,
+      "labor_minutes_per_unit": 30,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "fondant_szalag_masni",
+      "name": "Fondant szalag / masni",
+      "category": "fondant",
+      "unit": "db",
+      "unit_price_huf": 200,
+      "labor_minutes_per_unit": 20,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 50
+        }
+      ]
+    },
+    {
+      "id": "fondant_felirat_betuk",
+      "name": "Fondant betűk (név)",
+      "category": "felirat_topper",
+      "unit": "szett",
+      "unit_price_huf": 300,
+      "labor_minutes_per_unit": 30,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": "cukorvirag_egyszeru",
+      "name": "Egyszerű fondant virág",
+      "category": "virag",
+      "unit": "db",
+      "unit_price_huf": 25,
+      "labor_minutes_per_unit": 5,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 8
+        }
+      ],
+      "market_price_huf": 66,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "cukorvirag_rozsa",
+      "name": "Cukorvirág rózsa (gumpaste, részletes)",
+      "category": "virag",
+      "unit": "db",
+      "unit_price_huf": 400,
+      "labor_minutes_per_unit": 60,
+      "ingredients": [
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 0.3
+        }
+      ],
+      "market_price_huf": 3126,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "elo_virag",
+      "name": "Élő / ehető virág (tűzésre előkészítve)",
+      "category": "virag",
+      "unit": "szett",
+      "unit_price_huf": 2500,
+      "labor_minutes_per_unit": 15
+    },
+    {
+      "id": "szaritott_virag",
+      "name": "Szárított virág / pampafű",
+      "category": "virag",
+      "unit": "szett",
+      "unit_price_huf": 1800,
+      "labor_minutes_per_unit": 10
+    },
+    {
+      "id": "friss_bogyos",
+      "name": "Friss bogyós gyümölcs a tetőn",
+      "category": "friss_gyumolcs",
+      "unit": "torta",
+      "unit_price_huf": 1500,
+      "labor_minutes_per_unit": 10,
+      "ingredients": [
+        {
+          "ingredient_id": "malna",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "eper",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "friss_vegyes_gyumolcs",
+      "name": "Friss vegyes gyümölcs + zselé",
+      "category": "friss_gyumolcs",
+      "unit": "torta",
+      "unit_price_huf": 1600,
+      "labor_minutes_per_unit": 20,
+      "ingredients": [
+        {
+          "ingredient_id": "vegyes_gyumolcs",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "tortazsele",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "id": "karamellizalt_gyumolcs",
+      "name": "Karamellizált / kandírozott gyümölcs",
+      "category": "friss_gyumolcs",
+      "unit": "torta",
+      "unit_price_huf": 700,
+      "labor_minutes_per_unit": 25,
+      "ingredients": [
+        {
+          "ingredient_id": "alma",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "szorocukor",
+      "name": "Szórócukor / cukorgyöngy keverék",
+      "category": "szorocukor",
+      "unit": "torta",
+      "unit_price_huf": 350,
+      "labor_minutes_per_unit": 5,
+      "ingredients": [
+        {
+          "ingredient_id": "cukorgyongy",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "arany_csillam",
+      "name": "Ehető aranyfüst / csillámpor",
+      "category": "szorocukor",
+      "unit": "torta",
+      "unit_price_huf": 1000,
+      "labor_minutes_per_unit": 10,
+      "ingredients": [
+        {
+          "ingredient_id": "arany_fust",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "pisztacia_szoras",
+      "name": "Pisztácia / mandula szórás",
+      "category": "szorocukor",
+      "unit": "torta",
+      "unit_price_huf": 600,
+      "labor_minutes_per_unit": 5,
+      "ingredients": [
+        {
+          "ingredient_id": "pisztacia",
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "id": "porkolt_mogyoro_morzsa",
+      "name": "Pörkölt mogyoró / grillázs morzsa",
+      "category": "szorocukor",
+      "unit": "torta",
+      "unit_price_huf": 400,
+      "labor_minutes_per_unit": 15,
+      "ingredients": [
+        {
+          "ingredient_id": "mogyoro",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "gumicukor_disz",
+      "name": "Gumicukor / nyalóka díszítés",
+      "category": "szorocukor",
+      "unit": "torta",
+      "unit_price_huf": 700,
+      "labor_minutes_per_unit": 10,
+      "ingredients": [
+        {
+          "ingredient_id": "gumicukor",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "ostyakep",
+      "name": "Nyomtatott ostyakép (A4)",
+      "category": "felirat_topper",
+      "unit": "db",
+      "unit_price_huf": 1500,
+      "labor_minutes_per_unit": 10,
+      "ingredients": [
+        {
+          "ingredient_id": "ostyakep_a4",
+          "amount": 1
+        }
+      ],
+      "market_price_huf": 1203,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "ostyakep_kicsi",
+      "name": "Nyomtatott ostya figura (15 cm-ig)",
+      "category": "felirat_topper",
+      "unit": "db",
+      "unit_price_huf": 700,
+      "labor_minutes_per_unit": 5,
+      "market_price_huf": 1521,
+      "market_source": "https://forma-torta.hu/egyedi-torta"
+    },
+    {
+      "id": "cukorlap_kep",
+      "name": "Cukorlapra nyomtatott kép (A4)",
+      "category": "felirat_topper",
+      "unit": "db",
+      "unit_price_huf": 2200,
+      "labor_minutes_per_unit": 10
+    },
+    {
+      "id": "topper_akril",
+      "name": "Akril / plexi felirat topper",
+      "category": "felirat_topper",
+      "unit": "db",
+      "unit_price_huf": 2500,
+      "labor_minutes_per_unit": 2
+    },
+    {
+      "id": "topper_papir",
+      "name": "Papír / karton topper (nyomtatott)",
+      "category": "felirat_topper",
+      "unit": "db",
+      "unit_price_huf": 600,
+      "labor_minutes_per_unit": 10
+    },
+    {
+      "id": "tortafelirat_tabla",
+      "name": "Csoki tábla felirattal",
+      "category": "felirat_topper",
+      "unit": "db",
+      "unit_price_huf": 250,
+      "labor_minutes_per_unit": 10,
+      "ingredients": [
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 30
+        }
+      ],
+      "market_price_huf": 1000,
+      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf"
+    },
+    {
+      "id": "szamgyertya",
+      "name": "Számgyertya",
+      "category": "gyertya",
+      "unit": "db",
+      "unit_price_huf": 500,
+      "labor_minutes_per_unit": 0,
+      "market_price_huf": 1000,
+      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf"
+    },
+    {
+      "id": "szalgyertya",
+      "name": "Szálgyertya készlet",
+      "category": "gyertya",
+      "unit": "szett",
+      "unit_price_huf": 400,
+      "labor_minutes_per_unit": 0,
+      "market_price_huf": 1000,
+      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf"
+    },
+    {
+      "id": "tortatuzijatek",
+      "name": "Tortatűzijáték",
+      "category": "gyertya",
+      "unit": "db",
+      "unit_price_huf": 500,
+      "labor_minutes_per_unit": 0,
+      "market_price_huf": 1000,
+      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf"
+    },
+    {
+      "id": "tortacsipke",
+      "name": "Ehető tortacsipke",
+      "category": "egyeb",
+      "unit": "torta",
+      "unit_price_huf": 1500,
+      "labor_minutes_per_unit": 40
+    },
+    {
+      "id": "izomalt_disz",
+      "name": "Izomalt cukordísz (üvegcukor, gömbök)",
+      "category": "egyeb",
+      "unit": "torta",
+      "unit_price_huf": 800,
+      "labor_minutes_per_unit": 40
+    },
+    {
+      "id": "buborek_gombok",
+      "name": "Zselés / izomalt buborékok",
+      "category": "egyeb",
+      "unit": "szett",
+      "unit_price_huf": 600,
+      "labor_minutes_per_unit": 30
+    },
+    {
+      "id": "gofri_ostyapapir_vitorla",
+      "name": "Ostyapapír vitorlák / pillangók",
+      "category": "egyeb",
+      "unit": "szett",
+      "unit_price_huf": 900,
+      "labor_minutes_per_unit": 20
+    },
+    {
+      "id": "airbrush",
+      "name": "Airbrush (festékszórós) színátmenet",
+      "category": "egyeb",
+      "unit": "torta",
+      "unit_price_huf": 500,
+      "labor_minutes_per_unit": 20
+    },
+    {
+      "id": "tobbemeletes_tamaszok",
+      "name": "Emeletes torta tartószerkezet (pálcák + kartonok)",
+      "category": "egyeb",
+      "unit": "emelet",
+      "unit_price_huf": 600,
+      "labor_minutes_per_unit": 20
+    },
+    {
+      "id": "fa_tortatal",
+      "name": "Tortatálca / alátét díszítve (eldobható)",
+      "category": "egyeb",
+      "unit": "db",
+      "unit_price_huf": 800,
+      "labor_minutes_per_unit": 5
+    }
+  ]
+}
