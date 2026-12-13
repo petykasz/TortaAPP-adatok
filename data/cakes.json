@@ -8,8 +8,8 @@
       "name": "Dobos torta",
       "category": "klasszikus_magyar",
       "description": "Hat vékony piskótalap csokoládés vajkrémmel, karamellizált cukorlap tetővel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dobos_torta.jpg?width=800",
+      "image_credit": "Christo, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 210,
@@ -89,15 +89,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Dobos_torta.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "eszterhazy",
       "name": "Eszterházy torta",
       "category": "klasszikus_magyar",
       "description": "Diós habcsóklapok vaníliás-diós főzött krémmel, fondant tetővel és csokoládés pókhálóval.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eszterh%C3%A1zy_Torte.JPG?width=800",
+      "image_credit": "Magellan, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 240,
@@ -182,15 +184,17 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Eszterh%C3%A1zy_Torte.JPG",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "sacher",
       "name": "Sacher torta",
       "category": "klasszikus",
       "description": "Tömör csokoládés piskóta sárgabaracklekvárral, csokoládéglazúrral.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sachertorte_DSC03027_retouched.jpg?width=800",
+      "image_credit": "Wikimedia Commons szerző (lásd forrásoldal), CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -266,15 +270,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Sachertorte_DSC03027_retouched.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "rigo_jancsi",
       "name": "Rigó Jancsi torta",
       "category": "klasszikus_magyar",
       "description": "Két csokoládés piskótalap között vastag csokoládés tejszínes hab, csokoládé glazúr.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rigojanci.jpg?width=800",
+      "image_credit": "Antidiskriminator, Public domain, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -339,15 +345,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Rigojanci.jpg",
+      "image_license": "Public domain"
     },
     {
       "id": "gesztenyetorta",
       "name": "Gesztenyetorta",
       "category": "klasszikus_magyar",
       "description": "Kakaós piskóta rumos gesztenyekrémmel és tejszínhabbal.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kastanientorte_Cafe_Monika_Bozen.jpg?width=800",
+      "image_credit": "Benreis, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -416,7 +424,9 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Kastanientorte_Cafe_Monika_Bozen.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "oroszkrem",
@@ -596,8 +606,8 @@
       "name": "Fekete-erdő torta",
       "category": "klasszikus",
       "description": "Kakaós piskóta, meggy és kirsch/rumos tejszínhab, csokoládéforgács.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwarzwalder_Kirschtorte.jpg?width=800",
+      "image_credit": "Pv, Public domain, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -687,15 +697,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Schwarzwalder_Kirschtorte.jpg",
+      "image_license": "Public domain"
     },
     {
       "id": "tiramisu",
       "name": "Tiramisu torta",
       "category": "nemzetkozi",
       "description": "Kávés babapiskóta / piskóta mascarponés krémmel, kakaóval szórva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiramisu_cake_from_Amadeus_Fine_Cakes_%286652237675%29.jpg?width=800",
+      "image_credit": "andrewarchy from Toronto, Canada, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 90,
@@ -777,15 +789,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Tiramisu_cake_from_Amadeus_Fine_Cakes_%286652237675%29.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "csokolade_ganache",
       "name": "Csokoládétorta (ganache)",
       "category": "csokolades",
       "description": "Kakaós piskóta csokoládé ganache krémmel és bevonattal.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_hungarian_cake.jpg?width=800",
+      "image_credit": "abhinaya, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -861,15 +875,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_hungarian_cake.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "vanilia_eper",
       "name": "Vaníliás-epres torta",
       "category": "gyumolcsos",
       "description": "Vaníliás piskóta, vaníliás krém és friss eper, tejszínes bevonat.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry_Cake.JPG?width=800",
+      "image_credit": "David, Public domain, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -952,7 +968,9 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Strawberry_Cake.JPG",
+      "image_license": "Public domain"
     },
     {
       "id": "citrom_zseles",
@@ -1038,8 +1056,8 @@
       "name": "Málnás joghurttorta",
       "category": "gyumolcsos",
       "description": "Piskótalap, könnyű málnás joghurtkrém zselatinnal, málnazselé tetővel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cake_Kobo_Raspberry_Mousse_%2831228687021%29.jpg?width=800",
+      "image_credit": "Willis Lam, CC BY-SA 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -1114,15 +1132,17 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Cake_Kobo_Raspberry_Mousse_%2831228687021%29.jpg",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "meggyes_mascarpone",
       "name": "Meggyes-mascarponés torta",
       "category": "gyumolcsos",
       "description": "Kakaós piskóta, mascarponés krém és meggyragu.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vy%C5%A1ninis_kremo_tortas%2C_Lithuanian_cherry_and_cream_cake.jpg?width=800",
+      "image_credit": "Bearas, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 140,
@@ -1201,7 +1221,9 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Vy%C5%A1ninis_kremo_tortas%2C_Lithuanian_cherry_and_cream_cake.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "turotorta",
@@ -1299,8 +1321,8 @@
       "name": "Rákóczi túrós torta",
       "category": "klasszikus_magyar",
       "description": "Omlós tészta, túrótöltelék, baracklekvár és habcsók rácsozat.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RakocziTuros-Katalin.JPG?width=800",
+      "image_credit": "Illustratedjc, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -1363,15 +1385,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:RakocziTuros-Katalin.JPG",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "new_york_sajttorta",
       "name": "New York sajttorta",
       "category": "nemzetkozi",
       "description": "Kekszmorzsás alap, sült krémsajtos töltelék.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plain_New_York-style_cheesecake.JPG?width=800",
+      "image_credit": "Dllu, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -1427,7 +1451,9 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Plain_New_York-style_cheesecake.JPG",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "madartej",
@@ -1572,8 +1598,8 @@
       "name": "Zserbó torta",
       "category": "klasszikus_magyar",
       "description": "Élesztős lapok diós-baracklekváros töltelékkel, csokoládé tetővel, torta formában.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZserboSzelet.JPG?width=800",
+      "image_credit": "Illustratedjc, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -1628,15 +1654,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:ZserboSzelet.JPG",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "kokusz",
       "name": "Kókusztorta",
       "category": "klasszikus",
       "description": "Kókuszos piskóta, kókuszos krém, kókuszreszelékkel borítva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_slice_of_coconut_cake.jpg?width=800",
+      "image_credit": "Toby Oxborrow, CC BY-SA 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -1705,15 +1733,17 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:A_slice_of_coconut_cake.jpg",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "dios",
       "name": "Diótorta",
       "category": "klasszikus_magyar",
       "description": "Diós piskóta, rumos diós főzött krém.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/07593_tort_orzechowy%2C_sanok.jpg?width=800",
+      "image_credit": "Silar, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -1786,15 +1816,17 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:07593_tort_orzechowy%2C_sanok.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "red_velvet",
       "name": "Red velvet torta",
       "category": "nemzetkozi",
       "description": "Vörös, enyhén kakaós író-olajos piskóta krémsajtos krémmel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_velvet_cake_slice.jpg?width=800",
+      "image_credit": "~Twon~ (Flickr), CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -1865,15 +1897,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Red_velvet_cake_slice.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "repatorta",
       "name": "Répatorta (carrot cake)",
       "category": "nemzetkozi",
       "description": "Fűszeres répás-diós piskóta, krémsajtos krém.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrot_cake.jpg?width=800",
+      "image_credit": "David Benbennick (Dbenbenn), CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -1940,15 +1974,17 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Carrot_cake.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "oreo",
       "name": "Oreo torta",
       "category": "csokolades",
       "description": "Kakaós piskóta kekszdarabos mascarponés-tejszínes krémmel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Double_Decker_Oreo_and_chocolate_cake.JPG?width=800",
+      "image_credit": "Anamsiddiqui125, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -2009,7 +2045,9 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Double_Decker_Oreo_and_chocolate_cake.JPG",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "mogyoros_csoki",
@@ -2158,8 +2196,8 @@
       "name": "Pisztáciás-málnás mousse torta",
       "category": "mousse_premium",
       "description": "Pisztáciás piskóta, málnás betét, pisztácia mousse, tükörglazúr.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pistachio%2C_Raspberry%2C_%26_Almond_Cake_-_Garden_Caf%C3%A9_Brighton_2025-09-04.jpg?width=800",
+      "image_credit": "Andy Li, CC0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 300,
@@ -2234,15 +2272,17 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Pistachio%2C_Raspberry%2C_%26_Almond_Cake_-_Garden_Caf%C3%A9_Brighton_2025-09-04.jpg",
+      "image_license": "CC0"
     },
     {
       "id": "tripla_csoki_mousse",
       "name": "Tripla csokoládé mousse torta",
       "category": "mousse_premium",
       "description": "Ét-, tej- és fehércsokoládé mousse rétegek brownie alapon.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_mousse_cake_1.jpg?width=800",
+      "image_credit": "Lionel Allorge, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 300,
@@ -2308,7 +2348,9 @@
           "city": "Budapest",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_mousse_cake_1.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "gyumolcstorta_tejszines",
@@ -2392,8 +2434,8 @@
       "name": "Naked cake vaníliás bogyós",
       "category": "alkalmi_eskuvoi",
       "description": "Magas vaníliás piskóta-rétegek mascarponés krémmel, félig csupasz oldallal, bogyós gyümölccsel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bare_Naked_Wedding_Cake.jpg?width=800",
+      "image_credit": "Tanya Knight, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -2466,15 +2508,17 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Bare_Naked_Wedding_Cake.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "fondant_alap",
       "name": "Fondantos egyedi torta (vaníliás-csokis alap)",
       "category": "alkalmi_eskuvoi",
       "description": "Ganache-sal élezett, fondanttal bevont alap egyedi/figurás díszítéshez.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fondant_Cake_decorated_with_flowers.jpg?width=800",
+      "image_credit": "Alicia Zinn (Pexels), CC0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 300,
@@ -2540,15 +2584,17 @@
           "city": "Országos",
           "date": "2025-10"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Fondant_Cake_decorated_with_flowers.jpg",
+      "image_license": "CC0"
     },
     {
       "id": "habcsok_pavlova_torta",
       "name": "Pavlova torta",
       "category": "gyumolcsos",
       "description": "Ropogós kívül, puha belül habcsókalap tejszínhabbal és friss gyümölccsel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pavlova_garnished_with_cream_and_strawberries.jpg?width=800",
+      "image_credit": "brett jordan, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 200,
@@ -2600,7 +2646,9 @@
           "city": "Budapest (Pest megye)",
           "date": "2026-12"
         }
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Pavlova_garnished_with_cream_and_strawberries.jpg",
+      "image_license": "CC BY 2.0"
     }
   ]
 }

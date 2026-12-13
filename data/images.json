@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "note": "Alapértelmezett tortaképek Wikimedia Commonsról, szabad licenccel. A felhasználó saját fotója felülírja. CC BY / CC BY-SA képeknél a szerzőt és a licencet az appban fel kell tüntetni (pl. a kép alatt vagy a Névjegy oldalon).",
+  "images": [
+    {
+      "cake_id": "dobos",
+      "cake_name": "Dobos torta",
+      "file": "Dobos torta.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dobos_torta.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dobos_torta.jpg",
+      "author": "Christo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "eszterhazy",
+      "cake_name": "Eszterházy torta",
+      "file": "Eszterházy Torte.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eszterh%C3%A1zy_Torte.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eszterh%C3%A1zy_Torte.JPG",
+      "author": "Magellan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "sacher",
+      "cake_name": "Sacher torta",
+      "file": "Sachertorte DSC03027 retouched.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sachertorte_DSC03027_retouched.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sachertorte_DSC03027_retouched.jpg",
+      "author": "Wikimedia Commons szerző (lásd forrásoldal)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "rigo_jancsi",
+      "cake_name": "Rigó Jancsi torta",
+      "file": "Rigojanci.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rigojanci.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rigojanci.jpg",
+      "author": "Antidiskriminator",
+      "license": "Public domain",
+      "license_url": null
+    },
+    {
+      "cake_id": "gesztenyetorta",
+      "cake_name": "Gesztenyetorta",
+      "file": "Kastanientorte Cafe Monika Bozen.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kastanientorte_Cafe_Monika_Bozen.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kastanientorte_Cafe_Monika_Bozen.jpg",
+      "author": "Benreis",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "fekete_erdo",
+      "cake_name": "Fekete-erdő torta",
+      "file": "Schwarzwalder Kirschtorte.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwarzwalder_Kirschtorte.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schwarzwalder_Kirschtorte.jpg",
+      "author": "Pv",
+      "license": "Public domain",
+      "license_url": null
+    },
+    {
+      "cake_id": "tiramisu",
+      "cake_name": "Tiramisu torta",
+      "file": "Tiramisu cake from Amadeus Fine Cakes (6652237675).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiramisu_cake_from_Amadeus_Fine_Cakes_%286652237675%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tiramisu_cake_from_Amadeus_Fine_Cakes_%286652237675%29.jpg",
+      "author": "andrewarchy from Toronto, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "csokolade_ganache",
+      "cake_name": "Csokoládétorta (ganache)",
+      "file": "Chocolate hungarian cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_hungarian_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_hungarian_cake.jpg",
+      "author": "abhinaya",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "vanilia_eper",
+      "cake_name": "Vaníliás-epres torta",
+      "file": "Strawberry Cake.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry_Cake.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Strawberry_Cake.JPG",
+      "author": "David",
+      "license": "Public domain",
+      "license_url": null
+    },
+    {
+      "cake_id": "malnas_joghurt",
+      "cake_name": "Málnás joghurttorta",
+      "file": "Cake Kobo Raspberry Mousse (31228687021).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cake_Kobo_Raspberry_Mousse_%2831228687021%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cake_Kobo_Raspberry_Mousse_%2831228687021%29.jpg",
+      "author": "Willis Lam",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "cake_id": "meggyes_mascarpone",
+      "cake_name": "Meggyes-mascarponés torta",
+      "file": "Vyšninis kremo tortas, Lithuanian cherry and cream cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vy%C5%A1ninis_kremo_tortas%2C_Lithuanian_cherry_and_cream_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vy%C5%A1ninis_kremo_tortas%2C_Lithuanian_cherry_and_cream_cake.jpg",
+      "author": "Bearas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "rakoczi_turos",
+      "cake_name": "Rákóczi túrós torta",
+      "file": "RakocziTuros-Katalin.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RakocziTuros-Katalin.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:RakocziTuros-Katalin.JPG",
+      "author": "Illustratedjc",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "new_york_sajttorta",
+      "cake_name": "New York sajttorta",
+      "file": "Plain New York-style cheesecake.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plain_New_York-style_cheesecake.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Plain_New_York-style_cheesecake.JPG",
+      "author": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "zserbo_torta",
+      "cake_name": "Zserbó torta",
+      "file": "ZserboSzelet.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZserboSzelet.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ZserboSzelet.JPG",
+      "author": "Illustratedjc",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "kokusz",
+      "cake_name": "Kókusztorta",
+      "file": "A slice of coconut cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_slice_of_coconut_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_slice_of_coconut_cake.jpg",
+      "author": "Toby Oxborrow",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "cake_id": "dios",
+      "cake_name": "Diótorta",
+      "file": "07593 tort orzechowy, sanok.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/07593_tort_orzechowy%2C_sanok.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:07593_tort_orzechowy%2C_sanok.jpg",
+      "author": "Silar",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "red_velvet",
+      "cake_name": "Red velvet torta",
+      "file": "Red velvet cake slice.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_velvet_cake_slice.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Red_velvet_cake_slice.jpg",
+      "author": "~Twon~ (Flickr)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "repatorta",
+      "cake_name": "Répatorta (carrot cake)",
+      "file": "Carrot cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrot_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Carrot_cake.jpg",
+      "author": "David Benbennick (Dbenbenn)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "oreo",
+      "cake_name": "Oreo torta",
+      "file": "Double Decker Oreo and chocolate cake.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Double_Decker_Oreo_and_chocolate_cake.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Double_Decker_Oreo_and_chocolate_cake.JPG",
+      "author": "Anamsiddiqui125",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "pisztacia_malna",
+      "cake_name": "Pisztáciás-málnás mousse torta",
+      "file": "Pistachio, Raspberry, & Almond Cake - Garden Café Brighton 2025-09-04.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pistachio%2C_Raspberry%2C_%26_Almond_Cake_-_Garden_Caf%C3%A9_Brighton_2025-09-04.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pistachio%2C_Raspberry%2C_%26_Almond_Cake_-_Garden_Caf%C3%A9_Brighton_2025-09-04.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "cake_id": "tripla_csoki_mousse",
+      "cake_name": "Tripla csokoládé mousse torta",
+      "file": "Chocolate mousse cake 1.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_mousse_cake_1.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_mousse_cake_1.jpg",
+      "author": "Lionel Allorge",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "naked_cake_vanilia",
+      "cake_name": "Naked cake vaníliás bogyós",
+      "file": "Bare Naked Wedding Cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bare_Naked_Wedding_Cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bare_Naked_Wedding_Cake.jpg",
+      "author": "Tanya Knight",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "fondant_alap",
+      "cake_name": "Fondantos egyedi torta (vaníliás-csokis alap)",
+      "file": "Fondant Cake decorated with flowers.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fondant_Cake_decorated_with_flowers.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fondant_Cake_decorated_with_flowers.jpg",
+      "author": "Alicia Zinn (Pexels)",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "cake_id": "habcsok_pavlova_torta",
+      "cake_name": "Pavlova torta",
+      "file": "Pavlova garnished with cream and strawberries.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pavlova_garnished_with_cream_and_strawberries.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pavlova_garnished_with_cream_and_strawberries.jpg",
+      "author": "brett jordan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ],
+  "missing": [
+    "Oroszkrém torta",
+    "Puncstorta",
+    "Citromos zselés torta",
+    "Túrótorta (barackos)",
+    "Madártej torta",
+    "Mákos guba torta",
+    "Mogyorós-csokoládés torta (Kinder jellegű)",
+    "Sós karamellás torta",
+    "Tejszínes gyümölcstorta"
+  ]
+}

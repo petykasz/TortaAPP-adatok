@@ -47,3 +47,9 @@ A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `ra
 - A receptmennyiségek szakmai becslések egy 22 cm-es, 8 cm magas tortára, nem konkrét forrásból másolt receptek.
 - Az alapanyagárak egy része (liszt, cukor, tojás, tej, olaj) 2026. decemberi bolti/KSH adat, a többi becslés. Az app úgyis a felhasználó saját vásárlási árát használja.
 - A "házi tortás" ársáv becslés (a cukrászdai ár kb. 75–90%-a), mert nincs nyilvános összesítő róla.
+
+## Tortaképek
+- `cakes[].image_url`: alapértelmezett kép a Wikimedia Commonsról (`Special:FilePath/...?width=800`, 800 px széles). Az app első letöltéskor gyorsítótárazza, és a felhasználó saját fotója felülírja.
+- `cakes[].image_credit`: "Szerző, licenc, Wikimedia Commons". CC BY / CC BY-SA képeknél ezt az appban meg kell jeleníteni.
+- `cakes[].image_source_page`, `cakes[].image_license`: a forrásoldal és a licenc (opcionális mezők).
+- `data/images.json`: a képek teljes listája szerzővel, licenccel és licenc URL-lel, valamint a `missing` lista. Ezekhez a tortákhoz nem találtunk olyan szabad licencű képet, ami tényleg az adott tortát ábrázolja, ezért ott `image_url = null`, és az app helyőrzőt mutat.
