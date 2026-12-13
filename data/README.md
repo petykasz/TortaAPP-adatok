@@ -1,0 +1,49 @@
+# TortaAPP – seed adatbázis
+
+Az Android app első indításkor ezeket a JSON fájlokat importálja. A séma a `/mnt/project-files/tortaapp/data-schema.md` (v1) szerint készült, néhány **opcionális** kiegészítéssel (lent jelölve). Pénznem: HUF, mennyiségek: `g`, `ml`, `db`.
+
+| Fájl | Tartalom |
+|---|---|
+| `ingredients.json` | 77 alapanyag, kategória, kiszerelés, tájékoztató bolti ár (2026. dec.) |
+| `cakes.json` | 33 torta (klasszikus magyar, nemzetközi, gyümölcsös, csokis, mousse, alkalmi), receptösszetevők az alapméretre, piaci árak forrással |
+| `sizes.json` | 8 / 12 / 16 / 20 szelet ↔ átmérő; 4 magasság (6/8/10/12 cm) |
+| `decorations.json` | 55 díszítés 13 kategóriában (figura, habcsók, macaron, drip, csoki, cukormáz, fondant, virág, gyümölcs, szórócukor, felirat/topper, gyertya, egyéb) |
+| `tools.json` | 21 munkaeszköz ár + várható használatszám (amortizáció) |
+| `market_prices.json` | piaci árkutatás: források, szegmensenkénti ársávok méretenként, szeletár, felárak |
+| `validate.py` | ellenőrző script + alapanyagköltség-táblázat (`python3 data/validate.py`) |
+
+## Skálázás
+Alapméret minden tortánál: `base_slices = 12` (22 cm), `base_height_cm = 8`.
+
+```
+faktor = (átmérő / 22)² × (magasság / 8)
+mennyiség = amount × faktor
+anyagköltség = Σ package_price_huf / package_size × mennyiség
+```
+`db` egységű tételeknél (tojás, citrom, zselatinlap) a skálázott értéket a UI felfelé kerekítheti.
+
+## Kiegészítések a v1 sémához (mind opcionális)
+- `cakes[].default_tool_ids` – a tortához jellemzően használt eszközök (`tools.json` id-k), az amortizáció előtöltéséhez.
+- `cakes[].image_url` / `image_credit` – jelenleg `null`: szerzői jogvédett fotót nem tettünk a repóba, a Wikimedia nem volt elérhető a build környezetből. Az app helyőrzőt mutat, a felhasználó saját fotója felülírja.
+- `decorations[].market_price_huf` + `market_source` – ha ismert, mennyit kér érte felárként egy tortaműhely (összehasonlításhoz).
+- `decorations[].unit` lehet `db`, `torta`, `szett`, `csomag`, `emelet`. A `torta` egység a 12 szeletes alapra értendő, és az app a torta faktorával skálázhatja.
+- `market_prices.json` (új fájl):
+  - `sources[]`: `id, name, url, type, city, accessed, published?`
+  - `segments[]`: `cukraszda_klasszikus`, `cukraszda_egyedi`, `hazi_tortas`, `premium`
+  - `bands[]`: `segment, slices, min_huf, typical_huf, max_huf, source_ids[], date, note`
+  - `slice_price`: általános Ft/szelet sáv
+  - `surcharges[]`: fix (`min_huf/max_huf`) vagy százalékos (`percent_min/percent_max`) felárak
+  - `refresh_interval_days`: 90. Az app ennyi idő után jelezheti, hogy az árak elavultak.
+
+## Árak frissítése
+1. Nyisd meg a `market_prices.json` → `sources[].url` oldalakat, és frissítsd az `accessed` dátumot.
+2. Írd át a `bands[]` és a `cakes[].market_prices[]` értékeit, a `date` mező legyen az új hónap (`YYYY-MM`).
+3. Az alapanyagárakat (`ingredients.json`) a KSH / bolti árakhoz igazítsd, és emeld az `updated` mezőt.
+4. Futtasd: `python3 data/validate.py`.
+
+A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `raw.githubusercontent.com/.../data/market_prices.json` fájlt, és az `updated` mező alapján eldöntheti, hogy újabb-e.
+
+## Megjegyzések az adatokról
+- A receptmennyiségek szakmai becslések egy 22 cm-es, 8 cm magas tortára, nem konkrét forrásból másolt receptek.
+- Az alapanyagárak egy része (liszt, cukor, tojás, tej, olaj) 2026. decemberi bolti/KSH adat, a többi becslés. Az app úgyis a felhasználó saját vásárlási árát használja.
+- A "házi tortás" ársáv becslés (a cukrászdai ár kb. 75–90%-a), mert nincs nyilvános összesítő róla.

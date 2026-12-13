@@ -1,0 +1,2606 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "base_note": "Az összetevők a 12 szeletes, 22 cm átmérőjű, 8 cm magas alapméretre vonatkoznak.",
+  "cakes": [
+    {
+      "id": "dobos",
+      "name": "Dobos torta",
+      "category": "klasszikus_magyar",
+      "description": "Hat vékony piskótalap csokoládés vajkrémmel, karamellizált cukorlap tetővel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 210,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 9
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 270
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 110
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "mogyoro",
+          "amount": 30
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 11300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 18000,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 34400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "eszterhazy",
+      "name": "Eszterházy torta",
+      "category": "klasszikus_magyar",
+      "description": "Diós habcsóklapok vaníliás-diós főzött krémmel, fondant tetővel és csokoládés pókhálóval.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 240,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "mandula_szeletelt",
+          "amount": 50
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 10300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 16400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 31400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "sacher",
+      "name": "Sacher torta",
+      "category": "klasszikus",
+      "description": "Tömör csokoládés piskóta sárgabaracklekvárral, csokoládéglazúrral.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 130
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 230
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 130
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 100
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 10300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 16400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 31400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "rigo_jancsi",
+      "name": "Rigó Jancsi torta",
+      "category": "klasszikus_magyar",
+      "description": "Két csokoládés piskótalap között vastag csokoládés tejszínes hab, csokoládé glazúr.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 600
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 60
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "gesztenyetorta",
+      "name": "Gesztenyetorta",
+      "category": "klasszikus_magyar",
+      "description": "Kakaós piskóta rumos gesztenyekrémmel és tejszínhabbal.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "gesztenyepure",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 50
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "oroszkrem",
+      "name": "Oroszkrém torta",
+      "category": "klasszikus_magyar",
+      "description": "Vaníliás piskóta, rumos mazsolás vaníliás tejszínes oroszkrém.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 9
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 230
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "vanilia_rud",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 30
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "puncs",
+      "name": "Puncstorta",
+      "category": "klasszikus_magyar",
+      "description": "Rumos, lekváros puncsos belső piskóta, rózsaszín fondant bevonattal.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 15
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "malnalekvar",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "narancs",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 60
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "fekete_erdo",
+      "name": "Fekete-erdő torta",
+      "category": "klasszikus",
+      "description": "Kakaós piskóta, meggy és kirsch/rumos tejszínhab, csokoládéforgács.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 160
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 750
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "meggy_befott",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "kukoricakemenyito",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "habfixalo",
+          "amount": 10
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "tiramisu",
+      "name": "Tiramisu torta",
+      "category": "nemzetkozi",
+      "description": "Kávés babapiskóta / piskóta mascarponés krémmel, kakaóval szórva.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 90,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "babpiskota",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "kave_eszpresszo",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 4
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 11900,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 18900,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 38000,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "csokolade_ganache",
+      "name": "Csokoládétorta (ganache)",
+      "category": "csokolades",
+      "description": "Kakaós piskóta csokoládé ganache krémmel és bevonattal.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 50
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 8300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 13200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 25200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "vanilia_eper",
+      "name": "Vaníliás-epres torta",
+      "category": "gyumolcsos",
+      "description": "Vaníliás piskóta, vaníliás krém és friss eper, tejszínes bevonat.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 160
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "vanilia_rud",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "eper",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 4
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "citrom_zseles",
+      "name": "Citromos zselés torta",
+      "category": "gyumolcsos",
+      "description": "Piskóta, citromkrém és citromzselé réteg.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 230
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "tortazsele",
+          "amount": 12
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "malnas_joghurt",
+      "name": "Málnás joghurttorta",
+      "category": "gyumolcsos",
+      "description": "Piskótalap, könnyű málnás joghurtkrém zselatinnal, málnazselé tetővel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "joghurt",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "malna_fagyasztott",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "malna",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 12
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "meggyes_mascarpone",
+      "name": "Meggyes-mascarponés torta",
+      "category": "gyumolcsos",
+      "description": "Kakaós piskóta, mascarponés krém és meggyragu.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 140,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "meggy_befott",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "kukoricakemenyito",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 4
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "turotorta",
+      "name": "Túrótorta (barackos)",
+      "category": "turos",
+      "description": "Omlós alap, vaníliás túrókrém tejszínhabbal, sárgabarackkal.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "turo",
+          "amount": 750
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 150
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 10300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 16400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 31400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "rakoczi_turos",
+      "name": "Rákóczi túrós torta",
+      "category": "klasszikus_magyar",
+      "description": "Omlós tészta, túrótöltelék, baracklekvár és habcsók rácsozat.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "turo",
+          "amount": 750
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 200
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "new_york_sajttorta",
+      "name": "New York sajttorta",
+      "category": "nemzetkozi",
+      "description": "Kekszmorzsás alap, sült krémsajtos töltelék.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "suto",
+        "tortakarton_doboz"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "piskotatorta_keksz",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 110
+        },
+        {
+          "ingredient_id": "krem_sajt",
+          "amount": 800
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "kukoricakemenyito",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "vanilia_kivonat",
+          "amount": 10
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "madartej",
+      "name": "Madártej torta",
+      "category": "klasszikus_magyar",
+      "description": "Piskóta, vaníliás madártejkrém habgaluska tetővel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 700
+        },
+        {
+          "ingredient_id": "vanilia_rud",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 8
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 13000,
+          "source": "Zila Kávéház 'Meglepetés' Madártej torta – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "makosguba",
+      "name": "Mákos guba torta",
+      "category": "klasszikus_magyar",
+      "description": "Mákos piskóta, vaníliás mákos krém, kalácsdarabos betét.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "mak_daralt",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "karamell_tejkaramell",
+          "amount": 100
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 15500,
+          "source": "Zila Kávéház 'Meglepetés' Mákosguba torta – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "zserbo_torta",
+      "name": "Zserbó torta",
+      "category": "klasszikus_magyar",
+      "description": "Élesztős lapok diós-baracklekváros töltelékkel, csokoládé tetővel, torta formában.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 450
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 150
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "kokusz",
+      "name": "Kókusztorta",
+      "category": "klasszikus",
+      "description": "Kókuszos piskóta, kókuszos krém, kókuszreszelékkel borítva.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "kokuszreszelek",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 100
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "dios",
+      "name": "Diótorta",
+      "category": "klasszikus_magyar",
+      "description": "Diós piskóta, rumos diós főzött krém.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 220
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 30
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 10300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 16400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 31400,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "red_velvet",
+      "name": "Red velvet torta",
+      "category": "nemzetkozi",
+      "description": "Vörös, enyhén kakaós író-olajos piskóta krémsajtos krémmel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 350
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 15
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "joghurt",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "szodabikarbona",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "krem_sajt",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "vanilia_kivonat",
+          "amount": 10
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "repatorta",
+      "name": "Répatorta (carrot cake)",
+      "category": "nemzetkozi",
+      "description": "Fűszeres répás-diós piskóta, krémsajtos krém.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "barna_cukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 220
+        },
+        {
+          "ingredient_id": "sargarepa",
+          "amount": 350
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "fahej",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 12
+        },
+        {
+          "ingredient_id": "krem_sajt",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 250
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 15500,
+          "source": "Zila Kávéház 'Meglepetés' Répa torta – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "oreo",
+      "name": "Oreo torta",
+      "category": "csokolades",
+      "description": "Kakaós piskóta kekszdarabos mascarponés-tejszínes krémmel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 160
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "oreo_keksz",
+          "amount": 462
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 4
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "mogyoros_csoki",
+      "name": "Mogyorós-csokoládés torta (Kinder jellegű)",
+      "category": "csokolades",
+      "description": "Kakaós piskóta, mogyorókrémes és tejes krém, tejcsokoládé bevonat.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 140,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 160
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "mogyorokrem",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "tejcsokolade",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "mogyoro",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 4
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 15500,
+          "source": "Zila Kávéház 'Meglepetés' Kinder csokoládé torta – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "sos_karamell",
+      "name": "Sós karamellás torta",
+      "category": "csokolades",
+      "description": "Karamellás piskóta, sós karamell és karamellás tejszínes krém.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "barna_cukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 700
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "tejcsokolade",
+          "amount": 100
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "pisztacia_malna",
+      "name": "Pisztáciás-málnás mousse torta",
+      "category": "mousse_premium",
+      "description": "Pisztáciás piskóta, málnás betét, pisztácia mousse, tükörglazúr.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 300,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia",
+        "szilikon_forma",
+        "botmixer"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "mandulaliszt",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "pisztaciakrem",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 600
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 14
+        },
+        {
+          "ingredient_id": "malna_fagyasztott",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "glukozszirup",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "pisztacia",
+          "amount": 30
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 18000,
+          "source": "Zila Kávéház prémium francia desszert torta (csokoládés-málna, referencia) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "tripla_csoki_mousse",
+      "name": "Tripla csokoládé mousse torta",
+      "category": "mousse_premium",
+      "description": "Ét-, tej- és fehércsokoládé mousse rétegek brownie alapon.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 300,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia",
+        "szilikon_forma"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "couverture_et",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "tejcsokolade",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 900
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 10
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 19900,
+          "source": "Zila Kávéház Tripla csokoládé málnával – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "gyumolcstorta_tejszines",
+      "name": "Tejszínes gyümölcstorta",
+      "category": "gyumolcsos",
+      "description": "Vaníliás piskóta tejszínhabbal és friss vegyes gyümölccsel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 100,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 750
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "habfixalo",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "vegyes_gyumolcs",
+          "amount": 700
+        },
+        {
+          "ingredient_id": "tortazsele",
+          "amount": 12
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 10,
+          "price_huf": 9300,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 16,
+          "price_huf": 14800,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        },
+        {
+          "slices": 32,
+          "price_huf": 28200,
+          "source": "Zila Kávéház (cukrászda) – https://zilakavehaz.hu/cukraszat/tortaink-sutemenyeink/",
+          "city": "Budapest",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "naked_cake_vanilia",
+      "name": "Naked cake vaníliás bogyós",
+      "category": "alkalmi_eskuvoi",
+      "description": "Magas vaníliás piskóta-rétegek mascarponés krémmel, félig csupasz oldallal, bogyós gyümölccsel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 240
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 240
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 12
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "vanilia_rud",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "malna",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eper",
+          "amount": 250
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "fondant_alap",
+      "name": "Fondantos egyedi torta (vaníliás-csokis alap)",
+      "category": "alkalmi_eskuvoi",
+      "description": "Ganache-sal élezett, fondanttal bevont alap egyedi/figurás díszítéshez.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 300,
+      "default_tool_ids": [
+        "robotgep",
+        "tortaforma_22",
+        "forgotanyer",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "suto",
+        "fondant_nyujto",
+        "fondant_simito",
+        "tortakarika_allithato"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "fondant_feher",
+          "amount": 700
+        },
+        {
+          "ingredient_id": "kukoricakemenyito",
+          "amount": 30
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 24000,
+          "source": "Árlexikon: díszített/egyedi torta 12–16 szelet 18–28 eFt (középérték) – https://arlexikon.hu/mennyibe-kerul-egy-szuletesnapi-torta-rendelesre/",
+          "city": "Országos",
+          "date": "2025-10"
+        }
+      ]
+    },
+    {
+      "id": "habcsok_pavlova_torta",
+      "name": "Pavlova torta",
+      "category": "gyumolcsos",
+      "description": "Ropogós kívül, puha belül habcsókalap tejszínhabbal és friss gyümölccsel.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 200,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "habzsak_csorek",
+        "tortakarton_doboz"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 330
+        },
+        {
+          "ingredient_id": "kukoricakemenyito",
+          "amount": 15
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "vegyes_gyumolcs",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 250
+        }
+      ],
+      "market_prices": [
+        {
+          "slices": 12,
+          "price_huf": 12190,
+          "source": "Sommer Cukrászda (20 cm, 12 szelet alapár) – https://sommer-cukraszda.hu/termekek/tortak/",
+          "city": "Budapest (Pest megye)",
+          "date": "2026-12"
+        }
+      ]
+    }
+  ]
+}

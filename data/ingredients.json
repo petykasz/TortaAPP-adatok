@@ -1,0 +1,623 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "price_note": "Tájékoztató bolti árak (2026. dec., Tesco/Auchan/Aldi/Lidl szint, KSH átlagok alapján, részben becslés). A felhasználó a saját vásárlásával felülírja.",
+  "ingredients": [
+    {
+      "id": "liszt_bl55",
+      "name": "Finomliszt BL55",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 250
+    },
+    {
+      "id": "liszt_retes",
+      "name": "Rétesliszt",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 290
+    },
+    {
+      "id": "mandulaliszt",
+      "name": "Mandulaliszt",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 1290
+    },
+    {
+      "id": "kukoricakemenyito",
+      "name": "Kukoricakeményítő (étkezési)",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 250,
+      "package_price_huf": 450
+    },
+    {
+      "id": "sutopor",
+      "name": "Sütőpor",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 12,
+      "package_price_huf": 60
+    },
+    {
+      "id": "szodabikarbona",
+      "name": "Szódabikarbóna",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 50,
+      "package_price_huf": 150
+    },
+    {
+      "id": "kakaopor",
+      "name": "Holland kakaópor",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 890
+    },
+    {
+      "id": "pudingpor_vanilia",
+      "name": "Vaníliás pudingpor",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 40,
+      "package_price_huf": 160
+    },
+    {
+      "id": "piskotatorta_keksz",
+      "name": "Háztartási keksz",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 450
+    },
+    {
+      "id": "babpiskota",
+      "name": "Babapiskóta",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 690
+    },
+    {
+      "id": "oreo_keksz",
+      "name": "Kakaós töltött keksz (Oreo típusú)",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 154,
+      "package_price_huf": 650
+    },
+    {
+      "id": "zabpehely",
+      "name": "Zabpehely",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 450
+    },
+    {
+      "id": "kristalycukor",
+      "name": "Kristálycukor",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 320
+    },
+    {
+      "id": "porcukor",
+      "name": "Porcukor",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 350
+    },
+    {
+      "id": "vaniliacukor",
+      "name": "Vaníliás cukor",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 10,
+      "package_price_huf": 60
+    },
+    {
+      "id": "vanilia_rud",
+      "name": "Vaníliarúd",
+      "category": "aroma",
+      "unit": "db",
+      "package_size": 1,
+      "package_price_huf": 1200
+    },
+    {
+      "id": "vanilia_kivonat",
+      "name": "Vaníliakivonat",
+      "category": "aroma",
+      "unit": "ml",
+      "package_size": 50,
+      "package_price_huf": 1890
+    },
+    {
+      "id": "mez",
+      "name": "Méz",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 2400
+    },
+    {
+      "id": "barna_cukor",
+      "name": "Nádcukor / barna cukor",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 690
+    },
+    {
+      "id": "glukozszirup",
+      "name": "Glükózszirup",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 1490
+    },
+    {
+      "id": "tojas",
+      "name": "Tojás (M)",
+      "category": "tojas",
+      "unit": "db",
+      "package_size": 10,
+      "package_price_huf": 650
+    },
+    {
+      "id": "vaj",
+      "name": "Vaj 82%",
+      "category": "zsiradek",
+      "unit": "g",
+      "package_size": 250,
+      "package_price_huf": 1150
+    },
+    {
+      "id": "margarin_sutes",
+      "name": "Sütőmargarin",
+      "category": "zsiradek",
+      "unit": "g",
+      "package_size": 250,
+      "package_price_huf": 450
+    },
+    {
+      "id": "napraforgo_olaj",
+      "name": "Napraforgó étolaj",
+      "category": "zsiradek",
+      "unit": "ml",
+      "package_size": 1000,
+      "package_price_huf": 850
+    },
+    {
+      "id": "tej",
+      "name": "Tej 2,8%",
+      "category": "tejtermek",
+      "unit": "ml",
+      "package_size": 1000,
+      "package_price_huf": 330
+    },
+    {
+      "id": "habtejszin",
+      "name": "Habtejszín 30%",
+      "category": "tejtermek",
+      "unit": "ml",
+      "package_size": 500,
+      "package_price_huf": 1100
+    },
+    {
+      "id": "tejfol",
+      "name": "Tejföl 20%",
+      "category": "tejtermek",
+      "unit": "g",
+      "package_size": 330,
+      "package_price_huf": 520
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone",
+      "category": "tejtermek",
+      "unit": "g",
+      "package_size": 250,
+      "package_price_huf": 1150
+    },
+    {
+      "id": "krem_sajt",
+      "name": "Krémsajt (Philadelphia típusú)",
+      "category": "tejtermek",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 990
+    },
+    {
+      "id": "turo",
+      "name": "Tehéntúró",
+      "category": "tejtermek",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 1290
+    },
+    {
+      "id": "joghurt",
+      "name": "Natúr joghurt",
+      "category": "tejtermek",
+      "unit": "g",
+      "package_size": 400,
+      "package_price_huf": 450
+    },
+    {
+      "id": "etcsokolade",
+      "name": "Étcsokoládé 50-60%",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 690
+    },
+    {
+      "id": "tejcsokolade",
+      "name": "Tejcsokoládé",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 590
+    },
+    {
+      "id": "feher_csokolade",
+      "name": "Fehér csokoládé",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 650
+    },
+    {
+      "id": "couverture_et",
+      "name": "Ét couverture 54% (cukrász)",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 7500
+    },
+    {
+      "id": "mogyorokrem",
+      "name": "Kakaós mogyorókrém",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 400,
+      "package_price_huf": 1690
+    },
+    {
+      "id": "dio",
+      "name": "Darált dió",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 1590
+    },
+    {
+      "id": "mogyoro",
+      "name": "Mogyoró (pörkölt)",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 1290
+    },
+    {
+      "id": "mandula_szeletelt",
+      "name": "Szeletelt mandula",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 890
+    },
+    {
+      "id": "pisztacia",
+      "name": "Pisztácia (hántolt)",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 1990
+    },
+    {
+      "id": "pisztaciakrem",
+      "name": "Pisztáciakrém / paszta",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 3490
+    },
+    {
+      "id": "mak_daralt",
+      "name": "Darált mák",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 690
+    },
+    {
+      "id": "kokuszreszelek",
+      "name": "Kókuszreszelék",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 590
+    },
+    {
+      "id": "gesztenyepure",
+      "name": "Gesztenyepüré",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 250,
+      "package_price_huf": 990
+    },
+    {
+      "id": "eper",
+      "name": "Eper (friss)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 1990
+    },
+    {
+      "id": "malna",
+      "name": "Málna (friss)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 125,
+      "package_price_huf": 890
+    },
+    {
+      "id": "malna_fagyasztott",
+      "name": "Málna (fagyasztott)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 300,
+      "package_price_huf": 1290
+    },
+    {
+      "id": "meggy_befott",
+      "name": "Meggybefőtt (lecsepegtetve)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 350,
+      "package_price_huf": 890
+    },
+    {
+      "id": "baracklekvar",
+      "name": "Sárgabaracklekvár",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 450,
+      "package_price_huf": 990
+    },
+    {
+      "id": "malnalekvar",
+      "name": "Málnalekvár",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 450,
+      "package_price_huf": 1190
+    },
+    {
+      "id": "citrom",
+      "name": "Citrom",
+      "category": "gyumolcs",
+      "unit": "db",
+      "package_size": 1,
+      "package_price_huf": 150
+    },
+    {
+      "id": "narancs",
+      "name": "Narancs",
+      "category": "gyumolcs",
+      "unit": "db",
+      "package_size": 1,
+      "package_price_huf": 150
+    },
+    {
+      "id": "alma",
+      "name": "Alma",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 450
+    },
+    {
+      "id": "sargarepa",
+      "name": "Sárgarépa",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 350
+    },
+    {
+      "id": "banan",
+      "name": "Banán",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 650
+    },
+    {
+      "id": "aszalt_szolo",
+      "name": "Mazsola",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 590
+    },
+    {
+      "id": "vegyes_gyumolcs",
+      "name": "Vegyes friss gyümölcs (díszítéshez)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 1990
+    },
+    {
+      "id": "zselatin_lap",
+      "name": "Zselatinlap",
+      "category": "zselatin_sures",
+      "unit": "db",
+      "package_size": 12,
+      "package_price_huf": 690
+    },
+    {
+      "id": "zselatin_por",
+      "name": "Zselatinpor",
+      "category": "zselatin_sures",
+      "unit": "g",
+      "package_size": 20,
+      "package_price_huf": 290
+    },
+    {
+      "id": "tortazsele",
+      "name": "Tortazselé por",
+      "category": "zselatin_sures",
+      "unit": "g",
+      "package_size": 12,
+      "package_price_huf": 120
+    },
+    {
+      "id": "habfixalo",
+      "name": "Habfixáló",
+      "category": "zselatin_sures",
+      "unit": "g",
+      "package_size": 10,
+      "package_price_huf": 120
+    },
+    {
+      "id": "rum",
+      "name": "Rum (sütéshez)",
+      "category": "aroma",
+      "unit": "ml",
+      "package_size": 500,
+      "package_price_huf": 2490
+    },
+    {
+      "id": "rumaroma",
+      "name": "Rumaroma",
+      "category": "aroma",
+      "unit": "ml",
+      "package_size": 38,
+      "package_price_huf": 150
+    },
+    {
+      "id": "kave_instant",
+      "name": "Instant kávé",
+      "category": "aroma",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 1490
+    },
+    {
+      "id": "kave_eszpresszo",
+      "name": "Eszpresszó kávé (főzött)",
+      "category": "aroma",
+      "unit": "ml",
+      "package_size": 1000,
+      "package_price_huf": 1200
+    },
+    {
+      "id": "fahej",
+      "name": "Őrölt fahéj",
+      "category": "aroma",
+      "unit": "g",
+      "package_size": 20,
+      "package_price_huf": 250
+    },
+    {
+      "id": "so",
+      "name": "Só",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 150
+    },
+    {
+      "id": "etelfestek_gel",
+      "name": "Gél ételfesték",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 20,
+      "package_price_huf": 990
+    },
+    {
+      "id": "marcipan",
+      "name": "Marcipán",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 1290
+    },
+    {
+      "id": "fondant_feher",
+      "name": "Fondant (fehér cukormassza)",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 3990
+    },
+    {
+      "id": "tojasfeherje_por",
+      "name": "Tojásfehérje por",
+      "category": "tojas",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 1990
+    },
+    {
+      "id": "cukorgyongy",
+      "name": "Szórócukor / cukorgyöngy",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 80,
+      "package_price_huf": 690
+    },
+    {
+      "id": "gumicukor",
+      "name": "Gumicukor",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 690
+    },
+    {
+      "id": "ostyakep_a4",
+      "name": "Ehető ostyakép A4 (nyomtatott)",
+      "category": "egyeb",
+      "unit": "db",
+      "package_size": 1,
+      "package_price_huf": 1500
+    },
+    {
+      "id": "arany_fust",
+      "name": "Ehető aranyfüst / csillámpor",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 2,
+      "package_price_huf": 1990
+    },
+    {
+      "id": "tejszinhab_spray",
+      "name": "Növényi habalap (pl. Hulala)",
+      "category": "tejtermek",
+      "unit": "ml",
+      "package_size": 1000,
+      "package_price_huf": 1590
+    },
+    {
+      "id": "karamell_tejkaramell",
+      "name": "Tejkaramell (dulce de leche)",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 400,
+      "package_price_huf": 1290
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "sizes": [
+    {
+      "slices": 8,
+      "diameter_cm": 18
+    },
+    {
+      "slices": 12,
+      "diameter_cm": 22
+    },
+    {
+      "slices": 16,
+      "diameter_cm": 24
+    },
+    {
+      "slices": 20,
+      "diameter_cm": 26
+    }
+  ],
+  "heights": [
+    {
+      "id": "alacsony",
+      "name": "Alacsony",
+      "height_cm": 6
+    },
+    {
+      "id": "normal",
+      "name": "Normál",
+      "height_cm": 8
+    },
+    {
+      "id": "magas",
+      "name": "Magas",
+      "height_cm": 10
+    },
+    {
+      "id": "extra_magas",
+      "name": "Extra magas",
+      "height_cm": 12
+    }
+  ]
+}

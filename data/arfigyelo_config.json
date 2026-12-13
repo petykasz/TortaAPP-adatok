@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-13",
+  "note": "Az Árfigyelő (arfigyelo.gvh.hu) adatcsatornájának beállításai. Ha a GVH megváltoztatja az oldalt, elég ezt a fájlt átírni: az app a 'Torták és árak frissítése' gombbal letölti.",
+  "enabled": true,
+  "base_url": "https://arfigyelo.gvh.hu/api",
+  "search_path": "/search?q={q}",
+  "product_path": "/product/{id}",
+  "auto_refresh_days": 7,
+  "fields": {
+    "products": "products",
+    "id": "id",
+    "name": "name",
+    "image": "imageUrl",
+    "unit": "unit",
+    "packaging": "packaging",
+    "chains": "pricesOfChainStores",
+    "chain_name": "name",
+    "chain_min_price": "productMinAmount",
+    "prices": "prices",
+    "price_amount": "amount",
+    "price_type": "type",
+    "normal_price_type": "NORMAL"
+  }
+}
