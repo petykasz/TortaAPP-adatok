@@ -25,31 +25,31 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 7
+          "amount": 9
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 225
+          "amount": 250
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 90
-        },
-        {
-          "ingredient_id": "liszt_bl55",
           "amount": 100
         },
         {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
           "ingredient_id": "vaj",
-          "amount": 205
+          "amount": 250
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 65
+          "amount": 120
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 8
+          "amount": 10
         },
         {
           "ingredient_id": "vaniliacukor",
@@ -526,35 +526,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 5
+          "amount": 6
         },
         {
           "ingredient_id": "vaj",
-          "amount": 105
+          "amount": 130
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 50
+          "amount": 60
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 150
+          "amount": 180
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 190
+          "amount": 250
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 105
+          "amount": 125
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 165
+          "amount": 200
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 85
+          "amount": 100
         }
       ],
       "market_prices": [
@@ -2347,7 +2347,7 @@
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 190
+          "amount": 240
         },
         {
           "ingredient_id": "liszt_bl55",
@@ -2355,7 +2355,7 @@
         },
         {
           "ingredient_id": "citrom",
-          "amount": 3.5
+          "amount": 4
         },
         {
           "ingredient_id": "vaj",
@@ -2363,15 +2363,19 @@
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 330
+          "amount": 500
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 250
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 6.5
+          "amount": 9
         },
         {
           "ingredient_id": "tortazsele",
-          "amount": 10
+          "amount": 12
         }
       ],
       "market_prices": [
@@ -5386,27 +5390,27 @@
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 415
+          "amount": 300
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 415
+          "amount": 350
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 85
+          "amount": 70
         },
         {
           "ingredient_id": "vanilia_rud",
-          "amount": 1.0
+          "amount": 1
         },
         {
           "ingredient_id": "malna",
-          "amount": 205
+          "amount": 125
         },
         {
           "ingredient_id": "eper",
-          "amount": 205
+          "amount": 200
         }
       ],
       "market_prices": [
@@ -6423,19 +6427,19 @@
         },
         {
           "ingredient_id": "marcipan",
-          "amount": 165
+          "amount": 120
         },
         {
           "ingredient_id": "pisztaciakrem",
-          "amount": 65
+          "amount": 50
         },
         {
           "ingredient_id": "mogyorokrem",
-          "amount": 165
+          "amount": 120
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 165
+          "amount": 120
         },
         {
           "ingredient_id": "habtejszin",
@@ -6443,7 +6447,7 @@
         },
         {
           "ingredient_id": "vaj",
-          "amount": 65
+          "amount": 50
         },
         {
           "ingredient_id": "zselatin_lap",
@@ -6761,15 +6765,11 @@
         },
         {
           "ingredient_id": "malna_fagyasztott",
-          "amount": 330
-        },
-        {
-          "ingredient_id": "malna",
-          "amount": 105
+          "amount": 400
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 250
+          "amount": 220
         },
         {
           "ingredient_id": "habtejszin",
@@ -7384,8 +7384,15 @@
         "source_count": 2,
         "whole_cake_price_per_slice": null,
         "shop_slice_price_median": 1278,
-        "estimated_price_huf": null,
-        "updated": "2026-12-14"
+        "estimated_price_huf": {
+          "8": 8000,
+          "10": 9900,
+          "12": 11600,
+          "16": 15000,
+          "20": 18400
+        },
+        "updated": "2026-12-14",
+        "estimate_basis": "becslés a pultban mért szeletárból (× 0.76, a többi torta teljes torta / szeletár arányának mediánja)"
       }
     },
     {

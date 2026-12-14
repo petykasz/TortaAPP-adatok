@@ -229,7 +229,7 @@
       "name": "Csokoládé csurgatás (drip)",
       "category": "drip",
       "unit": "torta",
-      "unit_price_huf": 290,
+      "unit_price_huf": 770,
       "labor_minutes_per_unit": 15,
       "ingredients": [
         {
@@ -247,7 +247,7 @@
       "name": "Színes fehércsokis csurgatás",
       "category": "drip",
       "unit": "torta",
-      "unit_price_huf": 330,
+      "unit_price_huf": 800,
       "labor_minutes_per_unit": 20,
       "ingredients": [
         {
@@ -269,7 +269,7 @@
       "name": "Tükörglazúr (teljes bevonat)",
       "category": "csokoladedisz",
       "unit": "torta",
-      "unit_price_huf": 990,
+      "unit_price_huf": 1490,
       "labor_minutes_per_unit": 40,
       "ingredients": [
         {
@@ -299,7 +299,7 @@
       "name": "Csokoládéforgács / reszelék",
       "category": "csokoladedisz",
       "unit": "torta",
-      "unit_price_huf": 250,
+      "unit_price_huf": 280,
       "labor_minutes_per_unit": 10,
       "ingredients": [
         {
@@ -313,7 +313,7 @@
       "name": "Csokoládé lapok / vitorlák",
       "category": "csokoladedisz",
       "unit": "db",
-      "unit_price_huf": 80,
+      "unit_price_huf": 100,
       "labor_minutes_per_unit": 5,
       "ingredients": [
         {
@@ -327,7 +327,7 @@
       "name": "Csokoládé kerítés / keret (oldal)",
       "category": "csokoladedisz",
       "unit": "torta",
-      "unit_price_huf": 740,
+      "unit_price_huf": 1140,
       "labor_minutes_per_unit": 40,
       "ingredients": [
         {
@@ -371,7 +371,7 @@
       "name": "Royal icing (tojásfehérjés cukormáz) díszítés",
       "category": "cukormaz",
       "unit": "torta",
-      "unit_price_huf": 170,
+      "unit_price_huf": 180,
       "labor_minutes_per_unit": 30,
       "ingredients": [
         {
@@ -389,7 +389,7 @@
       "name": "Cukormázas / csokis felirat",
       "category": "felirat_topper",
       "unit": "db",
-      "unit_price_huf": 50,
+      "unit_price_huf": 90,
       "labor_minutes_per_unit": 10,
       "ingredients": [
         {
@@ -407,7 +407,7 @@
       "name": "Vajkrém rózsa / spriccelt díszítés",
       "category": "cukormaz",
       "unit": "torta",
-      "unit_price_huf": 500,
+      "unit_price_huf": 520,
       "labor_minutes_per_unit": 30,
       "ingredients": [
         {
@@ -429,7 +429,7 @@
       "name": "Tejszínhab spriccelés (rozetták)",
       "category": "cukormaz",
       "unit": "torta",
-      "unit_price_huf": 330,
+      "unit_price_huf": 470,
       "labor_minutes_per_unit": 15,
       "ingredients": [
         {
@@ -451,7 +451,7 @@
       "name": "Fondant bevonat (teljes torta)",
       "category": "fondant",
       "unit": "torta",
-      "unit_price_huf": 2310,
+      "unit_price_huf": 2350,
       "labor_minutes_per_unit": 60,
       "ingredients": [
         {
@@ -469,7 +469,7 @@
       "name": "Fondant kivágott minták (csillag, pötty, levél)",
       "category": "fondant",
       "unit": "torta",
-      "unit_price_huf": 330,
+      "unit_price_huf": 380,
       "labor_minutes_per_unit": 30,
       "ingredients": [
         {
@@ -515,7 +515,7 @@
       "name": "Egyszerű fondant virág",
       "category": "virag",
       "unit": "db",
-      "unit_price_huf": 25,
+      "unit_price_huf": 30,
       "labor_minutes_per_unit": 5,
       "ingredients": [
         {
@@ -567,7 +567,7 @@
       "name": "Friss bogyós gyümölcs a tetőn",
       "category": "friss_gyumolcs",
       "unit": "torta",
-      "unit_price_huf": 1240,
+      "unit_price_huf": 1400,
       "labor_minutes_per_unit": 10,
       "ingredients": [
         {
@@ -585,7 +585,7 @@
       "name": "Friss vegyes gyümölcs + zselé",
       "category": "friss_gyumolcs",
       "unit": "torta",
-      "unit_price_huf": 1320,
+      "unit_price_huf": 1410,
       "labor_minutes_per_unit": 20,
       "ingredients": [
         {
@@ -603,7 +603,7 @@
       "name": "Karamellizált / kandírozott gyümölcs",
       "category": "friss_gyumolcs",
       "unit": "torta",
-      "unit_price_huf": 580,
+      "unit_price_huf": 140,
       "labor_minutes_per_unit": 25,
       "ingredients": [
         {
@@ -621,7 +621,7 @@
       "name": "Szórócukor / cukorgyöngy keverék",
       "category": "szorocukor",
       "unit": "torta",
-      "unit_price_huf": 290,
+      "unit_price_huf": 300,
       "labor_minutes_per_unit": 5,
       "ingredients": [
         {
