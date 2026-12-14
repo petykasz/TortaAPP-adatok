@@ -53,6 +53,7 @@ A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `ra
 - `cakes[].image_credit`: "Szerző, licenc, Wikimedia Commons". CC BY / CC BY-SA képeknél ezt az appban meg kell jeleníteni.
 - `cakes[].image_source_page`, `cakes[].image_license`: a forrásoldal és a licenc (opcionális mezők).
 - `data/images.json`: a képek teljes listája szerzővel, licenccel és licenc URL-lel, valamint a `missing` lista. Ezekhez a tortákhoz nem találtunk olyan szabad licencű képet, ami tényleg az adott tortát ábrázolja, ezért ott `image_url = null`, és az app helyőrzőt mutat.
+- Süteményképek (2026-12-14): `pastries.json` elemein ugyanazok a mezők vannak (`image_url`, `image_credit`, `image_source_page`, `image_license`). Az `images.json` `pastry_images` listája tartalmazza a szerzőt és a licencet, a `pastry_missing` lista pedig azokat a süteményeket, amelyekhez még nincs kép. Minden képet egyenként ellenőriztünk, hogy tényleg az adott süteményt vagy tortát mutassa.
 
 ## Tortánkénti piaci árak (2026-12-14 bővítés)
 - `cakes[].market_prices[]` új mezői: `source_id` (→ `market_prices.json` `sources[].id`), `type` (`egesz` = teljes torta ára adott szeletszámra, `szelet` = pultban mért szeletár, ekkor `slices = 1`), `note`.

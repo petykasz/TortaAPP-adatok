@@ -3009,8 +3009,8 @@
       "name": "Túrótorta (barackos)",
       "category": "turos",
       "description": "Omlós alap, vaníliás túrókrém tejszínhabbal, sárgabarackkal.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apricot_cheesecake_%2822630448526%29.jpg?width=800",
+      "image_credit": "Karen and Brad Emerson, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -3269,7 +3269,9 @@
         "A túrót áttörjük, a cukorral, a vaníliás cukorral és a citromhéjjal kikeverjük, majd hozzáadjuk a zselatint és a felvert tejszínt.",
         "Az alapra baracklekvárt kenünk, és rásimítjuk a túrókrémet.",
         "Egy éjszakát hűtjük, majd barackkal díszítjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Apricot_cheesecake_%2822630448526%29.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "rakoczi_turos",
@@ -5473,8 +5475,8 @@
       "name": "Tejszínes gyümölcstorta",
       "category": "gyumolcsos",
       "description": "Vaníliás piskóta tejszínhabbal és friss vegyes gyümölccsel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sliced_fruit_on_a_cream_cake.jpg?width=800",
+      "image_credit": "OKJaguar, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 100,
@@ -5653,7 +5655,9 @@
         "A tejszínt a porcukorral és a habfixálóval kemény habbá verjük.",
         "Rétegezzük a lapokat habbal és felvágott gyümölccsel.",
         "A tetejét gyümölccsel kirakjuk, és tortazselével bevonjuk."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Sliced_fruit_on_a_cream_cake.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "naked_cake_vanilia",
@@ -5968,8 +5972,8 @@
       "name": "Somlói galuska torta",
       "category": "klasszikus_magyar",
       "description": "Vaníliás, diós és kakaós piskótarétegek rumos szirupban, vaníliakrém, mazsola, csokoládéöntet és tejszínhab.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soml%C3%B3i_galuska.jpg?width=800",
+      "image_credit": "Toben, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -6160,15 +6164,17 @@
         "Vaníliakrémet főzünk zselatinnal, majd a felvert tejszín egy részét beleforgatjuk.",
         "Rétegezzük: lap, szirup, krém, dió, mazsola. Egy éjszakát hűtjük.",
         "Csokoládéöntettel és tejszínhabbal díszítjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Soml%C3%B3i_galuska.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "mezes_kremes_torta",
       "name": "Mézes krémes torta",
       "category": "klasszikus_magyar",
       "description": "Mézes lapok grízes-vajas krémmel és baracklekvárral, torta formában.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Honey_cake_Medovik.jpg?width=800",
+      "image_credit": "insatiablemunch (Flickr), vágta: Off-shell, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -6282,15 +6288,17 @@
         "A tejből és a grízből sűrű krémet főzünk, kihűtjük, és a habosra kevert vajjal és cukorral összekeverjük.",
         "Rétegezzük: lap, lekvár, krém.",
         "Egy éjszakát pihentetjük, hogy a lapok megpuhuljanak."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Honey_cake_Medovik.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "ludlab",
       "name": "Lúdláb torta",
       "category": "klasszikus_magyar",
       "description": "Kakaós piskóta, meggyes csokoládés vajkrém és vaníliás krém, csokoládé tető.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludlab-torta.JPG?width=800",
+      "image_credit": "Illustratedjc, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -6472,15 +6480,17 @@
         "A vaníliás krémet megfőzzük, majd kihűtve a vajjal habosítjuk, és felét csokoládéval ízesítjük.",
         "A lapra a csokoládés krém kerül, belenyomkodjuk a rumos meggyet, majd a vaníliás krémet rásimítjuk.",
         "A tetejét csokoládé ganache-sal bevonjuk, és hűtjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Ludlab-torta.JPG",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "raffaello",
       "name": "Raffaello torta",
       "category": "csokolades",
       "description": "Kókuszos-mandulás piskóta fehércsokoládés kókuszkrémmel, kókuszreszelékkel borítva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello-deser.jpg?width=800",
+      "image_credit": "Ewkaa, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -6644,15 +6654,17 @@
         "A fehér csokoládét a tejszín egy részével felolvasztjuk, kihűtjük, majd a mascarponéval, a zselatinnal és a felvert tejszínnel krémmé keverjük, és kókuszt adunk hozzá.",
         "Rétegezzük a lapokkal.",
         "Körbekenjük, kókuszreszelékkel beborítjuk, és egész mandulával díszítjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Raffaello-deser.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "bounty",
       "name": "Bounty torta",
       "category": "csokolades",
       "description": "Kakaós piskóta, kókuszos tejszínes krém, étcsokoládé ganache.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegan_chocolate_and_coconut_cake_%283076406391%29.jpg?width=800",
+      "image_credit": "Josefine Stenudd, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -6782,7 +6794,9 @@
         "A kókusztejet a fehér csokoládéval és a zselatinnal felmelegítjük, majd belekeverjük a kókuszreszeléket és a felvert tejszínt.",
         "Rétegezzük a lapokkal.",
         "Étcsokoládé ganache-sal bevonjuk."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Vegan_chocolate_and_coconut_cake_%283076406391%29.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "mozart",
@@ -7048,8 +7062,8 @@
       "name": "Narancsos csokoládétorta (trüffel)",
       "category": "csokolades",
       "description": "Kakaós piskóta narancsos sziruppal, étcsokoládé trüffelkrém, kandírozott narancshéj.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_and_Orange_Sponge_Cake_%284849308778%29.jpg?width=800",
+      "image_credit": "bongo vongo, CC BY-SA 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -7153,15 +7167,17 @@
         "A csokoládét a forró tejszínnel ganache-sá keverjük, kihűtjük, majd a vajjal krémesre verjük, és narancshéjjal ízesítjük.",
         "A lapokat meglocsoljuk sziruppal, és megtöltjük a krémmel.",
         "Kandírozott narancshéjjal díszítjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_and_Orange_Sponge_Cake_%284849308778%29.jpg",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "malnas_csoki",
       "name": "Málnás csokoládétorta",
       "category": "csokolades",
       "description": "Kakaós piskóta, málnabetét, étcsokoládé mousse.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Three-layer_chocolate_and_raspberry_cake.jpg?width=800",
+      "image_credit": "Courtney Ellis, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -7277,15 +7293,17 @@
         "Étcsokoládé mousse-t készítünk olvasztott csokoládéból és felvert tejszínből.",
         "Rétegezzük: lap, mousse, málnabetét, mousse.",
         "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Three-layer_chocolate_and_raspberry_cake.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "mangos_maracuja_mousse",
       "name": "Mangós-maracujás mousse torta",
       "category": "mousse_premium",
       "description": "Kókuszos piskóta, mangó-maracuja betét, fehércsokis mousse, tükörglazúr.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_mousse_cake_%288201823494%29.jpg?width=800",
+      "image_credit": "jh_tan84, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 300,
@@ -7406,7 +7424,9 @@
         "A fehér csokoládé mousse-hoz a csokoládét zselatinnal megolvasztjuk, majd beleforgatjuk a felvert tejszínt.",
         "Szilikonformában összeállítjuk, és egy éjszakára lefagyasztjuk.",
         "Narancssárga tükörglazúrral bevonjuk."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Mango_mousse_cake_%288201823494%29.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "szabolcsi_almas_mak",
@@ -7897,8 +7917,8 @@
       "name": "Baszk sajttorta",
       "category": "nemzetkozi",
       "description": "Alap nélküli, magas hőfokon kívül karamellizáltra sütött krémsajtos torta.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basque-style_cheesecake_in_Pepito%2C_Tokyo.jpg?width=800",
+      "image_credit": "さえぼー, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 90,
@@ -7984,15 +8004,17 @@
         "Gyűrt sütőpapírral bélelt formába öntjük.",
         "230 °C-on 25–30 percig sütjük, amíg a teteje sötétre karamellizálódik, a közepe pedig remegős marad.",
         "Kihűtjük, és egy éjszakát pihentetjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Basque-style_cheesecake_in_Pepito%2C_Tokyo.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "malnas_sajttorta",
       "name": "Málnás sajttorta",
       "category": "nemzetkozi",
       "description": "Kekszalap, sült krémsajtos töltelék, málnazselé tető.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/White_chocolate_and_raspberry_cheesecake_tart.jpg?width=800",
+      "image_credit": "Dominique, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -8099,15 +8121,17 @@
         "A krémsajtos tölteléket ráöntjük, és vízfürdőben megsütjük.",
         "A málnát a cukorral és a zselatinnal zselévé főzzük.",
         "A kihűlt torta tetejére öntjük, és dermesztjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:White_chocolate_and_raspberry_cheesecake_tart.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "marcipan_torta",
       "name": "Marcipántorta",
       "category": "klasszikus",
       "description": "Vaníliás piskóta, baracklekvár, vaníliás vajkrém, marcipán bevonat.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marzipan_cake.jpg?width=800",
+      "image_credit": "sunrise (Flickr), CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 180,
@@ -8230,15 +8254,17 @@
         "Vaníliás pudingkrémet főzünk, kihűtjük, majd vajjal habosítjuk.",
         "A lapokat rummal meglocsoljuk, majd vékonyan lekvárral és vastagon krémmel rétegezzük.",
         "Körbekenjük, és kinyújtott marcipánnal bevonjuk."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Marzipan_cake.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "vegan_csoki",
       "name": "Vegán csokoládétorta",
       "category": "mentes",
       "description": "Tojás- és tejmentes kakaós piskóta, kókusztejes étcsokoládé krém.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegan_Chocolate_Cake_%283846344921%29.jpg?width=800",
+      "image_credit": "Vegan Feast Catering, CC BY 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -8375,15 +8401,17 @@
         "2 lapot sütünk 175 °C-on 30 percig.",
         "A csokoládét a forró kókusztejjel és a kókuszolajjal ganache-sá keverjük, majd hidegen kihabosítjuk.",
         "Rétegezzük, és körbekenjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Vegan_Chocolate_Cake_%283846344921%29.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "paleo_csoki",
       "name": "Lisztmentes (paleo) csokoládétorta",
       "category": "mentes",
       "description": "Glutén- és lisztmentes mandulás-csokoládés alap, étcsokoládé krém, cukorhelyettesítővel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flourless_chocolate_cake_picture.JPG?width=800",
+      "image_credit": "Nithyasrm, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -8487,15 +8515,17 @@
         "2 lapot sütünk 170 °C-on 25 percig.",
         "A csokoládét a forró tejszínnel ganache-sá keverjük, kihűtjük és felverjük.",
         "Rétegezzük, és körbekenjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Flourless_chocolate_cake_picture.JPG",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "grillazs_mezes",
       "name": "Mézes grillázstorta",
       "category": "klasszikus_magyar",
       "description": "Mézes piskóta, mézes-vajkaramellás krém, ropogós mézes dió/mandula grillázs.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MilotaiMezes2.JPG?width=800",
+      "image_credit": "Illustratedjc, CC BY-SA 3.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 200,
@@ -8590,7 +8620,9 @@
         "A cukor egy részéből és a mézből karamellt főzünk, majd belekeverjük a diót és a mandulát, és sütőpapíron kihűtjük. Ez a grillázs.",
         "Mézes-vajkaramellt főzünk, kihűtjük, és a mascarponéval, a felvert tejszínnel és a zselatinnal krémmé keverjük.",
         "Rétegezzük, és összetört grillázzsal díszítjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:MilotaiMezes2.JPG",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "sztracsatella",
@@ -8813,8 +8845,8 @@
       "name": "Mangós túrótorta",
       "category": "turos",
       "description": "Piskóta, vaníliás túrókrém, mangózselé tető.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_Cheesecake.jpg?width=800",
+      "image_credit": "Kirti Poddar, CC BY-SA 2.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 120,
@@ -8911,15 +8943,17 @@
         "A túrót a cukorral és a citromlével kikeverjük, majd hozzáadjuk a zselatin kétharmadát és a felvert tejszínt.",
         "Rásimítjuk a lapra, és dermesztjük.",
         "A mangópürét a maradék zselatinnal a tetejére öntjük, majd hűtjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Mango_Cheesecake.jpg",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "csokis_keksz",
       "name": "Csokis kekszes torta",
       "category": "csokolades",
       "description": "Sütés nélküli kakaós kekszrétegek csokoládés pudingkrémmel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalter_hund.jpg?width=800",
+      "image_credit": "Daniel Rentsch Danz, Public domain, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 90,
@@ -9039,15 +9073,17 @@
         "Tortakarikában rétegezzük: rumos tejbe mártott keksz, krém.",
         "A tetejét olvasztott csokoládé és tejszín ganache-ával bevonjuk.",
         "Egy éjszakát hűtjük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Kalter_hund.jpg",
+      "image_license": "Public domain"
     },
     {
       "id": "truffel_csoki",
       "name": "Trüffeltorta",
       "category": "csokolades",
       "description": "Vékony kakaós piskóta, magas étcsokoládé trüffelkrém, kakaóval szórva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_truffle_cake.jpg?width=800",
+      "image_credit": "Sanika Dhumal, CC BY-SA 4.0, Wikimedia Commons",
       "base_slices": 12,
       "base_height_cm": 8,
       "prep_minutes": 150,
@@ -9178,7 +9214,9 @@
         "A couverture-t a forró tejszínnel, a glükózzal és a vajjal trüffelkrémmé keverjük, majd rummal ízesítjük.",
         "A krémet a piskótára öntjük, és egy éjszakát dermesztjük.",
         "Kakaóval megszórva melegített késsel szeleteljük."
-      ]
+      ],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_truffle_cake.jpg",
+      "image_license": "CC BY-SA 4.0"
     }
   ]
 }
