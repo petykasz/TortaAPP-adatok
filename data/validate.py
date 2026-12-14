@@ -40,3 +40,29 @@ for c in cakes:
     row = [cost(c["ingredients"], (diam[n] / base_d) ** 2) for n in diam]
     tall = cost(c["ingredients"], 12 / c["base_height_cm"])
     print(f"{c['name'][:42]:42} " + " ".join(f"{v:9.0f}" for v in row) + f"  {tall:9.0f}")
+
+# --- Sütemények és időszakok ---
+pas = load("pastries.json")["pastries"]
+seasons = load("seasons.json")
+sids = {s["id"] for s in seasons["seasons"]} | {"egesz_ev"}
+perr = []
+for p in pas:
+    if p["id"] in ids: perr.append(f"duplikált id (torta/sütemény) {p['id']}")
+    ids.add(p["id"]); check_ids(p["id"], p["ingredients"])
+    perr += [f"{p['id']}: ismeretlen időszak {s}" for s in p["seasons"] if s not in sids]
+    perr += [f"{p['id']}: ismeretlen tool {t}" for t in p.get("default_tool_ids", []) if t not in tools]
+    if not p.get("steps"): perr.append(f"{p['id']}: nincs elkészítési leírás")
+    y = p["yield"]
+    if not any(o["factor"] == 1 for o in y["options"]): perr.append(f"{p['id']}: nincs factor=1 opció")
+    for m in p["market_prices"]:
+        if m["source_id"] not in src: perr.append(f"{p['id']}: ismeretlen source_id {m['source_id']}")
+for c in cakes:
+    perr += [f"{c['id']}: ismeretlen időszak {s}" for s in c.get("seasons", []) if s not in sids]
+    if not c.get("steps"): perr.append(f"{c['id']}: nincs elkészítési leírás")
+perr += errors
+if perr:
+    print("\n".join(perr)); sys.exit(1)
+print(f"\nOK: {len(pas)} sütemény, {len(seasons['seasons'])} időszak")
+for p in pas:
+    base = [o for o in p["yield"]["options"] if o["factor"] == 1][0]
+    print(f"{p['name'][:42]:42} {base['name'][:22]:22} {cost(p['ingredients']):8.0f} Ft")

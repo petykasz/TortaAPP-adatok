@@ -67,3 +67,13 @@ A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `ra
 - `ingredients[].allergens`: lista ezekből: `gluten`, `tej`, `tojas`, `diofelek`, `foldimogyoro`, `szoja`, `szezam`. Üres lista = nincs fő allergén. A tipikus bolti terméket veszi alapul, a nyomokban előforduló allergéneket nem jelöli.
 - `decorations[].allergens`: csak a recept nélküli (vásárolt) díszeknél. A recept alapú díszek allergénjeit az app az összetevőkből számolja.
 - A torta allergénjei = az összetevők és a kiválasztott díszek allergénjeinek uniója.
+
+## Sütemények és időszakok (2026-12-14)
+- `cakes[]` új mezői: `type: "torta"`, `seasons: [...]`, `steps: [...]` (elkészítés lépésenként).
+- `data/pastries.json` → `pastries[]`: ugyanaz a szerkezet, mint a tortáknál (`id, name, category, description, image_url, image_credit, prep_minutes, default_tool_ids, ingredients, steps, market_prices, market_summary`), plusz:
+  - `type: "sutemeny"`, `category`: bejgli | aprosutemeny | szeletes | peksutemeny | kalacs | retes | desszert | sos
+  - `seasons: [...]`
+  - `yield`: `{base_unit: tepsi|rud|db|adag, base_label, base_pieces, base_weight_g, options:[{id, name, factor, pieces}]}`. Mennyiség = `amount × factor`.
+  - `market_prices[]`: `{unit: db|kg|rud, quantity, price_huf, source, city, date, source_id, type: db|kg|rud|bolti, note}`. A `bolti` (szupermarket) árak csak tájékoztatók, a mediánba nem számítanak.
+  - `market_summary`: `{source_count, price_per_piece:{min,median,max}, piece_label, estimated_price_huf:{option_id: Ft}, updated}` vagy `null`, ha nincs adat. A kg-os árakat a darabsúlyra (`base_weight_g / base_pieces`) számoltuk át, a bejgli rúdárakat 500 g-ról a 450 g-os rúdra.
+- `data/seasons.json`: `seasons[]` = `{id, name, theme, priority, start/end "MM-DD" vagy start_rule/end_rule "easter" + *_offset_days, highlight}`, valamint `easter_dates` (2026–2032). Ha `end < start`, az időszak átnyúlik az év végén. Átfedésnél a nagyobb `priority` nyer. Az `egesz_ev` nem időszak, csak azt jelzi, hogy nincs kiemelt szezonja.

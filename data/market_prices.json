@@ -179,6 +179,60 @@
       "city": "Budapest",
       "accessed": "2026-12-14",
       "price_list_date": "2026-12"
+    },
+    {
+      "id": "penzcentrum_bejgli2026",
+      "name": "Pénzcentrum – Bejgli-körkép 2026",
+      "url": "https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+      "type": "osszesites",
+      "city": "Országos",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "eszterhazi",
+      "name": "Eszter-Házi Cukrászda és Fagyizó – árlista",
+      "url": "https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+      "type": "cukraszda",
+      "city": "n.a.",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "retesbolt",
+      "name": "Rétesbolt és Cukrászda – kínálat",
+      "url": "https://retesboltescukraszda.hu/kinalatunk/",
+      "type": "cukraszda",
+      "city": "Szigetszentmiklós",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "fadrusz",
+      "name": "Fadrusz Cukrászda – sütemények",
+      "url": "https://fadruszcukraszda.hu/sutemenyek/",
+      "type": "cukraszda",
+      "city": "Budapest",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "szamos_budaors",
+      "name": "Budaörsi Szamos Cukrászda – kínálat",
+      "url": "https://www.szamoscukraszda.hu/menu/",
+      "type": "cukraszda",
+      "city": "Budaörs",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "kifli_kalacs",
+      "name": "Kifli.hu – Rubók Pékség fonott kalács 500 g",
+      "url": "https://www.kifli.hu/118554-braided-sweet-bread",
+      "type": "bolti",
+      "city": "Online",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
     }
   ],
   "segments": [
