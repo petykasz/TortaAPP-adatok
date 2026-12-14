@@ -6,17 +6,17 @@ Az Android app első indításkor ezeket a JSON fájlokat importálja. A séma a
 |---|---|
 | `ingredients.json` | 77 alapanyag, kategória, kiszerelés, tájékoztató bolti ár (2026. dec.) |
 | `cakes.json` | 33 torta (klasszikus magyar, nemzetközi, gyümölcsös, csokis, mousse, alkalmi), receptösszetevők az alapméretre, piaci árak forrással |
-| `sizes.json` | 8 / 12 / 16 / 20 szelet ↔ átmérő; 4 magasság (6/8/10/12 cm) |
+| `sizes.json` | 8 / 10 / 12 / 16 / 20 szelet ↔ 16 / 18 / 20 / 22 / 24 cm; 4 magasság (6/8/10/12 cm) |
 | `decorations.json` | 55 díszítés 13 kategóriában (figura, habcsók, macaron, drip, csoki, cukormáz, fondant, virág, gyümölcs, szórócukor, felirat/topper, gyertya, egyéb) |
 | `tools.json` | 21 munkaeszköz ár + várható használatszám (amortizáció) |
 | `market_prices.json` | piaci árkutatás: források, szegmensenkénti ársávok méretenként, szeletár, felárak |
 | `validate.py` | ellenőrző script + alapanyagköltség-táblázat (`python3 data/validate.py`) |
 
 ## Skálázás
-Alapméret minden tortánál: `base_slices = 12` (22 cm), `base_height_cm = 8`.
+Alapméret minden tortánál: `base_slices = 12` (20 cm), `base_height_cm = 8`.
 
 ```
-faktor = (átmérő / 22)² × (magasság / 8)
+faktor = (átmérő / 20)² × (magasság / 8)
 mennyiség = amount × faktor
 anyagköltség = Σ package_price_huf / package_size × mennyiség
 ```
@@ -44,7 +44,7 @@ anyagköltség = Σ package_price_huf / package_size × mennyiség
 A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `raw.githubusercontent.com/.../data/market_prices.json` fájlt, és az `updated` mező alapján eldöntheti, hogy újabb-e.
 
 ## Megjegyzések az adatokról
-- A receptmennyiségek szakmai becslések egy 22 cm-es, 8 cm magas tortára, nem konkrét forrásból másolt receptek.
+- A receptmennyiségek szakmai becslések egy 20 cm-es, 8 cm magas tortára, nem konkrét forrásból másolt receptek.
 - Az alapanyagárak egy része (liszt, cukor, tojás, tej, olaj) 2026. decemberi bolti/KSH adat, a többi becslés. Az app úgyis a felhasználó saját vásárlási árát használja.
 - A "házi tortás" ársáv becslés (a cukrászdai ár kb. 75–90%-a), mert nincs nyilvános összesítő róla.
 
@@ -60,5 +60,5 @@ A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `ra
   - `source_count`: hány forrásból van ár,
   - `whole_cake_price_per_slice`: {min, median, max} Ft/szelet a teljes tortás árakból,
   - `shop_slice_price_median`: a pultban mért szeletárak mediánja (ez jellemzően drágább a teljes tortánál),
-  - `estimated_price_huf`: {"8","12","16","20"} becsült piaci ár, medián × szeletszám × méretfaktor (1,04 / 1,00 / 0,97 / 0,95), 100 Ft-ra kerekítve. Ha nincs teljes tortás ár, `null`.
+  - `estimated_price_huf`: {"8","10","12","16","20"} becsült piaci ár, medián × szeletszám × méretfaktor (1,04 / 1,02 / 1,00 / 0,97 / 0,95), 100 Ft-ra kerekítve. Ha nincs teljes tortás ár, `null`.
 - A források 11 új cukrászdai árlistával bővültek (Budapest, Eger, Sopron, Székesfehérvár, Nyíregyháza, Kozármisleny, Zala megye). A Hoffer "-tól" árai induló árak, és 8 szeletre vannak felvéve. A Marján egész torta árai szeletár × 16.

@@ -1,22 +1,26 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "sizes": [
     {
       "slices": 8,
+      "diameter_cm": 16
+    },
+    {
+      "slices": 10,
       "diameter_cm": 18
     },
     {
       "slices": 12,
-      "diameter_cm": 22
+      "diameter_cm": 20
     },
     {
       "slices": 16,
-      "diameter_cm": 24
+      "diameter_cm": 22
     },
     {
       "slices": 20,
-      "diameter_cm": 26
+      "diameter_cm": 24
     }
   ],
   "heights": [

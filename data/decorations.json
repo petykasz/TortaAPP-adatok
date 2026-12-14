@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "decorations": [
     {
       "id": "figura_fondant_kicsi",
@@ -165,16 +165,16 @@
       "name": "Svájci / olasz habkorona leégetve (teljes tető)",
       "category": "habcsok",
       "unit": "torta",
-      "unit_price_huf": 350,
+      "unit_price_huf": 290,
       "labor_minutes_per_unit": 25,
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         }
       ]
     },
@@ -229,16 +229,16 @@
       "name": "Csokoládé csurgatás (drip)",
       "category": "drip",
       "unit": "torta",
-      "unit_price_huf": 350,
+      "unit_price_huf": 290,
       "labor_minutes_per_unit": 15,
       "ingredients": [
         {
           "ingredient_id": "etcsokolade",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 100
+          "amount": 85
         }
       ]
     },
@@ -247,20 +247,20 @@
       "name": "Színes fehércsokis csurgatás",
       "category": "drip",
       "unit": "torta",
-      "unit_price_huf": 400,
+      "unit_price_huf": 330,
       "labor_minutes_per_unit": 20,
       "ingredients": [
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 1
+          "amount": 0.8
         }
       ]
     },
@@ -269,28 +269,28 @@
       "name": "Tükörglazúr (teljes bevonat)",
       "category": "csokoladedisz",
       "unit": "torta",
-      "unit_price_huf": 1200,
+      "unit_price_huf": 990,
       "labor_minutes_per_unit": 40,
       "ingredients": [
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "glukozszirup",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 5
+          "amount": 4.0
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 1
+          "amount": 0.8
         }
       ]
     },
@@ -299,12 +299,12 @@
       "name": "Csokoládéforgács / reszelék",
       "category": "csokoladedisz",
       "unit": "torta",
-      "unit_price_huf": 300,
+      "unit_price_huf": 250,
       "labor_minutes_per_unit": 10,
       "ingredients": [
         {
           "ingredient_id": "etcsokolade",
-          "amount": 50
+          "amount": 40
         }
       ]
     },
@@ -327,12 +327,12 @@
       "name": "Csokoládé kerítés / keret (oldal)",
       "category": "csokoladedisz",
       "unit": "torta",
-      "unit_price_huf": 900,
+      "unit_price_huf": 740,
       "labor_minutes_per_unit": 40,
       "ingredients": [
         {
           "ingredient_id": "etcsokolade",
-          "amount": 200
+          "amount": 165
         }
       ]
     },
@@ -371,12 +371,12 @@
       "name": "Royal icing (tojásfehérjés cukormáz) díszítés",
       "category": "cukormaz",
       "unit": "torta",
-      "unit_price_huf": 200,
+      "unit_price_huf": 170,
       "labor_minutes_per_unit": 30,
       "ingredients": [
         {
           "ingredient_id": "porcukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "tojas",
@@ -407,20 +407,20 @@
       "name": "Vajkrém rózsa / spriccelt díszítés",
       "category": "cukormaz",
       "unit": "torta",
-      "unit_price_huf": 600,
+      "unit_price_huf": 500,
       "labor_minutes_per_unit": 30,
       "ingredients": [
         {
           "ingredient_id": "vaj",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 1
+          "amount": 0.8
         }
       ]
     },
@@ -429,20 +429,20 @@
       "name": "Tejszínhab spriccelés (rozetták)",
       "category": "cukormaz",
       "unit": "torta",
-      "unit_price_huf": 400,
+      "unit_price_huf": 330,
       "labor_minutes_per_unit": 15,
       "ingredients": [
         {
           "ingredient_id": "habtejszin",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "habfixalo",
-          "amount": 10
+          "amount": 8
         }
       ]
     },
@@ -451,16 +451,16 @@
       "name": "Fondant bevonat (teljes torta)",
       "category": "fondant",
       "unit": "torta",
-      "unit_price_huf": 2800,
+      "unit_price_huf": 2310,
       "labor_minutes_per_unit": 60,
       "ingredients": [
         {
           "ingredient_id": "fondant_feher",
-          "amount": 700
+          "amount": 580
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 1
+          "amount": 0.8
         }
       ]
     },
@@ -469,16 +469,16 @@
       "name": "Fondant kivágott minták (csillag, pötty, levél)",
       "category": "fondant",
       "unit": "torta",
-      "unit_price_huf": 400,
+      "unit_price_huf": 330,
       "labor_minutes_per_unit": 30,
       "ingredients": [
         {
           "ingredient_id": "fondant_feher",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 1
+          "amount": 0.8
         }
       ]
     },
@@ -567,16 +567,16 @@
       "name": "Friss bogyós gyümölcs a tetőn",
       "category": "friss_gyumolcs",
       "unit": "torta",
-      "unit_price_huf": 1500,
+      "unit_price_huf": 1240,
       "labor_minutes_per_unit": 10,
       "ingredients": [
         {
           "ingredient_id": "malna",
-          "amount": 125
+          "amount": 105
         },
         {
           "ingredient_id": "eper",
-          "amount": 200
+          "amount": 165
         }
       ]
     },
@@ -585,16 +585,16 @@
       "name": "Friss vegyes gyümölcs + zselé",
       "category": "friss_gyumolcs",
       "unit": "torta",
-      "unit_price_huf": 1600,
+      "unit_price_huf": 1320,
       "labor_minutes_per_unit": 20,
       "ingredients": [
         {
           "ingredient_id": "vegyes_gyumolcs",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "tortazsele",
-          "amount": 12
+          "amount": 10
         }
       ]
     },
@@ -603,16 +603,16 @@
       "name": "Karamellizált / kandírozott gyümölcs",
       "category": "friss_gyumolcs",
       "unit": "torta",
-      "unit_price_huf": 700,
+      "unit_price_huf": 580,
       "labor_minutes_per_unit": 25,
       "ingredients": [
         {
           "ingredient_id": "alma",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 100
+          "amount": 85
         }
       ]
     },
@@ -621,12 +621,12 @@
       "name": "Szórócukor / cukorgyöngy keverék",
       "category": "szorocukor",
       "unit": "torta",
-      "unit_price_huf": 350,
+      "unit_price_huf": 290,
       "labor_minutes_per_unit": 5,
       "ingredients": [
         {
           "ingredient_id": "cukorgyongy",
-          "amount": 40
+          "amount": 35
         }
       ]
     },
@@ -635,12 +635,12 @@
       "name": "Ehető aranyfüst / csillámpor",
       "category": "szorocukor",
       "unit": "torta",
-      "unit_price_huf": 1000,
+      "unit_price_huf": 830,
       "labor_minutes_per_unit": 10,
       "ingredients": [
         {
           "ingredient_id": "arany_fust",
-          "amount": 1
+          "amount": 0.8
         }
       ]
     },
@@ -649,12 +649,12 @@
       "name": "Pisztácia / mandula szórás",
       "category": "szorocukor",
       "unit": "torta",
-      "unit_price_huf": 600,
+      "unit_price_huf": 500,
       "labor_minutes_per_unit": 5,
       "ingredients": [
         {
           "ingredient_id": "pisztacia",
-          "amount": 30
+          "amount": 25
         }
       ]
     },
@@ -663,16 +663,16 @@
       "name": "Pörkölt mogyoró / grillázs morzsa",
       "category": "szorocukor",
       "unit": "torta",
-      "unit_price_huf": 400,
+      "unit_price_huf": 330,
       "labor_minutes_per_unit": 15,
       "ingredients": [
         {
           "ingredient_id": "mogyoro",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 40
+          "amount": 35
         }
       ]
     },
@@ -681,12 +681,12 @@
       "name": "Gumicukor / nyalóka díszítés",
       "category": "szorocukor",
       "unit": "torta",
-      "unit_price_huf": 700,
+      "unit_price_huf": 580,
       "labor_minutes_per_unit": 10,
       "ingredients": [
         {
           "ingredient_id": "gumicukor",
-          "amount": 200
+          "amount": 165
         }
       ]
     },
@@ -791,7 +791,7 @@
       "name": "Ehető tortacsipke",
       "category": "egyeb",
       "unit": "torta",
-      "unit_price_huf": 1500,
+      "unit_price_huf": 1240,
       "labor_minutes_per_unit": 40
     },
     {
@@ -799,7 +799,7 @@
       "name": "Izomalt cukordísz (üvegcukor, gömbök)",
       "category": "egyeb",
       "unit": "torta",
-      "unit_price_huf": 800,
+      "unit_price_huf": 660,
       "labor_minutes_per_unit": 40
     },
     {
@@ -823,7 +823,7 @@
       "name": "Airbrush (festékszórós) színátmenet",
       "category": "egyeb",
       "unit": "torta",
-      "unit_price_huf": 500,
+      "unit_price_huf": 410,
       "labor_minutes_per_unit": 20
     },
     {
