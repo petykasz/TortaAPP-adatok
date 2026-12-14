@@ -1027,6 +1027,26 @@
       "allergens": [],
       "sweetness": 2.0,
       "sweetness_note": "A sweetness a kristálycukorhoz viszonyított édesítőerő: 2.0 = feleannyi kell belőle. Tiszta eritrit kb. 0.7 (kb. 1,4-szer annyi kell), a boltban kapható keverékek 1:1 (1.0), 1:2 (2.0) vagy 1:4 (4.0, pl. Dia-Wellness 1:4) arányúak; a csomagon lévő arányt érdemes beállítani. Porcukor helyett is használható, ha porítjuk."
+    },
+    {
+      "id": "suritett_tej",
+      "name": "Sűrített tej (édesített)",
+      "category": "tejtermek",
+      "unit": "g",
+      "package_size": 397,
+      "package_price_huf": 899,
+      "allergens": [
+        "tej"
+      ]
+    },
+    {
+      "id": "pektin_nh",
+      "name": "NH pektin",
+      "category": "zselatin_sures",
+      "unit": "g",
+      "package_size": 50,
+      "package_price_huf": 1990,
+      "allergens": []
     }
   ],
   "allergen_note": "Allergének (gluten, tej, tojas, diofelek, foldimogyoro, szoja, szezam) a tipikus bolti termék alapján. Nyomokban előforduló allergéneket nem jelöl; a konkrét termék címkéje az irányadó."
