@@ -216,6 +216,20 @@
     },
     {
       "segment": "cukraszda_klasszikus",
+      "slices": 10,
+      "min_huf": 9200,
+      "typical_huf": 11000,
+      "max_huf": 12600,
+      "source_ids": [
+        "zila",
+        "sommer",
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Becslés: a 8 és 12 szeletes sáv átlaga"
+    },
+    {
+      "segment": "cukraszda_klasszikus",
       "slices": 12,
       "min_huf": 11000,
       "typical_huf": 12800,
@@ -271,6 +285,19 @@
     },
     {
       "segment": "cukraszda_egyedi",
+      "slices": 10,
+      "min_huf": 15000,
+      "typical_huf": 19000,
+      "max_huf": 24000,
+      "source_ids": [
+        "arlexikon",
+        "formatorta"
+      ],
+      "date": "2026-12",
+      "note": "Becslés: a 8 és 12 szeletes sáv átlaga"
+    },
+    {
+      "segment": "cukraszda_egyedi",
       "slices": 12,
       "min_huf": 18000,
       "typical_huf": 22000,
@@ -322,6 +349,18 @@
     },
     {
       "segment": "hazi_tortas",
+      "slices": 10,
+      "min_huf": 8500,
+      "typical_huf": 11500,
+      "max_huf": 15500,
+      "source_ids": [
+        "arlexikon"
+      ],
+      "date": "2026-12",
+      "note": "Becslés: a 8 és 12 szeletes sáv átlaga"
+    },
+    {
+      "segment": "hazi_tortas",
       "slices": 12,
       "min_huf": 10000,
       "typical_huf": 13500,
@@ -368,6 +407,19 @@
       ],
       "date": "2026-12",
       "note": "Zila prémium 12 szelet 18–20 eFt arányosítva; Aria Hotel 8 szelet 24 000 Ft"
+    },
+    {
+      "segment": "premium",
+      "slices": 10,
+      "min_huf": 16200,
+      "typical_huf": 22000,
+      "max_huf": 30000,
+      "source_ids": [
+        "zila",
+        "aria"
+      ],
+      "date": "2026-12",
+      "note": "Becslés: a 8 és 12 szeletes sáv átlaga"
     },
     {
       "segment": "premium",
@@ -507,5 +559,5 @@
       ]
     }
   ],
-  "cake_summary_note": "A cakes.json market_summary mezője tortánként: a teljes tortás árakból számolt Ft/szelet (min/medián/max), a pultban mért szeletár mediánja, és becsült ár 8/12/16/20 szeletre (medián × szelet × méretfaktor 1,04/1,00/0,97/0,95, 100 Ft-ra kerekítve)."
+  "cake_summary_note": "A cakes.json market_summary mezője tortánként: a teljes tortás árakból számolt Ft/szelet (min/medián/max), a pultban mért szeletár mediánja, és becsült ár 8/10/12/16/20 szeletre (medián × szelet × méretfaktor 1,04/1,02/1,00/0,97/0,95, 100 Ft-ra kerekítve)."
 }

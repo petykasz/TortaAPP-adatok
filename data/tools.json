@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "tools": [
     {
       "id": "robotgep",
@@ -28,7 +28,7 @@
     },
     {
       "id": "tortaforma_22",
-      "name": "Kapcsos tortaforma (22 cm)",
+      "name": "Kapcsos tortaforma (20 cm, alapméret)",
       "price_huf": 5000,
       "expected_uses": 300
     },

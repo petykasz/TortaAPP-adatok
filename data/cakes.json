@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-12-14",
-  "base_note": "Az összetevők a 12 szeletes, 22 cm átmérőjű, 8 cm magas alapméretre vonatkoznak.",
+  "base_note": "Az összetevők a 12 szeletes, 20 cm átmérőjű, 8 cm magas alapméretre vonatkoznak (méretek: 8 sz. 16 cm, 10 sz. 18 cm, 12 sz. 20 cm, 16 sz. 22 cm, 20 sz. 24 cm).",
   "cakes": [
     {
       "id": "dobos",
@@ -25,39 +25,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 9
+          "amount": 7
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 270
+          "amount": 225
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 110
+          "amount": 90
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "vaj",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 10
+          "amount": 8
         },
         {
           "ingredient_id": "vaniliacukor",
-          "amount": 10
+          "amount": 8
         },
         {
           "ingredient_id": "mogyoro",
-          "amount": 30
+          "amount": 25
         }
       ],
       "market_prices": [
@@ -235,6 +235,7 @@
         "shop_slice_price_median": 1515,
         "estimated_price_huf": {
           "8": 8600,
+          "10": 10600,
           "12": 12500,
           "16": 16100,
           "20": 19700
@@ -264,51 +265,51 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 8
+          "amount": 7
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "dio",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "tej",
-          "amount": 300
-        },
-        {
-          "ingredient_id": "kristalycukor",
-          "amount": 60
-        },
-        {
-          "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
-        },
-        {
-          "ingredient_id": "vaj",
           "amount": 250
         },
         {
+          "ingredient_id": "kristalycukor",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 35
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 205
+        },
+        {
           "ingredient_id": "rum",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "fondant_feher",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "mandula_szeletelt",
-          "amount": 50
+          "amount": 40
         }
       ],
       "market_prices": [
@@ -495,6 +496,7 @@
         "shop_slice_price_median": 1388,
         "estimated_price_huf": {
           "8": 8500,
+          "10": 10500,
           "12": 12300,
           "16": 15900,
           "20": 19500
@@ -524,35 +526,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "vaj",
-          "amount": 130
+          "amount": 105
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 230
+          "amount": 190
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 130
+          "amount": 105
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 100
+          "amount": 85
         }
       ],
       "market_prices": [
@@ -747,6 +749,7 @@
         "shop_slice_price_median": 1288,
         "estimated_price_huf": {
           "8": 8400,
+          "10": 10300,
           "12": 12100,
           "16": 15600,
           "20": 19200
@@ -778,43 +781,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "vaj",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "rum",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 60
+          "amount": 50
         }
       ],
       "market_prices": [
@@ -866,6 +869,7 @@
         "shop_slice_price_median": 950,
         "estimated_price_huf": {
           "8": 6100,
+          "10": 7500,
           "12": 8800,
           "16": 11400,
           "20": 14000
@@ -897,47 +901,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "gesztenyepure",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "vaj",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "rum",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 50
+          "amount": 40
         }
       ],
       "market_prices": [
@@ -1068,6 +1072,7 @@
         "shop_slice_price_median": 1280,
         "estimated_price_huf": {
           "8": 7500,
+          "10": 9200,
           "12": 10900,
           "16": 14100,
           "20": 17200
@@ -1099,43 +1104,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 9
+          "amount": 7
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 230
+          "amount": 190
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "tej",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "vanilia_rud",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 8
+          "amount": 6.5
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "aszalt_szolo",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "rum",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 30
+          "amount": 25
         }
       ],
       "market_prices": [
@@ -1274,6 +1279,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 7600,
+          "10": 9300,
           "12": 11000,
           "16": 14200,
           "20": 17400
@@ -1303,51 +1309,51 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 8
+          "amount": 7
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 15
+          "amount": 12
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "malnalekvar",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "rum",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "narancs",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "fondant_feher",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 2
+          "amount": 1.7
         },
         {
           "ingredient_id": "vaj",
-          "amount": 60
+          "amount": 50
         }
       ],
       "market_prices": [
@@ -1508,6 +1514,7 @@
         "shop_slice_price_median": 1274,
         "estimated_price_huf": {
           "8": 8100,
+          "10": 10000,
           "12": 11700,
           "16": 15100,
           "20": 18500
@@ -1539,47 +1546,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 160
+          "amount": 130
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 750
+          "amount": 620
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "meggy_befott",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "kukoricakemenyito",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "rum",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "habfixalo",
-          "amount": 10
+          "amount": 8
         }
       ],
       "market_prices": [
@@ -1720,6 +1727,7 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 7700,
+          "10": 9400,
           "12": 11100,
           "16": 14400,
           "20": 17600
@@ -1751,39 +1759,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "babpiskota",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "kave_eszpresszo",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "rum",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -1923,6 +1931,7 @@
         "shop_slice_price_median": 1236,
         "estimated_price_huf": {
           "8": 9800,
+          "10": 12000,
           "12": 14200,
           "16": 18300,
           "20": 22400
@@ -1952,35 +1961,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "napraforgo_olaj",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "vaj",
-          "amount": 50
+          "amount": 40
         }
       ],
       "market_prices": [
@@ -2149,6 +2158,7 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 8100,
+          "10": 9900,
           "12": 11700,
           "16": 15100,
           "20": 18500
@@ -2180,47 +2190,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 160
+          "amount": 130
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "vanilia_rud",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "tej",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "eper",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -2301,6 +2311,7 @@
         "shop_slice_price_median": 1180,
         "estimated_price_huf": {
           "8": 7500,
+          "10": 9200,
           "12": 10800,
           "16": 14000,
           "20": 17200
@@ -2332,35 +2343,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 230
+          "amount": 190
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "citrom",
-          "amount": 4
+          "amount": 3.5
         },
         {
           "ingredient_id": "vaj",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 8
+          "amount": 6.5
         },
         {
           "ingredient_id": "tortazsele",
-          "amount": 12
+          "amount": 10
         }
       ],
       "market_prices": [
@@ -2506,6 +2517,7 @@
         "shop_slice_price_median": 1230,
         "estimated_price_huf": {
           "8": 7500,
+          "10": 9200,
           "12": 10800,
           "16": 14000,
           "20": 17200
@@ -2537,39 +2549,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "joghurt",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "malna_fagyasztott",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "malna",
-          "amount": 125
+          "amount": 105
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 12
+          "amount": 10.0
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         }
       ],
       "market_prices": [
@@ -2680,6 +2692,7 @@
         "shop_slice_price_median": 1080,
         "estimated_price_huf": {
           "8": 6600,
+          "10": 8100,
           "12": 9500,
           "16": 12300,
           "20": 15000
@@ -2711,43 +2724,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "meggy_befott",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "kukoricakemenyito",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -2828,6 +2841,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 9800,
+          "10": 12000,
           "12": 14200,
           "16": 18300,
           "20": 22400
@@ -2859,15 +2873,15 @@
       "ingredients": [
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "vaj",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 50
+          "amount": 40
         },
         {
           "ingredient_id": "tojas",
@@ -2875,31 +2889,31 @@
         },
         {
           "ingredient_id": "turo",
-          "amount": 750
+          "amount": 620
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 10
+          "amount": 8.5
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "vaniliacukor",
-          "amount": 10
+          "amount": 8
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 150
+          "amount": 125
         }
       ],
       "market_prices": [
@@ -3084,6 +3098,7 @@
         "shop_slice_price_median": 1080,
         "estimated_price_huf": {
           "8": 9100,
+          "10": 11100,
           "12": 13100,
           "16": 16900,
           "20": 20700
@@ -3113,43 +3128,43 @@
       "ingredients": [
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "vaj",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "turo",
-          "amount": 750
+          "amount": 620
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "tejfol",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 200
+          "amount": 165
         }
       ],
       "market_prices": [
@@ -3202,6 +3217,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 10300,
+          "10": 12700,
           "12": 14900,
           "16": 19300,
           "20": 23600
@@ -3228,39 +3244,39 @@
       "ingredients": [
         {
           "ingredient_id": "piskotatorta_keksz",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "vaj",
-          "amount": 110
+          "amount": 90
         },
         {
           "ingredient_id": "krem_sajt",
-          "amount": 800
+          "amount": 660
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "tejfol",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "kukoricakemenyito",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "vanilia_kivonat",
-          "amount": 10
+          "amount": 8
         }
       ],
       "market_prices": [
@@ -3381,6 +3397,7 @@
         "shop_slice_price_median": 1282,
         "estimated_price_huf": {
           "8": 7900,
+          "10": 9700,
           "12": 11400,
           "16": 14700,
           "20": 18000
@@ -3412,35 +3429,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 10
+          "amount": 8
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "tej",
-          "amount": 700
+          "amount": 580
         },
         {
           "ingredient_id": "vanilia_rud",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 8
+          "amount": 6.5
         }
       ],
       "market_prices": [
@@ -3526,6 +3543,7 @@
         "shop_slice_price_median": 1180,
         "estimated_price_huf": {
           "8": 9000,
+          "10": 11000,
           "12": 13000,
           "16": 16800,
           "20": 20600
@@ -3557,43 +3575,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "mak_daralt",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "tej",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         },
         {
           "ingredient_id": "karamell_tejkaramell",
-          "amount": 100
+          "amount": 85
         }
       ],
       "market_prices": [
@@ -3634,6 +3652,7 @@
         "shop_slice_price_median": 1050,
         "estimated_price_huf": {
           "8": 11600,
+          "10": 14200,
           "12": 16800,
           "16": 21700,
           "20": 26500
@@ -3663,11 +3682,11 @@
       "ingredients": [
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "vaj",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "tojas",
@@ -3675,23 +3694,23 @@
         },
         {
           "ingredient_id": "tejfol",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "dio",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 450
+          "amount": 370
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 150
+          "amount": 125
         }
       ],
       "market_prices": [
@@ -3716,6 +3735,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 8500,
+          "10": 10400,
           "12": 12200,
           "16": 15800,
           "20": 19300
@@ -3745,35 +3765,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "kokuszreszelek",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "tej",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "vaj",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 100
+          "amount": 85
         }
       ],
       "market_prices": [
@@ -3814,6 +3834,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 7700,
+          "10": 9400,
           "12": 11100,
           "16": 14400,
           "20": 17600
@@ -3843,39 +3864,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 8
+          "amount": 7
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 220
+          "amount": 180
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "dio",
-          "amount": 300
-        },
-        {
-          "ingredient_id": "tej",
-          "amount": 400
-        },
-        {
-          "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
-        },
-        {
-          "ingredient_id": "vaj",
           "amount": 250
         },
         {
+          "ingredient_id": "tej",
+          "amount": 330
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 35
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 205
+        },
+        {
           "ingredient_id": "porcukor",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "rum",
-          "amount": 30
+          "amount": 25
         }
       ],
       "market_prices": [
@@ -3956,6 +3977,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 8200,
+          "10": 10000,
           "12": 11800,
           "16": 15200,
           "20": 18600
@@ -3985,51 +4007,51 @@
       "ingredients": [
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 350
+          "amount": 290
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 15
+          "amount": 12
         },
         {
           "ingredient_id": "tojas",
-          "amount": 3
+          "amount": 2
         },
         {
           "ingredient_id": "napraforgo_olaj",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "joghurt",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 5
+          "amount": 4.1
         },
         {
           "ingredient_id": "szodabikarbona",
-          "amount": 6
+          "amount": 5.0
         },
         {
           "ingredient_id": "krem_sajt",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "vaj",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "vanilia_kivonat",
-          "amount": 10
+          "amount": 8
         }
       ],
       "market_prices": [
@@ -4126,6 +4148,7 @@
         "shop_slice_price_median": 1290,
         "estimated_price_huf": {
           "8": 8100,
+          "10": 9900,
           "12": 11700,
           "16": 15100,
           "20": 18500
@@ -4155,47 +4178,47 @@
       "ingredients": [
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "barna_cukor",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "napraforgo_olaj",
-          "amount": 220
+          "amount": 180
         },
         {
           "ingredient_id": "sargarepa",
-          "amount": 350
+          "amount": 290
         },
         {
           "ingredient_id": "dio",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "fahej",
-          "amount": 6
+          "amount": 5.0
         },
         {
           "ingredient_id": "sutopor",
-          "amount": 12
+          "amount": 10
         },
         {
           "ingredient_id": "krem_sajt",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "vaj",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 250
+          "amount": 205
         }
       ],
       "market_prices": [
@@ -4265,6 +4288,7 @@
         "shop_slice_price_median": 1180,
         "estimated_price_huf": {
           "8": 9100,
+          "10": 11100,
           "12": 13100,
           "16": 16900,
           "20": 20700
@@ -4296,39 +4320,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 160
+          "amount": 130
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "oreo_keksz",
-          "amount": 462
+          "amount": 380
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -4417,6 +4441,7 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 7700,
+          "10": 9400,
           "12": 11100,
           "16": 14400,
           "20": 17600
@@ -4448,43 +4473,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 160
+          "amount": 130
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "mogyorokrem",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "tejcsokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "mogyoro",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -4627,8 +4652,9 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 10100,
+          "10": 12300,
           "12": 14500,
-          "16": 18800,
+          "16": 18700,
           "20": 23000
         },
         "updated": "2026-12-14"
@@ -4658,39 +4684,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
-        },
-        {
-          "ingredient_id": "barna_cukor",
-          "amount": 150
-        },
-        {
-          "ingredient_id": "kristalycukor",
-          "amount": 250
-        },
-        {
-          "ingredient_id": "liszt_bl55",
-          "amount": 150
-        },
-        {
-          "ingredient_id": "habtejszin",
-          "amount": 700
-        },
-        {
-          "ingredient_id": "vaj",
-          "amount": 150
-        },
-        {
-          "ingredient_id": "so",
           "amount": 5
         },
         {
+          "ingredient_id": "barna_cukor",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 205
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 580
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 4.1
+        },
+        {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tejcsokolade",
-          "amount": 100
+          "amount": 85
         }
       ],
       "market_prices": [
@@ -4763,6 +4789,7 @@
         "shop_slice_price_median": 1175,
         "estimated_price_huf": {
           "8": 8500,
+          "10": 10400,
           "12": 12200,
           "16": 15800,
           "20": 19300
@@ -4796,51 +4823,51 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "mandulaliszt",
-          "amount": 60
-        },
-        {
-          "ingredient_id": "liszt_bl55",
           "amount": 50
         },
         {
+          "ingredient_id": "liszt_bl55",
+          "amount": 40
+        },
+        {
           "ingredient_id": "pisztaciakrem",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 14
+          "amount": 11.5
         },
         {
           "ingredient_id": "malna_fagyasztott",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "glukozszirup",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 2
+          "amount": 1.7
         },
         {
           "ingredient_id": "pisztacia",
-          "amount": 30
+          "amount": 25
         }
       ],
       "market_prices": [
@@ -4932,6 +4959,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 10400,
+          "10": 12800,
           "12": 15000,
           "16": 19400,
           "20": 23800
@@ -4964,43 +4992,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 3
+          "amount": 2
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 120
-        },
-        {
-          "ingredient_id": "liszt_bl55",
-          "amount": 50
-        },
-        {
-          "ingredient_id": "vaj",
           "amount": 100
         },
         {
+          "ingredient_id": "liszt_bl55",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 85
+        },
+        {
           "ingredient_id": "couverture_et",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tejcsokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 900
+          "amount": 745
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 10
+          "amount": 8.5
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 10
+          "amount": 8
         }
       ],
       "market_prices": [
@@ -5125,6 +5153,7 @@
         "shop_slice_price_median": 1660,
         "estimated_price_huf": {
           "8": 7900,
+          "10": 9700,
           "12": 11400,
           "16": 14700,
           "20": 18000
@@ -5154,35 +5183,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
-        },
-        {
-          "ingredient_id": "liszt_bl55",
           "amount": 150
         },
         {
+          "ingredient_id": "liszt_bl55",
+          "amount": 125
+        },
+        {
           "ingredient_id": "habtejszin",
-          "amount": 750
+          "amount": 620
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "habfixalo",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "vegyes_gyumolcs",
-          "amount": 700
+          "amount": 580
         },
         {
           "ingredient_id": "tortazsele",
-          "amount": 12
+          "amount": 10
         }
       ],
       "market_prices": [
@@ -5301,6 +5330,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 7700,
+          "10": 9500,
           "12": 11200,
           "16": 14400,
           "20": 17700
@@ -5332,51 +5362,51 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 8
+          "amount": 7
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 240
+          "amount": 200
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 240
+          "amount": 200
         },
         {
           "ingredient_id": "vaj",
-          "amount": 120
-        },
-        {
-          "ingredient_id": "tej",
-          "amount": 120
-        },
-        {
-          "ingredient_id": "sutopor",
-          "amount": 12
-        },
-        {
-          "ingredient_id": "mascarpone",
-          "amount": 500
-        },
-        {
-          "ingredient_id": "habtejszin",
-          "amount": 500
-        },
-        {
-          "ingredient_id": "porcukor",
           "amount": 100
         },
         {
+          "ingredient_id": "tej",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "mascarpone",
+          "amount": 415
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 415
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 85
+        },
+        {
           "ingredient_id": "vanilia_rud",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "malna",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "eper",
-          "amount": 250
+          "amount": 205
         }
       ],
       "market_prices": [
@@ -5401,6 +5431,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 8500,
+          "10": 10400,
           "12": 12200,
           "16": 15800,
           "20": 19300
@@ -5433,43 +5464,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "vaj",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "tej",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "sutopor",
-          "amount": 10
+          "amount": 8
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "fondant_feher",
-          "amount": 700
+          "amount": 580
         },
         {
           "ingredient_id": "kukoricakemenyito",
-          "amount": 30
+          "amount": 25
         }
       ],
       "market_prices": [
@@ -5494,6 +5525,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 16600,
+          "10": 20400,
           "12": 24000,
           "16": 31000,
           "20": 38000
@@ -5520,35 +5552,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 330
+          "amount": 275
         },
         {
           "ingredient_id": "kukoricakemenyito",
-          "amount": 15
+          "amount": 12
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "vegyes_gyumolcs",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         }
       ],
       "market_prices": [
@@ -5573,6 +5605,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 8500,
+          "10": 10400,
           "12": 12200,
           "16": 15800,
           "20": 19300
@@ -5604,67 +5637,67 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 10
+          "amount": 8
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "dio",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "aszalt_szolo",
-          "amount": 50
-        },
-        {
-          "ingredient_id": "rum",
-          "amount": 60
-        },
-        {
-          "ingredient_id": "narancs",
-          "amount": 1
-        },
-        {
-          "ingredient_id": "citrom",
-          "amount": 1
-        },
-        {
-          "ingredient_id": "tej",
-          "amount": 500
-        },
-        {
-          "ingredient_id": "pudingpor_vanilia",
           "amount": 40
         },
         {
+          "ingredient_id": "rum",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "narancs",
+          "amount": 1.0
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1.0
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 415
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 35
+        },
+        {
           "ingredient_id": "vanilia_rud",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 6
+          "amount": 5.0
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 30
+          "amount": 25
         }
       ],
       "market_prices": [
@@ -5760,6 +5793,7 @@
         "shop_slice_price_median": 1825,
         "estimated_price_huf": {
           "8": 7500,
+          "10": 9200,
           "12": 10800,
           "16": 14000,
           "20": 17200
@@ -5789,19 +5823,19 @@
       "ingredients": [
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 450
+          "amount": 370
         },
         {
           "ingredient_id": "mez",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 330
+          "amount": 275
         },
         {
           "ingredient_id": "vaj",
-          "amount": 320
+          "amount": 265
         },
         {
           "ingredient_id": "tojas",
@@ -5809,27 +5843,27 @@
         },
         {
           "ingredient_id": "szodabikarbona",
-          "amount": 6
+          "amount": 5.0
         },
         {
           "ingredient_id": "tej",
-          "amount": 700
+          "amount": 580
         },
         {
           "ingredient_id": "buzadara",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "vaniliacukor",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 20
+          "amount": 17
         }
       ],
       "market_prices": [
@@ -5871,6 +5905,7 @@
         "shop_slice_price_median": 934,
         "estimated_price_huf": {
           "8": 5900,
+          "10": 7200,
           "12": 8500,
           "16": 10900,
           "20": 13400
@@ -5902,47 +5937,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 230
+          "amount": 190
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "vaj",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tej",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "meggy_befott",
-          "amount": 350
+          "amount": 290
         },
         {
           "ingredient_id": "rum",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 100
+          "amount": 85
         }
       ],
       "market_prices": [
@@ -6050,6 +6085,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 7700,
+          "10": 9500,
           "12": 11100,
           "16": 14400,
           "20": 17600
@@ -6081,39 +6117,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "kokuszreszelek",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "mandula_egesz",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -6211,6 +6247,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 9800,
+          "10": 12000,
           "12": 14200,
           "16": 18300,
           "20": 22400
@@ -6242,43 +6279,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 160
+          "amount": 130
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "kokuszreszelek",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "kokusztej",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -6338,6 +6375,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 6400,
+          "10": 7900,
           "12": 9300,
           "16": 12000,
           "20": 14700
@@ -6369,47 +6407,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 160
+          "amount": 130
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 25
+          "amount": 20
         },
         {
           "ingredient_id": "marcipan",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "pisztaciakrem",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "mogyorokrem",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "vaj",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -6461,6 +6499,7 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 6700,
+          "10": 8300,
           "12": 9700,
           "16": 12600,
           "20": 15400
@@ -6492,43 +6531,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 160
+          "amount": 130
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "banan",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "tej",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         }
       ],
       "market_prices": [
@@ -6573,6 +6612,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 6700,
+          "10": 8300,
           "12": 9700,
           "16": 12600,
           "20": 15400
@@ -6604,43 +6644,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "narancs",
-          "amount": 3
+          "amount": 2.5
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 350
+          "amount": 290
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "vaj",
-          "amount": 50
+          "amount": 40
         },
         {
           "ingredient_id": "narancshej_kandirozott",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "rum",
-          "amount": 20
+          "amount": 17
         }
       ],
       "market_prices": [
@@ -6673,6 +6713,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 6600,
+          "10": 8100,
           "12": 9500,
           "16": 12300,
           "20": 15000
@@ -6704,39 +6745,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "malna_fagyasztott",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "malna",
-          "amount": 125
+          "amount": 105
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 8
+          "amount": 6.5
         }
       ],
       "market_prices": [
@@ -6789,6 +6830,7 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 6700,
+          "10": 8300,
           "12": 9700,
           "16": 12600,
           "20": 15400
@@ -6822,47 +6864,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "kokuszreszelek",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "mango_pure",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "maracuja_pure",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "feher_csokolade",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 16
+          "amount": 13.0
         },
         {
           "ingredient_id": "glukozszirup",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "etelfestek_gel",
-          "amount": 1
+          "amount": 0.8
         }
       ],
       "market_prices": [
@@ -6906,6 +6948,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 8000,
+          "10": 9800,
           "12": 11500,
           "16": 14900,
           "20": 18200
@@ -6937,47 +6980,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 220
+          "amount": 180
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "mak_daralt",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "alma",
-          "amount": 800
+          "amount": 660
         },
         {
           "ingredient_id": "fahej",
-          "amount": 4
+          "amount": 3.3
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 8
+          "amount": 6.5
         },
         {
           "ingredient_id": "vanilia_rud",
-          "amount": 1
+          "amount": 1.0
         }
       ],
       "market_prices": [
@@ -7038,6 +7081,7 @@
         "shop_slice_price_median": 1180,
         "estimated_price_huf": {
           "8": 11600,
+          "10": 14300,
           "12": 16800,
           "16": 21700,
           "20": 26600
@@ -7069,47 +7113,47 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "dio",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "szilva",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "szilvalekvar",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "fahej",
-          "amount": 4
+          "amount": 3.3
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 6
+          "amount": 5.0
         }
       ],
       "market_prices": [
@@ -7152,6 +7196,7 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 9300,
+          "10": 11400,
           "12": 13400,
           "16": 17400,
           "20": 21300
@@ -7183,43 +7228,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 220
+          "amount": 180
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "mak_daralt",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "tej",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "meggy_fagyasztott",
-          "amount": 450
+          "amount": 370
         },
         {
           "ingredient_id": "kukoricakemenyito",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 6
+          "amount": 5.0
         }
       ],
       "market_prices": [
@@ -7243,7 +7288,8 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 8200,
-          "12": 11800,
+          "10": 10100,
+          "12": 11900,
           "16": 15300,
           "20": 18800
         },
@@ -7274,43 +7320,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 280
+          "amount": 230
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 130
+          "amount": 105
         },
         {
           "ingredient_id": "kave_instant",
-          "amount": 15
+          "amount": 12
         },
         {
           "ingredient_id": "kave_eszpresszo",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 700
+          "amount": 580
         },
         {
           "ingredient_id": "vaj",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tejcsokolade",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "so",
-          "amount": 2
+          "amount": 1.7
         }
       ],
       "market_prices": [
@@ -7361,31 +7407,31 @@
       "ingredients": [
         {
           "ingredient_id": "krem_sajt",
-          "amount": 900
+          "amount": 745
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tojas",
-          "amount": 5
+          "amount": 4
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 25
+          "amount": 20
         },
         {
           "ingredient_id": "so",
-          "amount": 2
+          "amount": 1.7
         },
         {
           "ingredient_id": "vanilia_kivonat",
-          "amount": 10
+          "amount": 8
         }
       ],
       "market_prices": [
@@ -7418,6 +7464,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 16600,
+          "10": 20300,
           "12": 23900,
           "16": 30900,
           "20": 37800
@@ -7444,43 +7491,43 @@
       "ingredients": [
         {
           "ingredient_id": "piskotatorta_keksz",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "vaj",
-          "amount": 110
+          "amount": 90
         },
         {
           "ingredient_id": "krem_sajt",
-          "amount": 800
+          "amount": 660
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "tejfol",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "kukoricakemenyito",
-          "amount": 30
+          "amount": 25
         },
         {
           "ingredient_id": "malna_fagyasztott",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         }
       ],
       "market_prices": [
@@ -7522,6 +7569,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 7900,
+          "10": 9700,
           "12": 11400,
           "16": 14700,
           "20": 18000
@@ -7552,43 +7600,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "vaj",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "tej",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "baracklekvar",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "marcipan",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "rum",
-          "amount": 20
+          "amount": 17
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 50
+          "amount": 40
         }
       ],
       "market_prices": [
@@ -7642,6 +7690,7 @@
         "shop_slice_price_median": 1480,
         "estimated_price_huf": {
           "8": 13800,
+          "10": 16900,
           "12": 19900,
           "16": 25700,
           "20": 31500
@@ -7671,43 +7720,43 @@
       "ingredients": [
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 300
-        },
-        {
-          "ingredient_id": "kristalycukor",
           "amount": 250
         },
         {
+          "ingredient_id": "kristalycukor",
+          "amount": 205
+        },
+        {
           "ingredient_id": "kakaopor",
-          "amount": 50
+          "amount": 40
         },
         {
           "ingredient_id": "szodabikarbona",
-          "amount": 8
+          "amount": 7
         },
         {
           "ingredient_id": "zabital",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "napraforgo_olaj",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "kokusztej",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "kokuszolaj",
-          "amount": 60
+          "amount": 50
         }
       ],
       "market_prices": [
@@ -7776,8 +7825,9 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 10100,
+          "10": 12300,
           "12": 14500,
-          "16": 18800,
+          "16": 18700,
           "20": 23000
         },
         "updated": "2026-12-14"
@@ -7805,35 +7855,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "mandulaliszt",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "erythrit",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "kokuszolaj",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 300
+          "amount": 250
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "sutopor",
-          "amount": 10
+          "amount": 8
         }
       ],
       "market_prices": [
@@ -7877,7 +7927,8 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 13100,
-          "12": 19000,
+          "10": 16100,
+          "12": 18900,
           "16": 24500,
           "20": 30000
         },
@@ -7908,43 +7959,43 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "mez",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "vaj",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "dio",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "mandula_szeletelt",
-          "amount": 60
+          "amount": 50
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -7969,7 +8020,8 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 7800,
-          "12": 11200,
+          "10": 9600,
+          "12": 11300,
           "16": 14600,
           "20": 17800
         },
@@ -8000,39 +8052,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 180
+          "amount": 150
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "tej",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "vanilia_rud",
-          "amount": 1
+          "amount": 1.0
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 4
+          "amount": 3.5
         }
       ],
       "market_prices": [
@@ -8065,6 +8117,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 5800,
+          "10": 7100,
           "12": 8400,
           "16": 10900,
           "20": 13300
@@ -8096,39 +8149,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 6
+          "amount": 5
         },
         {
           "ingredient_id": "barna_cukor",
-          "amount": 180
-        },
-        {
-          "ingredient_id": "liszt_bl55",
           "amount": 150
         },
         {
+          "ingredient_id": "liszt_bl55",
+          "amount": 125
+        },
+        {
           "ingredient_id": "fahej",
-          "amount": 4
+          "amount": 3.3
         },
         {
           "ingredient_id": "lotus_krem",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "lotus_keksz",
-          "amount": 250
+          "amount": 205
         },
         {
           "ingredient_id": "mascarpone",
-          "amount": 500
+          "amount": 415
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "porcukor",
-          "amount": 50
+          "amount": 40
         }
       ],
       "market_prices": [
@@ -8163,7 +8216,8 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 7800,
-          "12": 11200,
+          "10": 9600,
+          "12": 11300,
           "16": 14600,
           "20": 17800
         },
@@ -8194,35 +8248,35 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 230
+          "amount": 190
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 100
+          "amount": 85
         },
         {
           "ingredient_id": "turo",
-          "amount": 750
+          "amount": 620
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "mango_pure",
-          "amount": 400
+          "amount": 330
         },
         {
           "ingredient_id": "zselatin_lap",
-          "amount": 14
+          "amount": 11.5
         },
         {
           "ingredient_id": "citrom",
-          "amount": 1
+          "amount": 1.0
         }
       ],
       "market_prices": [
@@ -8257,6 +8311,7 @@
         "shop_slice_price_median": 1280,
         "estimated_price_huf": {
           "8": 10800,
+          "10": 13300,
           "12": 15600,
           "16": 20200,
           "20": 24700
@@ -8282,39 +8337,39 @@
       "ingredients": [
         {
           "ingredient_id": "piskotatorta_keksz",
-          "amount": 600
+          "amount": 495
         },
         {
           "ingredient_id": "tej",
-          "amount": 1000
+          "amount": 825
         },
         {
           "ingredient_id": "kakaopor",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "pudingpor_vanilia",
-          "amount": 80
+          "amount": 65
         },
         {
           "ingredient_id": "vaj",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "etcsokolade",
-          "amount": 150
+          "amount": 125
         },
         {
           "ingredient_id": "habtejszin",
-          "amount": 200
+          "amount": 165
         },
         {
           "ingredient_id": "rum",
-          "amount": 20
+          "amount": 17
         }
       ],
       "market_prices": [
@@ -8374,6 +8429,7 @@
         "shop_slice_price_median": null,
         "estimated_price_huf": {
           "8": 8100,
+          "10": 9900,
           "12": 11600,
           "16": 15000,
           "20": 18400
@@ -8405,39 +8461,39 @@
       "ingredients": [
         {
           "ingredient_id": "tojas",
-          "amount": 4
+          "amount": 3
         },
         {
           "ingredient_id": "kristalycukor",
-          "amount": 120
+          "amount": 100
         },
         {
           "ingredient_id": "liszt_bl55",
-          "amount": 70
-        },
-        {
-          "ingredient_id": "kakaopor",
-          "amount": 40
-        },
-        {
-          "ingredient_id": "couverture_et",
-          "amount": 500
-        },
-        {
-          "ingredient_id": "habtejszin",
-          "amount": 700
-        },
-        {
-          "ingredient_id": "vaj",
           "amount": 60
         },
         {
+          "ingredient_id": "kakaopor",
+          "amount": 35
+        },
+        {
+          "ingredient_id": "couverture_et",
+          "amount": 415
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 580
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 50
+        },
+        {
           "ingredient_id": "glukozszirup",
-          "amount": 40
+          "amount": 35
         },
         {
           "ingredient_id": "rum",
-          "amount": 20
+          "amount": 17
         }
       ],
       "market_prices": [
@@ -8501,6 +8557,7 @@
         "shop_slice_price_median": 1380,
         "estimated_price_huf": {
           "8": 8100,
+          "10": 9900,
           "12": 11700,
           "16": 15100,
           "20": 18500
