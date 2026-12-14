@@ -78,3 +78,10 @@ A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `ra
   - `market_prices[]`: `{unit: db|kg|rud, quantity, price_huf, source, city, date, source_id, type: db|kg|rud|bolti, note}`. A `bolti` (szupermarket) árak csak tájékoztatók, a mediánba nem számítanak.
   - `market_summary`: `{source_count, price_per_piece:{min,median,max}, piece_label, estimated_price_huf:{option_id: Ft}, updated}` vagy `null`, ha nincs adat. A kg-os árakat a darabsúlyra (`base_weight_g / base_pieces`) számoltuk át, a bejgli rúdárakat 500 g-ról a 450 g-os rúdra.
 - `data/seasons.json`: `seasons[]` = `{id, name, theme, priority, start/end "MM-DD" vagy start_rule/end_rule "easter" + *_offset_days, highlight}`, valamint `easter_dates` (2026–2032). Ha `end < start`, az időszak átnyúlik az év végén. Átfedésnél a nagyobb `priority` nyer. Az `egesz_ev` nem időszak, csak azt jelzi, hogy nincs kiemelt szezonja.
+
+## Bolti árak és ritka termékek (2026-12-14)
+
+- `data/store_products.json`: boltonkénti csomagárak a GVH Árfigyelőből (arfigyelo.gvh.hu) a sütéshez használt termékekre. Termékenként tartalmazza az aktuális árakat (`prices`, akciónál `promo: true` és `normal_price_huf`), egy heti előzményt legfeljebb 2 hónapra (`history`), és az elmúlt 2 hónap legolcsóbb árát bolttal és dátummal (`low_60d`). A GVH nem ad korábbi árakat, ezért az előzmény az első gyűjtéstől (2026-12-14) épül.
+- A GVH csak egy kötelező termékkört listáz (liszt, cukor, olaj, tej, tejföl, tejszín, vaj, margarin, tojás, túró, kakaópor, háztartási keksz, néhány gyümölcs, földimogyoró, kávé).
+- `data/rare_products.json`: kézzel karbantartott árak arra a 78 alapanyagra, ami nincs a GVH-ban (például mascarpone, zselatin, csokoládé, dió, mák, díszítők). Ugyanaz a szerkezet, `source: "kezi"`.
+- Frissítés: egyelőre kézzel, kérésre. A gyűjtés a `tools/build_store_products.py GYUJTES.json [dátum]` paranccsal épül, és megtartja az előzményt, így később automatizálható.
