@@ -12,8 +12,8 @@
         "karacsony"
       ],
       "description": "Omlós, élesztős tésztába tekert diós töltelék, tojással kétszer kenve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orahnjaca_261208.jpg?width=800",
+      "image_credit": "Roberta F., CC BY-SA 3.0, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -210,7 +210,9 @@
           "8rud": 31000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Orahnjaca_261208.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "bejgli_makos",
@@ -221,8 +223,8 @@
         "karacsony"
       ],
       "description": "Omlós, élesztős tésztába tekert mákos töltelék.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bejgli1.jpg?width=800",
+      "image_credit": "Hu Totya, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -415,7 +417,9 @@
           "8rud": 30600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Bejgli1.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "mezeskalacs",
@@ -426,8 +430,8 @@
         "karacsony"
       ],
       "description": "Mézes-fűszeres kiszúrt figurák royal icing díszítéssel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erimuotoisia_piparkakkuja.jpg?width=800",
+      "image_credit": "Pipariryhmä, CC BY 3.0, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -525,7 +529,9 @@
           "dupla": 12000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Erimuotoisia_piparkakkuja.jpg",
+      "image_license": "CC BY 3.0"
     },
     {
       "id": "mezes_puszedli",
@@ -629,7 +635,9 @@
           "dupla": 10800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": null,
+      "image_license": null
     },
     {
       "id": "linzer",
@@ -641,8 +649,8 @@
         "husvet"
       ],
       "description": "Vajas omlós linzertészta lekvárral összeragasztva, porcukorral.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Linzer_Augen_der_B%C3%A4ckerei_Schwarz.jpg?width=800",
+      "image_credit": "Häferl, CC BY-SA 3.0, Wikimedia Commons",
       "prep_minutes": 90,
       "default_tool_ids": [
         "robotgep",
@@ -750,7 +758,9 @@
           "dupla": 11800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Linzer_Augen_der_B%C3%A4ckerei_Schwarz.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "vanilias_kifli",
@@ -761,8 +771,8 @@
         "karacsony"
       ],
       "description": "Mandulás omlós kiflik vaníliás porcukorba forgatva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanillekipferl_WMAT2017_02.jpg?width=800",
+      "image_credit": "Weihnachtskekserl, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 75,
       "default_tool_ids": [
         "robotgep",
@@ -873,7 +883,9 @@
           "dupla": 10700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "isler",
@@ -885,8 +897,8 @@
         "egesz_ev"
       ],
       "description": "Mandulás omlós korongok lekvárral, étcsokoládéba mártva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isler.jpg?width=800",
+      "image_credit": "Európai Bizottság/Dudás Szabolcs, CC BY 2.0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "robotgep",
@@ -994,7 +1006,9 @@
           "dupla": 14400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Isler.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "zserbo",
@@ -1006,8 +1020,8 @@
         "egesz_ev"
       ],
       "description": "Élesztős lapok diós-baracklekváros töltelékkel, csokoládé tetővel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZserboSzelet.JPG?width=800",
+      "image_credit": "Illustratedjc, CC BY-SA 3.0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -1142,7 +1156,9 @@
           "dupla": 61600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:ZserboSzelet.JPG",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "kokuszgolyo",
@@ -1154,8 +1170,8 @@
         "egesz_ev"
       ],
       "description": "Sütés nélküli rumos-kakaós kekszgolyók kókuszba forgatva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B3kuszgoly%C3%B3_2017-10-21_17-34-10.jpg?width=800",
+      "image_credit": "Vauia Rex, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 45,
       "default_tool_ids": [
         "szitak_tal"
@@ -1248,7 +1264,9 @@
           "dupla": 16000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:K%C3%B3kuszgoly%C3%B3_2017-10-21_17-34-10.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "pozsonyi_kifli",
@@ -1260,8 +1278,8 @@
         "husvet"
       ],
       "description": "Vajas élesztős kifli diós vagy mákos töltelékkel, tojással fényesre kenve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislavsky_rozok.JPG?width=800",
+      "image_credit": "Maciarka, CC BY-SA 3.0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -1389,7 +1407,9 @@
           "dupla": 34500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Bratislavsky_rozok.JPG",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "flodni",
@@ -1401,8 +1421,8 @@
         "egesz_ev"
       ],
       "description": "Omlós tésztalapok között mákos, almás, diós és szilvalekváros réteg.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fl%C3%B3dni_at_Caf%C3%A9_Eskeles_in_Vienna.jpg?width=800",
+      "image_credit": "Christian Michelides, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -1521,7 +1541,9 @@
           "dupla": 73800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Fl%C3%B3dni_at_Caf%C3%A9_Eskeles_in_Vienna.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "fatorzs",
@@ -1532,8 +1554,8 @@
         "karacsony"
       ],
       "description": "Kakaós piskótatekercs gesztenyés-csokoládés krémmel, kéregmintás bevonattal.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg?width=800",
+      "image_credit": "Jebulon, CC0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "robotgep",
@@ -1632,7 +1654,9 @@
           "dupla": 19400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+      "image_license": "CC0"
     },
     {
       "id": "habcsok",
@@ -1644,8 +1668,8 @@
         "egesz_ev"
       ],
       "description": "Ropogós tojásfehérjés habcsók, karácsonyfára vagy díszítéshez.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon_meringue_cookies_on_checkered_tablecloth_in_2009.jpg?width=800",
+      "image_credit": "S. Mitchell, CC BY 2.0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -1725,7 +1749,9 @@
           "dupla": 6400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Lemon_meringue_cookies_on_checkered_tablecloth_in_2009.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "pogacsa_sajtos",
@@ -1737,8 +1763,8 @@
         "egesz_ev"
       ],
       "description": "Tejfölös-élesztős vajas pogácsa reszelt sajttal.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pog%C3%A1csa_Budapest_cropped.jpg?width=800",
+      "image_credit": "Top Budapest, CC BY-SA 2.0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "robotgep",
@@ -1867,7 +1893,9 @@
           "dupla": 14400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Pog%C3%A1csa_Budapest_cropped.jpg",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "farsangi_fank",
@@ -1878,8 +1906,8 @@
         "farsang"
       ],
       "description": "Foszlós élesztős fánk barackízzel és porcukorral.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A1nk.jpg?width=800",
+      "image_credit": "debreczeniemoke, CC BY 2.0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -1998,7 +2026,9 @@
           "dupla": 15000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:F%C3%A1nk.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "csoroge",
@@ -2009,8 +2039,8 @@
         "farsang"
       ],
       "description": "Tejfölös, rumos vékony tésztaszalagok kisütve, porcukorral.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Faworki_%28close-up%29.jpg?width=800",
+      "image_credit": "Marcin Floryan, CC BY 2.5, Wikimedia Commons",
       "prep_minutes": 90,
       "default_tool_ids": [
         "szitak_tal",
@@ -2105,7 +2135,9 @@
           "dupla": 10700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Faworki_%28close-up%29.jpg",
+      "image_license": "CC BY 2.5"
     },
     {
       "id": "fonott_kalacs",
@@ -2117,8 +2149,8 @@
         "egesz_ev"
       ],
       "description": "Foszlós, vajas, tejes kalács fonva, tojással kenve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zopf.jpg?width=800",
+      "image_credit": "Smerdis (en.wikipedia), Public domain, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -2201,7 +2233,9 @@
           "note": "Rubók Pékség fonott kalács 500 g = 1 299 Ft"
         }
       ],
-      "market_summary": null
+      "market_summary": null,
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Zopf.jpg",
+      "image_license": "Public domain"
     },
     {
       "id": "kakaos_kalacs",
@@ -2213,8 +2247,8 @@
         "egesz_ev"
       ],
       "description": "Foszlós kalács kakaós-vajas töltelékkel feltekerve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_Babka_-_31706252800.jpg?width=800",
+      "image_credit": "Joy, CC BY 2.0, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -2295,7 +2329,9 @@
           "note": "fonott kalács ár – hasonló"
         }
       ],
-      "market_summary": null
+      "market_summary": null,
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_Babka_-_31706252800.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "racsos_turos",
@@ -2421,7 +2457,9 @@
           "dupla": 61400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": null,
+      "image_license": null
     },
     {
       "id": "macaron",
@@ -2434,8 +2472,8 @@
         "egesz_ev"
       ],
       "description": "Mandulás habcsókhéj ganache töltelékkel, választható színben.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colorful_Macarons_%28Unsplash%29.jpg?width=800",
+      "image_credit": "Tatiana Lapina, CC0, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -2552,7 +2590,9 @@
           "dupla": 27000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Colorful_Macarons_%28Unsplash%29.jpg",
+      "image_license": "CC0"
     },
     {
       "id": "kremes",
@@ -2564,8 +2604,8 @@
         "anyak_napja"
       ],
       "description": "Leveles tésztalapok között vaníliás főzött krém és tejszínhab.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kr%C3%A9mes.jpg?width=800",
+      "image_credit": "Rebeka11, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "suto",
@@ -2707,7 +2747,9 @@
           "dupla": 34000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Kr%C3%A9mes.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "kepviselofank",
@@ -2718,8 +2760,8 @@
         "egesz_ev"
       ],
       "description": "Égetett tészta vaníliás krémmel és tejszínhabbal töltve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_Puffs_Cream_Puff_Close_Up_%2816176677552%29.jpg?width=800",
+      "image_credit": "Willis Lam, CC BY-SA 2.0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "suto",
@@ -2839,7 +2881,9 @@
           "dupla": 38000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Pacific_Puffs_Cream_Puff_Close_Up_%2816176677552%29.jpg",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "turos_batyu",
@@ -2850,8 +2894,8 @@
         "egesz_ev"
       ],
       "description": "Leveles tésztás batyu citromos, mazsolás túrótöltelékkel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/T%C3%BAr%C3%B3s_T%C3%A1ska_20260411_182049.jpg?width=800",
+      "image_credit": "Vauia Rex, CC0, Wikimedia Commons",
       "prep_minutes": 60,
       "default_tool_ids": [
         "suto",
@@ -2945,7 +2989,9 @@
           "dupla": 15600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:T%C3%BAr%C3%B3s_T%C3%A1ska_20260411_182049.jpg",
+      "image_license": "CC0"
     },
     {
       "id": "almas_retes",
@@ -2957,8 +3003,8 @@
         "egesz_ev"
       ],
       "description": "Réteslapba tekert fahéjas almatöltelék.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiener_Apfelstrudel.jpg?width=800",
+      "image_credit": "Burkhard Mücke, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 60,
       "default_tool_ids": [
         "suto",
@@ -3069,7 +3115,9 @@
           "dupla": 26400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Wiener_Apfelstrudel.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "turos_retes",
@@ -3080,8 +3128,8 @@
         "egesz_ev"
       ],
       "description": "Réteslapba tekert citromos, mazsolás túrótöltelék.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quarkstrudel_01.jpg?width=800",
+      "image_credit": "Schwäbin, CC BY-SA 3.0 de, Wikimedia Commons",
       "prep_minutes": 60,
       "default_tool_ids": [
         "suto",
@@ -3196,7 +3244,9 @@
           "dupla": 26400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Quarkstrudel_01.jpg",
+      "image_license": "CC BY-SA 3.0 de"
     },
     {
       "id": "kakaos_csiga",
@@ -3207,8 +3257,8 @@
         "egesz_ev"
       ],
       "description": "Foszlós élesztős tészta kakaós-vajas töltelékkel feltekerve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaka%C3%B3s_Csiga_20260410_141847.jpg?width=800",
+      "image_credit": "Vauia Rex, CC0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -3309,7 +3359,9 @@
           "dupla": 17600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Kaka%C3%B3s_Csiga_20260410_141847.jpg",
+      "image_license": "CC0"
     },
     {
       "id": "lekvaros_bukta",
@@ -3321,8 +3373,8 @@
         "osz"
       ],
       "description": "Foszlós élesztős bukta szilvalekvárral töltve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchteln_fertig_gebacken.jpg?width=800",
+      "image_credit": "Manfred Scheibelauer, CC BY 4.0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -3428,7 +3480,9 @@
           "dupla": 17600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Buchteln_fertig_gebacken.jpg",
+      "image_license": "CC BY 4.0"
     },
     {
       "id": "almas_pite",
@@ -3440,8 +3494,8 @@
         "egesz_ev"
       ],
       "description": "Omlós tésztalapok között fahéjas almatöltelék.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alm%C3%A1s_pite.jpg?width=800",
+      "image_credit": "Christo, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "robotgep",
@@ -3569,7 +3623,9 @@
           "dupla": 44200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Alm%C3%A1s_pite.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "meggyes_pite",
@@ -3580,8 +3636,8 @@
         "nyar"
       ],
       "description": "Omlós tészta meggyes töltelékkel, porcukorral.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sour_cherry_pie.jpg?width=800",
+      "image_credit": "Timothy Vollmer, CC BY 2.0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "robotgep",
@@ -3686,7 +3742,9 @@
           "dupla": 61400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Sour_cherry_pie.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "gyumolcsos_piskota",
@@ -3697,8 +3755,8 @@
         "nyar"
       ],
       "description": "Könnyű piskóta friss idénygyümölccsel sütve.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/00349_Pflaumenkuchen%2C_Sanok_2011.jpg?width=800",
+      "image_credit": "Silar, CC BY-SA 3.0, Wikimedia Commons",
       "prep_minutes": 60,
       "default_tool_ids": [
         "robotgep",
@@ -3771,7 +3829,9 @@
         "180 °C-on 30–35 percig sütjük, majd porcukorral megszórjuk."
       ],
       "market_prices": [],
-      "market_summary": null
+      "market_summary": null,
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:00349_Pflaumenkuchen%2C_Sanok_2011.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "brownie",
@@ -3783,8 +3843,8 @@
         "valentin"
       ],
       "description": "Tömör, krémes csokoládés-diós kocka.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_brownies_without_table.jpg?width=800",
+      "image_credit": "Gdr (en.wikipedia), módosította: Lyzzy, CC BY-SA 3.0, Wikimedia Commons",
       "prep_minutes": 60,
       "default_tool_ids": [
         "suto",
@@ -3878,7 +3938,9 @@
           "dupla": 47500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_brownies_without_table.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "mezes_kremes",
@@ -3890,8 +3952,8 @@
         "karacsony"
       ],
       "description": "Mézes lapok grízes-vajas krémmel és baracklekvárral.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungarian_Honey_Cake_%28M%C3%A9zes_kr%C3%A9mes%29.jpg?width=800",
+      "image_credit": "octopusHat, CC BY-SA 2.0, Wikimedia Commons",
       "prep_minutes": 180,
       "default_tool_ids": [
         "robotgep",
@@ -4010,7 +4072,9 @@
           "dupla": 43400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Hungarian_Honey_Cake_%28M%C3%A9zes_kr%C3%A9mes%29.jpg",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "kokuszkocka",
@@ -4021,8 +4085,8 @@
         "egesz_ev"
       ],
       "description": "Piskótakockák csokoládés mázba mártva, kókuszba forgatva.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamingtons.jpg?width=800",
+      "image_credit": "jules, CC BY 2.0, Wikimedia Commons",
       "prep_minutes": 90,
       "default_tool_ids": [
         "robotgep",
@@ -4129,7 +4193,9 @@
           "dupla": 21000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Lamingtons.jpg",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "rakoczi_turos_szelet",
@@ -4140,8 +4206,8 @@
         "egesz_ev"
       ],
       "description": "Omlós tészta, túrótöltelék, baracklekvár és habcsók rács.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domb%C3%B3v%C3%A1r%2C_R%C3%A1k%C3%B3czi-t%C3%BAr%C3%B3s_lep%C3%A9ny_2020.jpg?width=800",
+      "image_credit": "Gnagyrobi, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -4259,7 +4325,9 @@
           "dupla": 42700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Domb%C3%B3v%C3%A1r%2C_R%C3%A1k%C3%B3czi-t%C3%BAr%C3%B3s_lep%C3%A9ny_2020.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "somloi_galuska",
@@ -4270,8 +4338,8 @@
         "egesz_ev"
       ],
       "description": "Háromféle piskóta rumos szirupban, vaníliakrém, csokoládéöntet, tejszínhab.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Somlauer_Nockerln.jpg?width=800",
+      "image_credit": "Christian Michelides, CC BY-SA 4.0, Wikimedia Commons",
       "prep_minutes": 150,
       "default_tool_ids": [
         "robotgep",
@@ -4407,7 +4475,9 @@
           "dupla": 33600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Somlauer_Nockerln.jpg",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "gesztenyepure_desszert",
@@ -4419,8 +4489,8 @@
         "karacsony"
       ],
       "description": "Rumos gesztenyepüré tejszínhabbal, adagonként.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gesztenyepure.jpg?width=800",
+      "image_credit": "Unmellowed, CC BY 4.0, Wikimedia Commons",
       "prep_minutes": 20,
       "default_tool_ids": [
         "szitak_tal"
@@ -4515,7 +4585,9 @@
           "dupla": 20200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Gesztenyepure.jpg",
+      "image_license": "CC BY 4.0"
     },
     {
       "id": "sutotokos_pite",
@@ -4526,8 +4598,8 @@
         "osz"
       ],
       "description": "Omlós tészta fahéjas-gyömbéres sütőtökkrémmel.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pumpkin-Pie-Slice.jpg?width=800",
+      "image_credit": "Evan-Amos, CC BY-SA 3.0, Wikimedia Commons",
       "prep_minutes": 120,
       "default_tool_ids": [
         "robotgep",
@@ -4614,7 +4686,9 @@
         "170 °C-on 40 percig sütjük, amíg a közepe megdermed. Kihűlve szeleteljük."
       ],
       "market_prices": [],
-      "market_summary": null
+      "market_summary": null,
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Pumpkin-Pie-Slice.jpg",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "sajtos_rud",
@@ -4626,8 +4700,8 @@
         "egesz_ev"
       ],
       "description": "Leveles tésztás sajtos rudak köménnyel vagy szezámmal.",
-      "image_url": null,
-      "image_credit": null,
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheese_straws_-_Skipton%2C_North_Yorkshire%2C_England_-_DSC01040.jpg?width=800",
+      "image_credit": "Daderot, CC0, Wikimedia Commons",
       "prep_minutes": 45,
       "default_tool_ids": [
         "suto",
@@ -4721,7 +4795,9 @@
           "dupla": 14800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:Cheese_straws_-_Skipton%2C_North_Yorkshire%2C_England_-_DSC01040.jpg",
+      "image_license": "CC0"
     }
   ]
 }

@@ -242,42 +242,579 @@
       "author": "brett jordan",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "turotorta",
+      "cake_name": "Túrótorta (barackos)",
+      "file": "Apricot cheesecake (22630448526).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apricot_cheesecake_%2822630448526%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Apricot_cheesecake_%2822630448526%29.jpg",
+      "author": "Karen and Brad Emerson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "gyumolcstorta_tejszines",
+      "cake_name": "Tejszínes gyümölcstorta",
+      "file": "Sliced fruit on a cream cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sliced_fruit_on_a_cream_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sliced_fruit_on_a_cream_cake.jpg",
+      "author": "OKJaguar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "somloi_galuska_torta",
+      "cake_name": "Somlói galuska torta",
+      "file": "Somlói galuska.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soml%C3%B3i_galuska.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Soml%C3%B3i_galuska.jpg",
+      "author": "Toben",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "mezes_kremes_torta",
+      "cake_name": "Mézes krémes torta",
+      "file": "Honey cake Medovik.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Honey_cake_Medovik.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Honey_cake_Medovik.jpg",
+      "author": "insatiablemunch (Flickr), vágta: Off-shell",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "ludlab",
+      "cake_name": "Lúdláb torta",
+      "file": "Ludlab-torta.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludlab-torta.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ludlab-torta.JPG",
+      "author": "Illustratedjc",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "raffaello",
+      "cake_name": "Raffaello torta",
+      "file": "Raffaello-deser.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raffaello-deser.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Raffaello-deser.jpg",
+      "author": "Ewkaa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "bounty",
+      "cake_name": "Bounty torta",
+      "file": "Vegan chocolate and coconut cake (3076406391).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegan_chocolate_and_coconut_cake_%283076406391%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vegan_chocolate_and_coconut_cake_%283076406391%29.jpg",
+      "author": "Josefine Stenudd",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "narancsos_csoki",
+      "cake_name": "Narancsos csokoládétorta (trüffel)",
+      "file": "Chocolate and Orange Sponge Cake (4849308778).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_and_Orange_Sponge_Cake_%284849308778%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_and_Orange_Sponge_Cake_%284849308778%29.jpg",
+      "author": "bongo vongo",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "cake_id": "malnas_csoki",
+      "cake_name": "Málnás csokoládétorta",
+      "file": "Three-layer chocolate and raspberry cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Three-layer_chocolate_and_raspberry_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Three-layer_chocolate_and_raspberry_cake.jpg",
+      "author": "Courtney Ellis",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "mangos_maracuja_mousse",
+      "cake_name": "Mangós-maracujás mousse torta",
+      "file": "Mango mousse cake (8201823494).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_mousse_cake_%288201823494%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mango_mousse_cake_%288201823494%29.jpg",
+      "author": "jh_tan84",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "baszk_sajttorta",
+      "cake_name": "Baszk sajttorta",
+      "file": "Basque-style cheesecake in Pepito, Tokyo.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basque-style_cheesecake_in_Pepito%2C_Tokyo.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Basque-style_cheesecake_in_Pepito%2C_Tokyo.jpg",
+      "author": "さえぼー",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "malnas_sajttorta",
+      "cake_name": "Málnás sajttorta",
+      "file": "White chocolate and raspberry cheesecake tart.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/White_chocolate_and_raspberry_cheesecake_tart.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:White_chocolate_and_raspberry_cheesecake_tart.jpg",
+      "author": "Dominique",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "marcipan_torta",
+      "cake_name": "Marcipántorta",
+      "file": "Marzipan cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marzipan_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Marzipan_cake.jpg",
+      "author": "sunrise (Flickr)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "vegan_csoki",
+      "cake_name": "Vegán csokoládétorta",
+      "file": "Vegan Chocolate Cake (3846344921).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegan_Chocolate_Cake_%283846344921%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vegan_Chocolate_Cake_%283846344921%29.jpg",
+      "author": "Vegan Feast Catering",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "cake_id": "paleo_csoki",
+      "cake_name": "Lisztmentes (paleo) csokoládétorta",
+      "file": "Flourless chocolate cake picture.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flourless_chocolate_cake_picture.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Flourless_chocolate_cake_picture.JPG",
+      "author": "Nithyasrm",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "cake_id": "grillazs_mezes",
+      "cake_name": "Mézes grillázstorta",
+      "file": "MilotaiMezes2.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MilotaiMezes2.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:MilotaiMezes2.JPG",
+      "author": "Illustratedjc",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "cake_id": "mangos_turo",
+      "cake_name": "Mangós túrótorta",
+      "file": "Mango Cheesecake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_Cheesecake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mango_Cheesecake.jpg",
+      "author": "Kirti Poddar",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "cake_id": "csokis_keksz",
+      "cake_name": "Csokis kekszes torta",
+      "file": "Kalter hund.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalter_hund.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kalter_hund.jpg",
+      "author": "Daniel Rentsch Danz",
+      "license": "Public domain",
+      "license_url": ""
+    },
+    {
+      "cake_id": "truffel_csoki",
+      "cake_name": "Trüffeltorta",
+      "file": "Chocolate truffle cake.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_truffle_cake.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_truffle_cake.jpg",
+      "author": "Sanika Dhumal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   ],
   "missing": [
     "Oroszkrém torta",
     "Puncstorta",
     "Citromos zselés torta",
-    "Túrótorta (barackos)",
     "Madártej torta",
     "Mákos guba torta",
     "Mogyorós-csokoládés torta (Kinder jellegű)",
     "Sós karamellás torta",
-    "Tejszínes gyümölcstorta",
-    "Somlói galuska torta",
-    "Mézes krémes torta",
-    "Lúdláb torta",
-    "Raffaello torta",
-    "Bounty torta",
     "Mozart torta",
     "Banános-csokoládés torta",
-    "Narancsos csokoládétorta (trüffel)",
-    "Málnás csokoládétorta",
-    "Mangós-maracujás mousse torta",
     "Szabolcsi almás-mákos torta",
     "Szatmári szilvás torta",
     "Meggyes mákos guba torta",
     "Kávés-karamellás torta",
-    "Baszk sajttorta",
-    "Málnás sajttorta",
-    "Marcipántorta",
-    "Vegán csokoládétorta",
-    "Lisztmentes (paleo) csokoládétorta",
-    "Mézes grillázstorta",
     "Sztracsatella torta",
-    "Karamellizált kekszes (Lotus) torta",
-    "Mangós túrótorta",
-    "Csokis kekszes torta",
-    "Trüffeltorta"
+    "Karamellizált kekszes (Lotus) torta"
+  ],
+  "pastry_images": [
+    {
+      "pastry_id": "bejgli_dios",
+      "pastry_name": "Diós bejgli",
+      "file": "Orahnjaca 261208.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orahnjaca_261208.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Orahnjaca_261208.jpg",
+      "author": "Roberta F.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "pastry_id": "bejgli_makos",
+      "pastry_name": "Mákos bejgli",
+      "file": "Bejgli1.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bejgli1.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bejgli1.jpg",
+      "author": "Hu Totya",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "mezeskalacs",
+      "pastry_name": "Mézeskalács (díszített)",
+      "file": "Erimuotoisia piparkakkuja.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erimuotoisia_piparkakkuja.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Erimuotoisia_piparkakkuja.jpg",
+      "author": "Pipariryhmä",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "pastry_id": "linzer",
+      "pastry_name": "Linzer karika",
+      "file": "Linzer Augen der Bäckerei Schwarz.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Linzer_Augen_der_B%C3%A4ckerei_Schwarz.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Linzer_Augen_der_B%C3%A4ckerei_Schwarz.jpg",
+      "author": "Häferl",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "pastry_id": "vanilias_kifli",
+      "pastry_name": "Vaníliás kifli",
+      "file": "Vanillekipferl WMAT2017 02.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanillekipferl_WMAT2017_02.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Vanillekipferl_WMAT2017_02.jpg",
+      "author": "Weihnachtskekserl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "isler",
+      "pastry_name": "Isler",
+      "file": "Isler.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isler.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Isler.jpg",
+      "author": "Európai Bizottság/Dudás Szabolcs",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "pastry_id": "zserbo",
+      "pastry_name": "Zserbó szelet",
+      "file": "ZserboSzelet.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZserboSzelet.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ZserboSzelet.JPG",
+      "author": "Illustratedjc",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "pastry_id": "kokuszgolyo",
+      "pastry_name": "Kókuszgolyó",
+      "file": "Kókuszgolyó 2017-10-21 17-34-10.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B3kuszgoly%C3%B3_2017-10-21_17-34-10.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:K%C3%B3kuszgoly%C3%B3_2017-10-21_17-34-10.jpg",
+      "author": "Vauia Rex",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "pozsonyi_kifli",
+      "pastry_name": "Pozsonyi kifli (diós/mákos)",
+      "file": "Bratislavsky rozok.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislavsky_rozok.JPG?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bratislavsky_rozok.JPG",
+      "author": "Maciarka",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "pastry_id": "flodni",
+      "pastry_name": "Flódni",
+      "file": "Flódni at Café Eskeles in Vienna.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fl%C3%B3dni_at_Caf%C3%A9_Eskeles_in_Vienna.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fl%C3%B3dni_at_Caf%C3%A9_Eskeles_in_Vienna.jpg",
+      "author": "Christian Michelides",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "fatorzs",
+      "pastry_name": "Karácsonyi fatörzs (bejgli helyett)",
+      "file": "Bûche de Noël chocolat framboise maison.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_chocolat_framboise_maison.jpg",
+      "author": "Jebulon",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "pastry_id": "habcsok",
+      "pastry_name": "Habcsók",
+      "file": "Lemon meringue cookies on checkered tablecloth in 2009.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemon_meringue_cookies_on_checkered_tablecloth_in_2009.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lemon_meringue_cookies_on_checkered_tablecloth_in_2009.jpg",
+      "author": "S. Mitchell",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "pastry_id": "pogacsa_sajtos",
+      "pastry_name": "Sajtos pogácsa",
+      "file": "Pogácsa Budapest cropped.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pog%C3%A1csa_Budapest_cropped.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pog%C3%A1csa_Budapest_cropped.jpg",
+      "author": "Top Budapest",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "pastry_id": "farsangi_fank",
+      "pastry_name": "Farsangi szalagos fánk",
+      "file": "Fánk.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A1nk.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:F%C3%A1nk.jpg",
+      "author": "debreczeniemoke",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "pastry_id": "csoroge",
+      "pastry_name": "Csöröge (forgácsfánk)",
+      "file": "Faworki (close-up).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Faworki_%28close-up%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Faworki_%28close-up%29.jpg",
+      "author": "Marcin Floryan",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "pastry_id": "fonott_kalacs",
+      "pastry_name": "Fonott kalács",
+      "file": "Zopf.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zopf.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Zopf.jpg",
+      "author": "Smerdis (en.wikipedia)",
+      "license": "Public domain",
+      "license_url": ""
+    },
+    {
+      "pastry_id": "kakaos_kalacs",
+      "pastry_name": "Kakaós kalács",
+      "file": "Chocolate Babka - 31706252800.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_Babka_-_31706252800.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_Babka_-_31706252800.jpg",
+      "author": "Joy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "pastry_id": "macaron",
+      "pastry_name": "Macaron",
+      "file": "Colorful Macarons (Unsplash).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colorful_Macarons_%28Unsplash%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Colorful_Macarons_%28Unsplash%29.jpg",
+      "author": "Tatiana Lapina",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "pastry_id": "kremes",
+      "pastry_name": "Krémes (házi)",
+      "file": "Krémes.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kr%C3%A9mes.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kr%C3%A9mes.jpg",
+      "author": "Rebeka11",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "kepviselofank",
+      "pastry_name": "Képviselőfánk",
+      "file": "Pacific Puffs Cream Puff Close Up (16176677552).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_Puffs_Cream_Puff_Close_Up_%2816176677552%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pacific_Puffs_Cream_Puff_Close_Up_%2816176677552%29.jpg",
+      "author": "Willis Lam",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "pastry_id": "turos_batyu",
+      "pastry_name": "Túrós batyu",
+      "file": "Túrós Táska 20260411 182049.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/T%C3%BAr%C3%B3s_T%C3%A1ska_20260411_182049.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:T%C3%BAr%C3%B3s_T%C3%A1ska_20260411_182049.jpg",
+      "author": "Vauia Rex",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "pastry_id": "almas_retes",
+      "pastry_name": "Almás rétes",
+      "file": "Wiener Apfelstrudel.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiener_Apfelstrudel.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Wiener_Apfelstrudel.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "turos_retes",
+      "pastry_name": "Túrós rétes",
+      "file": "Quarkstrudel 01.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quarkstrudel_01.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Quarkstrudel_01.jpg",
+      "author": "Schwäbin",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    },
+    {
+      "pastry_id": "kakaos_csiga",
+      "pastry_name": "Kakaós csiga",
+      "file": "Kakaós Csiga 20260410 141847.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaka%C3%B3s_Csiga_20260410_141847.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kaka%C3%B3s_Csiga_20260410_141847.jpg",
+      "author": "Vauia Rex",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "pastry_id": "lekvaros_bukta",
+      "pastry_name": "Lekváros bukta",
+      "file": "Buchteln fertig gebacken.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchteln_fertig_gebacken.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Buchteln_fertig_gebacken.jpg",
+      "author": "Manfred Scheibelauer",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "pastry_id": "almas_pite",
+      "pastry_name": "Almás pite",
+      "file": "Almás pite.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alm%C3%A1s_pite.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Alm%C3%A1s_pite.jpg",
+      "author": "Christo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "meggyes_pite",
+      "pastry_name": "Meggyes pite",
+      "file": "Sour cherry pie.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sour_cherry_pie.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sour_cherry_pie.jpg",
+      "author": "Timothy Vollmer",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "pastry_id": "gyumolcsos_piskota",
+      "pastry_name": "Gyümölcsös piskóta (szilvás/barackos)",
+      "file": "00349 Pflaumenkuchen, Sanok 2011.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/00349_Pflaumenkuchen%2C_Sanok_2011.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:00349_Pflaumenkuchen%2C_Sanok_2011.jpg",
+      "author": "Silar",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "pastry_id": "brownie",
+      "pastry_name": "Brownie",
+      "file": "Chocolate brownies without table.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_brownies_without_table.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_brownies_without_table.jpg",
+      "author": "Gdr (en.wikipedia), módosította: Lyzzy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "pastry_id": "mezes_kremes",
+      "pastry_name": "Mézes krémes szelet",
+      "file": "Hungarian Honey Cake (Mézes krémes).jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungarian_Honey_Cake_%28M%C3%A9zes_kr%C3%A9mes%29.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hungarian_Honey_Cake_%28M%C3%A9zes_kr%C3%A9mes%29.jpg",
+      "author": "octopusHat",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "pastry_id": "kokuszkocka",
+      "pastry_name": "Kókuszkocka",
+      "file": "Lamingtons.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamingtons.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lamingtons.jpg",
+      "author": "jules",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "pastry_id": "rakoczi_turos_szelet",
+      "pastry_name": "Rákóczi túrós szelet",
+      "file": "Dombóvár, Rákóczi-túrós lepény 2020.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domb%C3%B3v%C3%A1r%2C_R%C3%A1k%C3%B3czi-t%C3%BAr%C3%B3s_lep%C3%A9ny_2020.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Domb%C3%B3v%C3%A1r%2C_R%C3%A1k%C3%B3czi-t%C3%BAr%C3%B3s_lep%C3%A9ny_2020.jpg",
+      "author": "Gnagyrobi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "somloi_galuska",
+      "pastry_name": "Somlói galuska (adagos)",
+      "file": "Somlauer Nockerln.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Somlauer_Nockerln.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Somlauer_Nockerln.jpg",
+      "author": "Christian Michelides",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "pastry_id": "gesztenyepure_desszert",
+      "pastry_name": "Gesztenyepüré tejszínhabbal",
+      "file": "Gesztenyepure.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gesztenyepure.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gesztenyepure.jpg",
+      "author": "Unmellowed",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "pastry_id": "sutotokos_pite",
+      "pastry_name": "Sütőtökös pite",
+      "file": "Pumpkin-Pie-Slice.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pumpkin-Pie-Slice.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pumpkin-Pie-Slice.jpg",
+      "author": "Evan-Amos",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "pastry_id": "sajtos_rud",
+      "pastry_name": "Sajtos rúd / masni",
+      "file": "Cheese straws - Skipton, North Yorkshire, England - DSC01040.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheese_straws_-_Skipton%2C_North_Yorkshire%2C_England_-_DSC01040.jpg?width=800",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cheese_straws_-_Skipton%2C_North_Yorkshire%2C_England_-_DSC01040.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "pastry_missing": [
+    "Mézes puszedli",
+    "Rácsos túrós"
   ]
 }
