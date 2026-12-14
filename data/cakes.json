@@ -9217,6 +9217,211 @@
       ],
       "image_source_page": "https://commons.wikimedia.org/wiki/File:Chocolate_truffle_cake.jpg",
       "image_license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "orseg_zold_aranya",
+      "name": "Őrség zöld aranya (Magyarország tortája 2016)",
+      "category": "mousse_premium",
+      "description": "Magyarország tortája 2016: tökmagolajos piskóta, tökmagpralinés ropogós réteg, málnazselé és fehércsokoládés bavarois, tökmagolajos glazúrral. Az eredeti recept 22 cm-es karikára, 14 szeletre szól.",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C5%90rs%C3%A9g_Z%C3%B6ld_Aranya_torta.jpg?width=800",
+      "image_credit": "Christo, CC BY-SA 4.0, Wikimedia Commons",
+      "base_slices": 16,
+      "base_height_cm": 8,
+      "prep_minutes": 300,
+      "default_tool_ids": [
+        "robotgep",
+        "botmixer",
+        "suto",
+        "tortakarika_allithato",
+        "acetatfolia",
+        "homero",
+        "merleg",
+        "szitak_tal",
+        "habzsak_csorek",
+        "tortakarton_doboz",
+        "hutoszekreny"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tokmag",
+          "amount": 200,
+          "part": "Pörkölt tökmag"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 50,
+          "part": "Tökmagpraliné"
+        },
+        {
+          "ingredient_id": "tokmagolaj",
+          "amount": 25,
+          "part": "Tökmagpraliné"
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 70,
+          "part": "Ropogós réteg"
+        },
+        {
+          "ingredient_id": "ostyalap",
+          "amount": 30,
+          "part": "Ropogós réteg"
+        },
+        {
+          "ingredient_id": "malna_fagyasztott",
+          "amount": 200,
+          "part": "Málnazselé"
+        },
+        {
+          "ingredient_id": "pektin_nh",
+          "amount": 3,
+          "part": "Málnazselé"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 30,
+          "part": "Málnazselé"
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 96,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "glukozszirup",
+          "amount": 32,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 1,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "joghurt",
+          "amount": 48,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 72,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "mandulaliszt",
+          "amount": 48,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 3,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "tokmagolaj",
+          "amount": 58,
+          "part": "Tökmagos piskóta"
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 680,
+          "part": "Fehércsokoládés bavarois"
+        },
+        {
+          "ingredient_id": "vanilia_rud",
+          "amount": 1,
+          "part": "Fehércsokoládés bavarois"
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 220,
+          "part": "Fehércsokoládés bavarois"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100,
+          "part": "Tökmagos glazúr"
+        },
+        {
+          "ingredient_id": "glukozszirup",
+          "amount": 100,
+          "part": "Tökmagos glazúr"
+        },
+        {
+          "ingredient_id": "suritett_tej",
+          "amount": 66,
+          "part": "Tökmagos glazúr"
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 100,
+          "part": "Tökmagos glazúr"
+        },
+        {
+          "ingredient_id": "tokmagolaj",
+          "amount": 65,
+          "part": "Tökmagos glazúr"
+        },
+        {
+          "ingredient_id": "zselatin_por",
+          "amount": 18,
+          "part": "Zselatin massza"
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 100,
+          "part": "Díszítés"
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 30,
+          "part": "Díszítés"
+        },
+        {
+          "ingredient_id": "tokmag",
+          "amount": 15,
+          "part": "Díszítés"
+        }
+      ],
+      "market_prices": [],
+      "image_source_page": "https://commons.wikimedia.org/wiki/File:%C5%90rs%C3%A9g_Z%C3%B6ld_Aranya_torta.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "market_summary": {
+        "source_count": 0,
+        "whole_cake_price_per_slice": null,
+        "shop_slice_price_median": null,
+        "estimated_price_huf": {
+          "8": 11800,
+          "10": 14400,
+          "12": 17000,
+          "16": 22000,
+          "20": 26900
+        },
+        "updated": "2026-12-14",
+        "estimate_basis": "Nincs aktuális bolti ár (a 2016-os országtortát ma kevés cukrászda árulja). Becslés: prémium mousse-torták szintje, kb. 1420 Ft/szelet egész tortára, a szokásos méretszorzókkal."
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Tökmag: tepsin 180 °C-on 12 percig pirítjuk, közben legalább háromszor átforgatjuk.",
+        "Zselatin massza: 50 g zselatint 250 g vízbe szórunk, és melegítjük, amíg teljesen feloldódik. Ebből kell a zselébe, a bavarois-ba és a glazúrba.",
+        "Praliné: 75 g pörkölt tökmagot ledarálunk. 50 g cukrot 18 g vízzel 118 °C-ra főzünk, a forgó darálmányra öntjük, botmixerrel simára dolgozzuk, végül hozzáadjuk a tökmagolajat.",
+        "Ropogós réteg: az olvasztott fehércsokoládét a 125 g pralinéval elkeverjük, beleforgatjuk az ostyatörmeléket, 22 cm-es karikába simítjuk és lefagyasztjuk.",
+        "Málnazselé: a pürét melegítjük, 70 °C-on hozzáadjuk a cukorral elkevert pektint, felforraljuk, 1–2 percig főzzük, botmixerezzük, hozzáadunk 25 g zselatin masszát. 22 cm-es karikába öntjük és lefagyasztjuk.",
+        "Piskóta: a tojást a cukorral, invertcukorral (glükózszirup) és sóval habosra verjük, hozzáadjuk a joghurtot, beleforgatjuk a lisztet, mandulalisztet és sütőport, végül a tökmagolajat. 24 cm-es karikában 160 °C-on 20–25 percig sütjük.",
+        "Bavarois: 200 g tejszínt a vaníliával és 40 g zselatin masszával felmelegítünk, a részben olvasztott csokoládéra öntve emulziót készítünk. 18 °C-ra hűtjük, és beleforgatjuk a 480 g felvert tejszínt.",
+        "Glazúr (előző nap): a vizet, cukrot, glükózszirupot és sűrített tejet felforraljuk, három részletben a csokoládéra öntjük, végül hozzáadunk 40 g zselatin masszát. Felhasználás előtt belekeverjük a tökmagolajat, és 45 °C-ra melegítjük.",
+        "Összeállítás: a piskótát 22 cm-esre vágjuk, rá a bavarois harmada, a fagyasztott ropogós réteg, újabb bavarois, a fagyasztott málnazselé, végül a maradék krém. Elsimítjuk és lefagyasztjuk.",
+        "Befejezés: 45 °C-os glazúrral bevonjuk, hőlégfúvóval kiformázzuk, 14 szeletre vágjuk. Tejszínhabbal, fehércsokoládé tollal és darált nyers tökmaggal díszítjük."
+      ],
+      "source": "https://www.cukraszat.net/component/phocadownload/category/12-magyarorszag-tortaja-2016?download=45:magyarorszag-tortaja-2016-recept"
     }
   ]
 }
