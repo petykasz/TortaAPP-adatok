@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "price_note": "Tájékoztató bolti árak (2026. dec., Tesco/Auchan/Aldi/Lidl szint, KSH átlagok alapján, részben becslés). A felhasználó a saját vásárlásával felülírja.",
   "ingredients": [
     {
@@ -617,6 +617,150 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 400,
+      "package_price_huf": 1290
+    },
+    {
+      "id": "buzadara",
+      "name": "Búzadara (gríz)",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 350
+    },
+    {
+      "id": "mango_pure",
+      "name": "Mangópüré",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 2490
+    },
+    {
+      "id": "maracuja_pure",
+      "name": "Maracujapüré",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 3490
+    },
+    {
+      "id": "lotus_keksz",
+      "name": "Karamellizált keksz (Lotus típusú)",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 250,
+      "package_price_huf": 1090
+    },
+    {
+      "id": "lotus_krem",
+      "name": "Karamellizált kekszkrém (Lotus típusú)",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 400,
+      "package_price_huf": 1990
+    },
+    {
+      "id": "kokusztej",
+      "name": "Kókusztej",
+      "category": "tejtermek",
+      "unit": "ml",
+      "package_size": 400,
+      "package_price_huf": 790
+    },
+    {
+      "id": "kokuszolaj",
+      "name": "Kókuszolaj (szagtalan)",
+      "category": "zsiradek",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 2490
+    },
+    {
+      "id": "zabital",
+      "name": "Zabital (növényi ital)",
+      "category": "tejtermek",
+      "unit": "ml",
+      "package_size": 1000,
+      "package_price_huf": 690
+    },
+    {
+      "id": "foldimogyoro",
+      "name": "Sózott pörkölt földimogyoró",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 690
+    },
+    {
+      "id": "mandula_egesz",
+      "name": "Mandula (egész)",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 1690
+    },
+    {
+      "id": "szilva",
+      "name": "Szilva (friss)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 790
+    },
+    {
+      "id": "szilvalekvar",
+      "name": "Szilvalekvár",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 450,
+      "package_price_huf": 1190
+    },
+    {
+      "id": "meggy_fagyasztott",
+      "name": "Meggy (fagyasztott, magozott)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 450,
+      "package_price_huf": 1490
+    },
+    {
+      "id": "ostyalap",
+      "name": "Ostyalap",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 490
+    },
+    {
+      "id": "narancshej_kandirozott",
+      "name": "Kandírozott narancshéj",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 890
+    },
+    {
+      "id": "kakaovaj",
+      "name": "Kakaóvaj",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 1990
+    },
+    {
+      "id": "erythrit",
+      "name": "Eritrit / cukorhelyettesítő",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 2490
+    },
+    {
+      "id": "eper_fagyasztott",
+      "name": "Eper (fagyasztott)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 450,
       "package_price_huf": 1290
     }
   ]

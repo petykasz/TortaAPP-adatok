@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Alapértelmezett tortaképek Wikimedia Commonsról, szabad licenccel. A felhasználó saját fotója felülírja. CC BY / CC BY-SA képeknél a szerzőt és a licencet az appban fel kell tüntetni (pl. a kép alatt vagy a Névjegy oldalon).",
   "images": [
     {
@@ -253,6 +253,31 @@
     "Mákos guba torta",
     "Mogyorós-csokoládés torta (Kinder jellegű)",
     "Sós karamellás torta",
-    "Tejszínes gyümölcstorta"
+    "Tejszínes gyümölcstorta",
+    "Somlói galuska torta",
+    "Mézes krémes torta",
+    "Lúdláb torta",
+    "Raffaello torta",
+    "Bounty torta",
+    "Mozart torta",
+    "Banános-csokoládés torta",
+    "Narancsos csokoládétorta (trüffel)",
+    "Málnás csokoládétorta",
+    "Mangós-maracujás mousse torta",
+    "Szabolcsi almás-mákos torta",
+    "Szatmári szilvás torta",
+    "Meggyes mákos guba torta",
+    "Kávés-karamellás torta",
+    "Baszk sajttorta",
+    "Málnás sajttorta",
+    "Marcipántorta",
+    "Vegán csokoládétorta",
+    "Lisztmentes (paleo) csokoládétorta",
+    "Mézes grillázstorta",
+    "Sztracsatella torta",
+    "Karamellizált kekszes (Lotus) torta",
+    "Mangós túrótorta",
+    "Csokis kekszes torta",
+    "Trüffeltorta"
   ]
 }
