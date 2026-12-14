@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Seed adat ellenőrzése: hivatkozások, kötelező mezők, és alapanyagköltség-számítás mintának.
 Futtatás: python3 data/validate.py"""
@@ -66,3 +67,23 @@ print(f"\nOK: {len(pas)} sütemény, {len(seasons['seasons'])} időszak")
 for p in pas:
     base = [o for o in p["yield"]["options"] if o["factor"] == 1][0]
     print(f"{p['name'][:42]:42} {base['name'][:22]:22} {cost(p['ingredients']):8.0f} Ft")
+
+# --- Bolti termékek (store_products.json, rare_products.json) ---
+def check_products(fn):
+    pth = os.path.join(os.path.dirname(os.path.abspath(__file__)), fn)
+    if not os.path.exists(pth):
+        return
+    d = json.load(open(pth, encoding="utf-8"))
+    ing_ids = {i["id"] for i in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ingredients.json"), encoding="utf-8"))["ingredients"]}
+    stores = {s["id"] for s in d["stores"]}
+    seen = set()
+    for p in d["products"]:
+        assert p["id"] not in seen, f"{fn}: dupla id {p['id']}"; seen.add(p["id"])
+        assert p.get("ingredient_id") in ing_ids or p.get("ingredient_id") is None, f"{fn}: ismeretlen alapanyag {p['id']}"
+        assert p["unit"] in ("g", "ml", "db") and p["package_size"] > 0, f"{fn}: hibás kiszerelés {p['id']}"
+        for pr in p["prices"]:
+            assert pr["store"] in stores and pr["price_huf"] > 0, f"{fn}: hibás ár {p['id']}"
+    print(f"OK: {fn}: {len(seen)} termék, {len(stores)} bolt")
+
+check_products("store_products.json")
+check_products("rare_products.json")
