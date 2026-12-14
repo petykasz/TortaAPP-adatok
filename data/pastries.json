@@ -1,0 +1,4727 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "note": "Sütemények. A mennyiségek a yield.base_* alapadagra vonatkoznak; másik adag: amount × options[].factor. market_summary.price_per_piece: egy darab (rúd/szelet/db/adag) piaci ára; a kg-os árakat a base_weight_g / base_pieces darabsúllyal számoltuk át; a 'bolti' típusú árak nincsenek a mediánban.",
+  "pastries": [
+    {
+      "id": "bejgli_dios",
+      "name": "Diós bejgli",
+      "type": "sutemeny",
+      "category": "bejgli",
+      "seasons": [
+        "karacsony"
+      ],
+      "description": "Omlós, élesztős tésztába tekert diós töltelék, tojással kétszer kenve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "rud",
+        "base_label": "4 rúd (kb. 450 g/rúd)",
+        "base_pieces": 4,
+        "base_weight_g": 1800,
+        "options": [
+          {
+            "id": "1rud",
+            "name": "1 rúd",
+            "factor": 0.25,
+            "pieces": 1
+          },
+          {
+            "id": "2rud",
+            "name": "2 rúd",
+            "factor": 0.5,
+            "pieces": 2
+          },
+          {
+            "id": "4rud",
+            "name": "4 rúd",
+            "factor": 1,
+            "pieces": 4
+          },
+          {
+            "id": "8rud",
+            "name": "8 rúd",
+            "factor": 2,
+            "pieces": 8
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "fahej",
+          "amount": 2
+        }
+      ],
+      "steps": [
+        "A lisztet a hideg vajjal elmorzsoljuk, hozzáadjuk a langyos tejben felfuttatott élesztőt, a cukrot, a sót és 1 tojássárgáját, majd sima tésztát gyúrunk, és 1 órára hűtőbe tesszük.",
+        "A töltelékhez a tejet a cukorral felforraljuk, belekeverjük a diót, a mazsolát, a citromhéjat és a fahéjat, majd kihűtjük.",
+        "A tésztát 2 részre osztjuk, téglalappá nyújtjuk, megkenjük a töltelékkel és szorosan feltekerjük.",
+        "Tojássárgájával megkenjük, megszárad, majd tojásfehérjével is kenjük, és villával megszurkáljuk.",
+        "170 °C-on 30–35 percig sütjük, amíg márványos, fényes lesz."
+      ],
+      "market_prices": [
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4300,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "kézműves átlag, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4800,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "rud",
+          "note": "500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4000,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "Torta Művek, Szeged, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 3590,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "Geleta, Balatonlelle, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4500,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "Sulyán / Tóth, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4400,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "MÁK, Piliscsaba, 500 g"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 8000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 2000,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "bolti",
+          "note": "bolti 300 g = 599 Ft"
+        }
+      ],
+      "market_summary": {
+        "source_count": 8,
+        "price_per_piece": {
+          "min": 3231,
+          "median": 3870,
+          "max": 4320
+        },
+        "piece_label": "rúd",
+        "estimated_price_huf": {
+          "1rud": 3900,
+          "2rud": 7700,
+          "4rud": 15500,
+          "8rud": 31000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "bejgli_makos",
+      "name": "Mákos bejgli",
+      "type": "sutemeny",
+      "category": "bejgli",
+      "seasons": [
+        "karacsony"
+      ],
+      "description": "Omlós, élesztős tésztába tekert mákos töltelék.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "rud",
+        "base_label": "4 rúd (kb. 450 g/rúd)",
+        "base_pieces": 4,
+        "base_weight_g": 1800,
+        "options": [
+          {
+            "id": "1rud",
+            "name": "1 rúd",
+            "factor": 0.25,
+            "pieces": 1
+          },
+          {
+            "id": "2rud",
+            "name": "2 rúd",
+            "factor": 0.5,
+            "pieces": 2
+          },
+          {
+            "id": "4rud",
+            "name": "4 rúd",
+            "factor": 1,
+            "pieces": 4
+          },
+          {
+            "id": "8rud",
+            "name": "8 rúd",
+            "factor": 2,
+            "pieces": 8
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "mak_daralt",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 50
+        }
+      ],
+      "steps": [
+        "A lisztet a hideg vajjal elmorzsoljuk, hozzáadjuk a felfuttatott élesztőt, a cukrot, a sót és 1 tojássárgáját, majd 1 órára hűtőbe tesszük.",
+        "A tejet a cukorral felforraljuk, beleforgatjuk a mákot, a mazsolát és a citromhéjat, majd kihűtjük.",
+        "A tésztát 2 részre osztva kinyújtjuk, megkenjük a töltelékkel és feltekerjük.",
+        "Kétszer kenjük tojással (sárgája, majd fehérje), és megszurkáljuk.",
+        "170 °C-on 30–35 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4250,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "kézműves átlag, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4800,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "rud",
+          "note": "500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 3800,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "Torta Művek, Szeged, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 3490,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "Geleta, Balatonlelle, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4500,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "Sulyán / Tóth, 500 g"
+        },
+        {
+          "unit": "rud",
+          "quantity": 1,
+          "price_huf": 4400,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "rud",
+          "note": "MÁK, Piliscsaba, 500 g"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 8000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 2000,
+          "source": "Pénzcentrum – Bejgli-körkép 2026 – https://www.penzcentrum.hu/hellovidek/20261210/itt-a-nagy-bejgli-korkep-2026-ennyibe-kerul-iden-a-makos-es-a-dios-de-mutatjuk-a-top-videki-cukraszdak-kinalatat-is-1210468",
+          "city": "Országos",
+          "date": "2026-12",
+          "source_id": "penzcentrum_bejgli2026",
+          "type": "bolti",
+          "note": "bolti 300 g = 599 Ft"
+        }
+      ],
+      "market_summary": {
+        "source_count": 8,
+        "price_per_piece": {
+          "min": 3141,
+          "median": 3825,
+          "max": 4320
+        },
+        "piece_label": "rúd",
+        "estimated_price_huf": {
+          "1rud": 3800,
+          "2rud": 7600,
+          "4rud": 15300,
+          "8rud": 30600
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "mezeskalacs",
+      "name": "Mézeskalács (díszített)",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "karacsony"
+      ],
+      "description": "Mézes-fűszeres kiszúrt figurák royal icing díszítéssel.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg",
+        "kiszuro_keszlet",
+        "habzsak_csorek"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "40 db",
+        "base_pieces": 40,
+        "base_weight_g": 1000,
+        "options": [
+          {
+            "id": "fel",
+            "name": "20 db",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "alap",
+            "name": "40 db",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "80 db",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "mez",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 350
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "szodabikarbona",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "mezeskalacs_fuszer",
+          "amount": 10
+        }
+      ],
+      "steps": [
+        "A mézet a vajjal és a fűszerrel langyosra melegítjük.",
+        "A lisztet a szódabikarbónával és 150 g porcukorral elkeverjük, hozzáadjuk a mézes keveréket és 2 tojást, majd összegyúrjuk és egy éjszakát pihentetjük.",
+        "4 mm vékonyra nyújtjuk, kiszaggatjuk, és 180 °C-on 8–10 percig sütjük.",
+        "A royal icinghez 1 tojásfehérjét 200 g porcukorral fényesre keverünk, majd a kihűlt figurákat habzsákkal díszítjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 150,
+          "median": 150,
+          "max": 150
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 3000,
+          "alap": 6000,
+          "dupla": 12000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "mezes_puszedli",
+      "name": "Mézes puszedli",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "karacsony"
+      ],
+      "description": "Puha mézes-fűszeres korongok cukormázzal.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 90,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "50 db",
+        "base_pieces": 50,
+        "base_weight_g": 900,
+        "options": [
+          {
+            "id": "fel",
+            "name": "25 db",
+            "factor": 0.5,
+            "pieces": 25
+          },
+          {
+            "id": "alap",
+            "name": "50 db",
+            "factor": 1,
+            "pieces": 50
+          },
+          {
+            "id": "dupla",
+            "name": "100 db",
+            "factor": 2,
+            "pieces": 100
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "mez",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "szodabikarbona",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "mezeskalacs_fuszer",
+          "amount": 10
+        }
+      ],
+      "steps": [
+        "A mézet langyosra melegítjük, és a porcukor felével, a tojásokkal és a fűszerrel elkeverjük.",
+        "Hozzáadjuk a szódabikarbónás lisztet, majd lágy tésztát gyúrunk és 1 órát pihentetjük.",
+        "Diónyi golyókat formázunk, kissé lelapítjuk, és 180 °C-on 10 percig sütjük.",
+        "A maradék porcukorból és tojásfehérjéből mázat keverünk, és a még langyos puszedliket bevonjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 108,
+          "median": 108,
+          "max": 108
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 2700,
+          "alap": 5400,
+          "dupla": 10800
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "linzer",
+      "name": "Linzer karika",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "karacsony",
+        "husvet"
+      ],
+      "description": "Vajas omlós linzertészta lekvárral összeragasztva, porcukorral.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 90,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg",
+        "kiszuro_keszlet"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "40 db",
+        "base_pieces": 40,
+        "base_weight_g": 800,
+        "options": [
+          {
+            "id": "fel",
+            "name": "20 db",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "alap",
+            "name": "40 db",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "80 db",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 130
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 0.5
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 150
+        }
+      ],
+      "steps": [
+        "A lisztet a hideg vajjal elmorzsoljuk, majd a porcukorral, a vaníliás cukorral, a citromhéjjal és a tojással gyors tésztát gyúrunk, és 1 órára hűtőbe tesszük.",
+        "3 mm vékonyra nyújtjuk, kiszaggatjuk, a felük közepét kis lyukkal kiszúrjuk.",
+        "170 °C-on 8–10 percig, halványra sütjük.",
+        "A kihűlt alsó lapokat megkenjük lekvárral, ráhelyezzük a lyukas tetőket, és porcukorral megszórjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 8800,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "kg",
+          "note": "kis linzer"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 120,
+          "median": 148,
+          "max": 176
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 3000,
+          "alap": 5900,
+          "dupla": 11800
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "vanilias_kifli",
+      "name": "Vaníliás kifli",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "karacsony"
+      ],
+      "description": "Mandulás omlós kiflik vaníliás porcukorba forgatva.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 75,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "50 db",
+        "base_pieces": 50,
+        "base_weight_g": 700,
+        "options": [
+          {
+            "id": "fel",
+            "name": "25 db",
+            "factor": 0.5,
+            "pieces": 25
+          },
+          {
+            "id": "alap",
+            "name": "50 db",
+            "factor": 1,
+            "pieces": 50
+          },
+          {
+            "id": "dupla",
+            "name": "100 db",
+            "factor": 2,
+            "pieces": 100
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "mandulaliszt",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 30
+        }
+      ],
+      "steps": [
+        "A lisztet a mandulaliszttel, 50 g porcukorral és a puha vajjal összegyúrjuk, majd 30 percre hűtőbe tesszük.",
+        "Kis kifliket formázunk, és tepsire tesszük.",
+        "170 °C-on 10–12 percig, épp csak aranyszínűre sütjük.",
+        "Még melegen a vaníliás cukorral kevert porcukorba forgatjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 7100,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "kg",
+          "note": "édes teasütemény"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 7650,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "kg",
+          "note": "aprósütemény 6 900–8 400 Ft/kg"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 11800,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "kg",
+          "note": "Szamos édes teasütemény"
+        }
+      ],
+      "market_summary": {
+        "source_count": 3,
+        "price_per_piece": {
+          "min": 99,
+          "median": 107,
+          "max": 165
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 2700,
+          "alap": 5400,
+          "dupla": 10700
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "isler",
+      "name": "Isler",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "karacsony",
+        "egesz_ev"
+      ],
+      "description": "Mandulás omlós korongok lekvárral, étcsokoládéba mártva.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg",
+        "kiszuro_keszlet"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "30 db",
+        "base_pieces": 30,
+        "base_weight_g": 800,
+        "options": [
+          {
+            "id": "fel",
+            "name": "15 db",
+            "factor": 0.5,
+            "pieces": 15
+          },
+          {
+            "id": "alap",
+            "name": "30 db",
+            "factor": 1,
+            "pieces": 30
+          },
+          {
+            "id": "dupla",
+            "name": "60 db",
+            "factor": 2,
+            "pieces": 60
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 210
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "mandulaliszt",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "malnalekvar",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 200
+        }
+      ],
+      "steps": [
+        "A lisztet a mandulaliszttel, a porcukorral, a vajjal (180 g) és a tojással összegyúrjuk, majd 1 órára hűtőbe tesszük.",
+        "3 mm-re nyújtjuk, kerek formával kiszaggatjuk, és 170 °C-on 8–10 percig sütjük.",
+        "A kihűlt korongokat lekvárral párosával összeragasztjuk.",
+        "Az étcsokoládét a maradék vajjal megolvasztjuk, a korongokat bemártjuk, és rácson megszárítjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 12000,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "kg",
+          "note": "kis isler"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 160,
+          "median": 240,
+          "max": 320
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 3600,
+          "alap": 7200,
+          "dupla": 14400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "zserbo",
+      "name": "Zserbó szelet",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "karacsony",
+        "egesz_ev"
+      ],
+      "description": "Élesztős lapok diós-baracklekváros töltelékkel, csokoládé tetővel.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 40,
+        "base_weight_g": 1800,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 450
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 200
+        }
+      ],
+      "steps": [
+        "A lisztet a vajjal elmorzsoljuk, hozzáadjuk a langyos tejben felfuttatott élesztőt, a tojást és 50 g cukrot, majd összegyúrjuk és 4 részre osztjuk.",
+        "A diót a maradék cukorral elkeverjük.",
+        "Az első lapot tepsibe tesszük, megkenjük lekvárral, megszórjuk dióval, és így rétegezünk a negyedik lapig.",
+        "170 °C-on 35–40 percig sütjük.",
+        "A kihűlt tetejét olvasztott csokoládéval bevonjuk, majd megdermedés után felszeleteljük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 840,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 750,
+          "source": "Fadrusz Cukrászda – sütemények – https://fadruszcukraszda.hu/sutemenyek/",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "fadrusz",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 790,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 7000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 4,
+        "price_per_piece": {
+          "min": 315,
+          "median": 770,
+          "max": 840
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 15400,
+          "egesz": 30800,
+          "dupla": 61600
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "kokuszgolyo",
+      "name": "Kókuszgolyó",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "karacsony",
+        "egesz_ev"
+      ],
+      "description": "Sütés nélküli rumos-kakaós kekszgolyók kókuszba forgatva.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 45,
+      "default_tool_ids": [
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "40 db",
+        "base_pieces": 40,
+        "base_weight_g": 800,
+        "options": [
+          {
+            "id": "fel",
+            "name": "20 db",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "alap",
+            "name": "40 db",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "80 db",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "piskotatorta_keksz",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "kokuszreszelek",
+          "amount": 150
+        }
+      ],
+      "steps": [
+        "A háztartási kekszet finomra daráljuk.",
+        "Hozzáadjuk a puha vajat, a porcukrot, a kakaót, a rumot és a tejet, majd masszává gyúrjuk.",
+        "Diónyi golyókat formázunk, és kókuszreszelékbe forgatjuk.",
+        "Legalább 2 órára hűtőbe tesszük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 200,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 200,
+          "median": 200,
+          "max": 200
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 4000,
+          "alap": 8000,
+          "dupla": 16000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "pozsonyi_kifli",
+      "name": "Pozsonyi kifli (diós/mákos)",
+      "type": "sutemeny",
+      "category": "peksutemeny",
+      "seasons": [
+        "karacsony",
+        "husvet"
+      ],
+      "description": "Vajas élesztős kifli diós vagy mákos töltelékkel, tojással fényesre kenve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "20 db",
+        "base_pieces": 20,
+        "base_weight_g": 1100,
+        "options": [
+          {
+            "id": "fel",
+            "name": "10 db",
+            "factor": 0.5,
+            "pieces": 10
+          },
+          {
+            "id": "alap",
+            "name": "20 db",
+            "factor": 1,
+            "pieces": 20
+          },
+          {
+            "id": "dupla",
+            "name": "40 db",
+            "factor": 2,
+            "pieces": 40
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 130
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 250
+        }
+      ],
+      "steps": [
+        "A lisztet a vajjal elmorzsoljuk, hozzáadjuk a felfuttatott élesztőt, 1 tojássárgáját és 30 g cukrot, majd összegyúrjuk és hűtőben pihentetjük.",
+        "A tejet a maradék cukorral felforraljuk, és belekeverjük a diót.",
+        "A tésztát kis téglalapokra osztjuk, megtöltjük és kiflivé formázzuk.",
+        "Kétszer kenjük tojással, és 180 °C-on 20 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 830,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 985,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db",
+          "note": "diós"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 895,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db",
+          "note": "mákos"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6500,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 4,
+        "price_per_piece": {
+          "min": 358,
+          "median": 862,
+          "max": 985
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 8600,
+          "alap": 17200,
+          "dupla": 34500
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "flodni",
+      "name": "Flódni",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "karacsony",
+        "egesz_ev"
+      ],
+      "description": "Omlós tésztalapok között mákos, almás, diós és szilvalekváros réteg.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 2200,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "mak_daralt",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "alma",
+          "amount": 600
+        },
+        {
+          "ingredient_id": "szilvalekvar",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "mez",
+          "amount": 50
+        }
+      ],
+      "steps": [
+        "A lisztet a vajjal, a porcukorral és a tojással összegyúrjuk, majd 5 lapra osztjuk.",
+        "A mákot és a diót külön-külön cukorral és mézzel töltelékké keverjük, az almát lereszeljük és cukorral megpároljuk.",
+        "Rétegezzük: lap, mák, lap, alma, lap, dió, lap, szilvalekvár, lap.",
+        "Tojással megkenjük, és 170 °C-on 50–60 percig sütjük.",
+        "Kihűlve szeleteljük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1280,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1795,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 1280,
+          "median": 1538,
+          "max": 1795
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 18400,
+          "egesz": 36900,
+          "dupla": 73800
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "fatorzs",
+      "name": "Karácsonyi fatörzs (bejgli helyett)",
+      "type": "sutemeny",
+      "category": "desszert",
+      "seasons": [
+        "karacsony"
+      ],
+      "description": "Kakaós piskótatekercs gesztenyés-csokoládés krémmel, kéregmintás bevonattal.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "kenoles_spatula",
+        "tortakarton_doboz"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "1 tekercs (12 szelet)",
+        "base_pieces": 12,
+        "base_weight_g": 1300,
+        "options": [
+          {
+            "id": "alap",
+            "name": "1 tekercs",
+            "factor": 1,
+            "pieces": 12
+          },
+          {
+            "id": "dupla",
+            "name": "2 tekercs",
+            "factor": 2,
+            "pieces": 24
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 25
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "gesztenyepure",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 20
+        }
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a kakaós lisztet, majd sütőpapíros tepsiben 200 °C-on 8–10 percig sütjük.",
+        "Még melegen a papírral feltekerjük, majd kihűtjük.",
+        "A gesztenyepürét rummal és 200 ml felvert tejszínnel krémmé keverjük.",
+        "Kitekerjük, megkenjük a krémmel és visszatekerjük.",
+        "A maradék tejszínből és a csokoládéból ganache-t főzünk, bevonjuk vele a tekercset, és villával kéregmintát húzunk rá."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 10,
+          "price_huf": 8100,
+          "source": "Ulveczki Kézműves Cukrászműhely – árlista (2025.09.01-től) – http://www.ulveczkicukraszda.hu/arlista.pdf",
+          "city": "n.a.",
+          "date": "2025-09",
+          "source_id": "ulveczki",
+          "type": "db",
+          "note": "Fatörzs torta, 10 szelet"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 810,
+          "median": 810,
+          "max": 810
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "alap": 9700,
+          "dupla": 19400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "habcsok",
+      "name": "Habcsók",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "karacsony",
+        "egesz_ev"
+      ],
+      "description": "Ropogós tojásfehérjés habcsók, karácsonyfára vagy díszítéshez.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "habzsak_csorek"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "50 db",
+        "base_pieces": 50,
+        "base_weight_g": 400,
+        "options": [
+          {
+            "id": "fel",
+            "name": "25 db",
+            "factor": 0.5,
+            "pieces": 25
+          },
+          {
+            "id": "alap",
+            "name": "50 db",
+            "factor": 1,
+            "pieces": 50
+          },
+          {
+            "id": "dupla",
+            "name": "100 db",
+            "factor": 2,
+            "pieces": 100
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 0.5
+        }
+      ],
+      "steps": [
+        "A tojásfehérjéket pár csepp citromlével kemény habbá verjük.",
+        "A cukrot apránként adagolva fényes, kemény habot verünk.",
+        "Habzsákkal kis halmokat nyomunk sütőpapírra.",
+        "100 °C-on 1,5–2 órán át szárítjuk, majd a kikapcsolt sütőben hagyjuk kihűlni."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 8000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg",
+          "note": "habkarika 200 Ft/db, kb. 25 g"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 64,
+          "median": 64,
+          "max": 64
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 1600,
+          "alap": 3200,
+          "dupla": 6400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "pogacsa_sajtos",
+      "name": "Sajtos pogácsa",
+      "type": "sutemeny",
+      "category": "sos",
+      "seasons": [
+        "szilveszter",
+        "egesz_ev"
+      ],
+      "description": "Tejfölös-élesztős vajas pogácsa reszelt sajttal.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg",
+        "kiszuro_keszlet"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "40 db",
+        "base_pieces": 40,
+        "base_weight_g": 1100,
+        "options": [
+          {
+            "id": "fel",
+            "name": "20 db",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "alap",
+            "name": "40 db",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "80 db",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 25
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "sajt_reszelt",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 10
+        }
+      ],
+      "steps": [
+        "Az élesztőt kevés langyos tejföllel felfuttatjuk.",
+        "A lisztet a vajjal elmorzsoljuk, hozzáadjuk a sót, a tejfölt, 1 tojást, a sajt felét és az élesztőt, majd összegyúrjuk.",
+        "Kétszer hajtogatva pihentetjük, majd 2 cm-re nyújtjuk, bevagdossuk és kiszaggatjuk.",
+        "Tojással megkenjük, a maradék sajttal megszórjuk, és 200 °C-on 20 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6500,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "kg"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 5000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6550,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "kg",
+          "note": "sós sütemény 5 900–7 200 Ft/kg"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 7100,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "kg",
+          "note": "apró pogácsa"
+        }
+      ],
+      "market_summary": {
+        "source_count": 4,
+        "price_per_piece": {
+          "min": 138,
+          "median": 179,
+          "max": 195
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 3600,
+          "alap": 7200,
+          "dupla": 14400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "farsangi_fank",
+      "name": "Farsangi szalagos fánk",
+      "type": "sutemeny",
+      "category": "peksutemeny",
+      "seasons": [
+        "farsang"
+      ],
+      "description": "Foszlós élesztős fánk barackízzel és porcukorral.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "szitak_tal",
+        "homero"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "20 db",
+        "base_pieces": 20,
+        "base_weight_g": 1200,
+        "options": [
+          {
+            "id": "fel",
+            "name": "10 db",
+            "factor": 0.5,
+            "pieces": 10
+          },
+          {
+            "id": "alap",
+            "name": "20 db",
+            "factor": 1,
+            "pieces": 20
+          },
+          {
+            "id": "dupla",
+            "name": "40 db",
+            "factor": 2,
+            "pieces": 40
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 25
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 30
+        }
+      ],
+      "steps": [
+        "Az élesztőt langyos tejben kevés cukorral felfuttatjuk.",
+        "A lisztet a tojássárgájákkal, a cukorral, a rummal, a tejjel és az élesztővel 10 percig dagasztjuk, majd hozzáadjuk az olvasztott vajat, és duplájára kelesztjük.",
+        "1,5 cm vastagra nyújtjuk, kiszaggatjuk, és még 20 percig kelesztjük.",
+        "Fedő alatt 160–170 °C-os olajban kisütjük, majd megfordítva fedő nélkül sütjük, hogy kialakuljon a szalag.",
+        "Barackízzel és porcukorral tálaljuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 400,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 350,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "db",
+          "note": "fánk"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 350,
+          "median": 375,
+          "max": 400
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 3800,
+          "alap": 7500,
+          "dupla": 15000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "csoroge",
+      "name": "Csöröge (forgácsfánk)",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "farsang"
+      ],
+      "description": "Tejfölös, rumos vékony tésztaszalagok kisütve, porcukorral.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 90,
+      "default_tool_ids": [
+        "szitak_tal",
+        "homero"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "40 db",
+        "base_pieces": 40,
+        "base_weight_g": 700,
+        "options": [
+          {
+            "id": "fel",
+            "name": "20 db",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "alap",
+            "name": "40 db",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "80 db",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 50
+        }
+      ],
+      "steps": [
+        "A lisztet a tojássárgájákkal, a tejföllel, a rummal és a cukorral kemény tésztává gyúrjuk, majd 30 percig pihentetjük.",
+        "Nagyon vékonyra nyújtjuk, 3×10 cm-es csíkokra vágjuk, a közepüket bevágjuk, és az egyik végüket átbújtatjuk.",
+        "Forró olajban pár másodperc alatt világosra sütjük.",
+        "Papírtörlőn lecsepegtetjük, és porcukorral megszórjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 7650,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "kg",
+          "note": "aprósütemény átlag – hasonló"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 134,
+          "median": 134,
+          "max": 134
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 2700,
+          "alap": 5400,
+          "dupla": 10700
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "fonott_kalacs",
+      "name": "Fonott kalács",
+      "type": "sutemeny",
+      "category": "kalacs",
+      "seasons": [
+        "husvet",
+        "egesz_ev"
+      ],
+      "description": "Foszlós, vajas, tejes kalács fonva, tojással kenve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "1 kalács (kb. 700 g)",
+        "base_pieces": 1,
+        "base_weight_g": 700,
+        "options": [
+          {
+            "id": "alap",
+            "name": "1 kalács",
+            "factor": 1,
+            "pieces": 1
+          },
+          {
+            "id": "dupla",
+            "name": "2 kalács",
+            "factor": 2,
+            "pieces": 2
+          },
+          {
+            "id": "tripla",
+            "name": "3 kalács",
+            "factor": 3,
+            "pieces": 3
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 25
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 8
+        }
+      ],
+      "steps": [
+        "Az élesztőt a langyos tej felében kevés cukorral felfuttatjuk.",
+        "A lisztet a sóval, a cukorral, 1 tojással, a maradék tejjel, az élesztővel és az olvasztott vajjal 10 percig dagasztjuk, majd duplájára kelesztjük.",
+        "3 vagy 4 szálra osztjuk, és fonott kalácsot formázunk.",
+        "Még 30 percig kelesztjük, tojással kétszer megkenjük, és 180 °C-on 30–35 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 2598,
+          "source": "Kifli.hu – Rubók Pékség fonott kalács 500 g – https://www.kifli.hu/118554-braided-sweet-bread",
+          "city": "Online",
+          "date": "2026-12",
+          "source_id": "kifli_kalacs",
+          "type": "bolti",
+          "note": "Rubók Pékség fonott kalács 500 g = 1 299 Ft"
+        }
+      ],
+      "market_summary": null
+    },
+    {
+      "id": "kakaos_kalacs",
+      "name": "Kakaós kalács",
+      "type": "sutemeny",
+      "category": "kalacs",
+      "seasons": [
+        "husvet",
+        "egesz_ev"
+      ],
+      "description": "Foszlós kalács kakaós-vajas töltelékkel feltekerve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "1 kalács (kb. 850 g)",
+        "base_pieces": 1,
+        "base_weight_g": 850,
+        "options": [
+          {
+            "id": "alap",
+            "name": "1 kalács",
+            "factor": 1,
+            "pieces": 1
+          },
+          {
+            "id": "dupla",
+            "name": "2 kalács",
+            "factor": 2,
+            "pieces": 2
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 25
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 110
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 30
+        }
+      ],
+      "steps": [
+        "A tésztát a fonott kalácshoz hasonlóan, 60 g cukorral és 60 g vajjal bedagasztjuk és megkelesztjük.",
+        "Téglalappá nyújtjuk, megkenjük az 50 g olvasztott vajjal, megszórjuk a kakaós cukorral, és feltekerjük.",
+        "Hosszában kettévágjuk, összecsavarjuk, és formába tesszük.",
+        "Még 30 percig kelesztjük, tojással megkenjük, és 175 °C-on 35 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 2598,
+          "source": "Kifli.hu – Rubók Pékség fonott kalács 500 g – https://www.kifli.hu/118554-braided-sweet-bread",
+          "city": "Online",
+          "date": "2026-12",
+          "source_id": "kifli_kalacs",
+          "type": "bolti",
+          "note": "fonott kalács ár – hasonló"
+        }
+      ],
+      "market_summary": null
+    },
+    {
+      "id": "racsos_turos",
+      "name": "Rácsos túrós",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "husvet",
+        "egesz_ev"
+      ],
+      "description": "Omlós tészta, vaníliás-citromos túrótöltelék, rácsos tetővel.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 2200,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "turo",
+          "amount": 750
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 60
+        }
+      ],
+      "steps": [
+        "A lisztet a vajjal, a porcukorral, a sütőporral és 2 tojással omlós tésztává gyúrjuk, majd 2 részre osztjuk.",
+        "A túrót a cukorral, a tejföllel, 2 tojással, a pudingporral, a citromhéjjal és a mazsolával elkeverjük.",
+        "Az alsó lapot tepsibe tesszük, rákenjük a tölteléket, majd a másik feléből rácsot rakunk a tetejére.",
+        "Tojással megkenjük, és 175 °C-on 40–45 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1280,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db",
+          "note": "túrós pite"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 1280,
+          "median": 1280,
+          "max": 1280
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 15400,
+          "egesz": 30700,
+          "dupla": 61400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "macaron",
+      "name": "Macaron",
+      "type": "sutemeny",
+      "category": "aprosutemeny",
+      "seasons": [
+        "valentin",
+        "anyak_napja",
+        "egesz_ev"
+      ],
+      "description": "Mandulás habcsókhéj ganache töltelékkel, választható színben.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "habzsak_csorek",
+        "homero"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "30 db",
+        "base_pieces": 30,
+        "base_weight_g": 450,
+        "options": [
+          {
+            "id": "fel",
+            "name": "15 db",
+            "factor": 0.5,
+            "pieces": 15
+          },
+          {
+            "id": "alap",
+            "name": "30 db",
+            "factor": 1,
+            "pieces": 30
+          },
+          {
+            "id": "dupla",
+            "name": "60 db",
+            "factor": 2,
+            "pieces": 60
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "mandulaliszt",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "etelfestek_gel",
+          "amount": 0.5
+        }
+      ],
+      "steps": [
+        "A mandulalisztet a porcukorral átszitáljuk.",
+        "3 tojásfehérjét a kristálycukorral kemény habbá verjük, ételfestékkel színezzük, és a mandulás keverékkel fényes masszává forgatjuk (macaronage).",
+        "Habzsákkal 3 cm-es korongokat nyomunk, majd 30–40 percig szárítjuk, amíg bőrösödik a teteje.",
+        "150 °C-on 13–15 percig sütjük.",
+        "A fehér csokoládét a forró tejszínnel ganache-sá keverjük, és a kihűlt héjakat párosával összeragasztjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 550,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 450,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 400,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 3,
+        "price_per_piece": {
+          "min": 400,
+          "median": 450,
+          "max": 550
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 6800,
+          "alap": 13500,
+          "dupla": 27000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "kremes",
+      "name": "Krémes (házi)",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "egesz_ev",
+        "anyak_napja"
+      ],
+      "description": "Leveles tésztalapok között vaníliás főzött krém és tejszínhab.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "suto",
+        "szitak_tal",
+        "homero"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 20,
+        "base_weight_g": 2300,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 10
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 20
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 40
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "leveles_teszta",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 1000
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "zselatin_lap",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 30
+        }
+      ],
+      "steps": [
+        "A leveles tésztát 2 lapra nyújtjuk, megszurkáljuk, és 200 °C-on aranybarnára sütjük.",
+        "A tojássárgákat a cukorral és a pudingporral kikeverjük, majd a forró tejjel sűrűre főzzük, és hozzáadjuk a beáztatott zselatint.",
+        "A tojásfehérjéket kemény habbá verjük, és a forró krémbe forgatjuk.",
+        "A tepsiben az alsó lapra öntjük a krémet, rákenjük a felvert tejszínt, majd rátesszük a felső lapot, és egy éjszakára hűtőbe tesszük.",
+        "Porcukorral megszórva szeleteljük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 850,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 700,
+          "source": "Fadrusz Cukrászda – sütemények – https://fadruszcukraszda.hu/sutemenyek/",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "fadrusz",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 850,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1080,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db",
+          "note": "bécsi krémes"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1200,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db",
+          "note": "házi krémes"
+        }
+      ],
+      "market_summary": {
+        "source_count": 5,
+        "price_per_piece": {
+          "min": 700,
+          "median": 850,
+          "max": 1200
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 8500,
+          "egesz": 17000,
+          "dupla": 34000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "kepviselofank",
+      "name": "Képviselőfánk",
+      "type": "sutemeny",
+      "category": "desszert",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Égetett tészta vaníliás krémmel és tejszínhabbal töltve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "suto",
+        "szitak_tal",
+        "habzsak_csorek"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "20 db",
+        "base_pieces": 20,
+        "base_weight_g": 1500,
+        "options": [
+          {
+            "id": "fel",
+            "name": "10 db",
+            "factor": 0.5,
+            "pieces": 10
+          },
+          {
+            "id": "alap",
+            "name": "20 db",
+            "factor": 1,
+            "pieces": 20
+          },
+          {
+            "id": "dupla",
+            "name": "40 db",
+            "factor": 2,
+            "pieces": 40
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "vaj",
+          "amount": 125
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 20
+        }
+      ],
+      "steps": [
+        "250 ml vizet a vajjal felforralunk, beleszórjuk a lisztet, és addig keverjük, amíg elválik az edény falától.",
+        "Kissé hűtve egyenként belekeverjük a tojásokat.",
+        "Habzsákkal halmokat nyomunk, és 200 °C-on 25 percig sütjük úgy, hogy közben nem nyitjuk ki a sütőt.",
+        "A tejből, a cukorból és a pudingporból krémet főzünk, kihűtjük, majd a felvert tejszín felét beleforgatjuk.",
+        "A fánkokat kettévágjuk, megtöltjük krémmel és tejszínhabbal, majd porcukorral megszórjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 950,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1300,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 720,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 3,
+        "price_per_piece": {
+          "min": 720,
+          "median": 950,
+          "max": 1300
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 9500,
+          "alap": 19000,
+          "dupla": 38000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "turos_batyu",
+      "name": "Túrós batyu",
+      "type": "sutemeny",
+      "category": "peksutemeny",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Leveles tésztás batyu citromos, mazsolás túrótöltelékkel.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 60,
+      "default_tool_ids": [
+        "suto",
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "12 db",
+        "base_pieces": 12,
+        "base_weight_g": 1100,
+        "options": [
+          {
+            "id": "fel",
+            "name": "6 db",
+            "factor": 0.5,
+            "pieces": 6
+          },
+          {
+            "id": "alap",
+            "name": "12 db",
+            "factor": 1,
+            "pieces": 12
+          },
+          {
+            "id": "dupla",
+            "name": "24 db",
+            "factor": 2,
+            "pieces": 24
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "leveles_teszta",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "turo",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 10
+        }
+      ],
+      "steps": [
+        "A túrót a cukorral, a tojás felével, a vaníliás cukorral, a citromhéjjal és a mazsolával kikeverjük.",
+        "A leveles tésztát 12 négyzetre vágjuk.",
+        "Mindegyik közepére töltelék kerül, majd a sarkait összehajtjuk.",
+        "Tojással megkenjük, és 200 °C-on 20–25 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 650,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 650,
+          "median": 650,
+          "max": 650
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 3900,
+          "alap": 7800,
+          "dupla": 15600
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "almas_retes",
+      "name": "Almás rétes",
+      "type": "sutemeny",
+      "category": "retes",
+      "seasons": [
+        "osz",
+        "egesz_ev"
+      ],
+      "description": "Réteslapba tekert fahéjas almatöltelék.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 60,
+      "default_tool_ids": [
+        "suto",
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "2 rúd (16 szelet)",
+        "base_pieces": 16,
+        "base_weight_g": 1800,
+        "options": [
+          {
+            "id": "1rud",
+            "name": "1 rúd (8 szelet)",
+            "factor": 0.5,
+            "pieces": 8
+          },
+          {
+            "id": "alap",
+            "name": "2 rúd (16 szelet)",
+            "factor": 1,
+            "pieces": 16
+          },
+          {
+            "id": "dupla",
+            "name": "4 rúd (32 szelet)",
+            "factor": 2,
+            "pieces": 32
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "reteslap",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "alma",
+          "amount": 1200
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "fahej",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "buzadara",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 20
+        }
+      ],
+      "steps": [
+        "Az almát lereszeljük, kinyomkodjuk, majd a cukorral, a fahéjjal és a mazsolával elkeverjük.",
+        "Két réteslapot olvasztott vajjal megkenünk, és megszórjuk búzadarával.",
+        "Hosszában rátesszük a tölteléket, feltekerjük, és így készítünk 2 rudat.",
+        "A tetejét vajjal megkenjük, és 200 °C-on 25–30 percig sütjük.",
+        "Porcukorral megszórva szeleteljük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 830,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "db",
+          "note": "1 adag"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 820,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db",
+          "note": "tiroli almás rétes"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 820,
+          "median": 825,
+          "max": 830
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "1rud": 6600,
+          "alap": 13200,
+          "dupla": 26400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "turos_retes",
+      "name": "Túrós rétes",
+      "type": "sutemeny",
+      "category": "retes",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Réteslapba tekert citromos, mazsolás túrótöltelék.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 60,
+      "default_tool_ids": [
+        "suto",
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "2 rúd (16 szelet)",
+        "base_pieces": 16,
+        "base_weight_g": 1700,
+        "options": [
+          {
+            "id": "1rud",
+            "name": "1 rúd (8 szelet)",
+            "factor": 0.5,
+            "pieces": 8
+          },
+          {
+            "id": "alap",
+            "name": "2 rúd (16 szelet)",
+            "factor": 1,
+            "pieces": 16
+          },
+          {
+            "id": "dupla",
+            "name": "4 rúd (32 szelet)",
+            "factor": 2,
+            "pieces": 32
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "reteslap",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "turo",
+          "amount": 600
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 20
+        }
+      ],
+      "steps": [
+        "A túrót a cukorral, a tojásokkal, a tejföllel, a citromhéjjal és a mazsolával kikeverjük.",
+        "A réteslapokat rétegenként olvasztott vajjal megkenjük.",
+        "A tölteléket rárakjuk, feltekerjük, és így készítünk 2 rudat.",
+        "Vajjal megkenjük, és 190 °C-on 30 percig sütjük.",
+        "Langyosan, porcukorral megszórva szeleteljük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 830,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "db",
+          "note": "1 adag"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 820,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db",
+          "note": "tiroli túrós rétes"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 820,
+          "median": 825,
+          "max": 830
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "1rud": 6600,
+          "alap": 13200,
+          "dupla": 26400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "kakaos_csiga",
+      "name": "Kakaós csiga",
+      "type": "sutemeny",
+      "category": "peksutemeny",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Foszlós élesztős tészta kakaós-vajas töltelékkel feltekerve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "16 db",
+        "base_pieces": 16,
+        "base_weight_g": 1100,
+        "options": [
+          {
+            "id": "fel",
+            "name": "8 db",
+            "factor": 0.5,
+            "pieces": 8
+          },
+          {
+            "id": "alap",
+            "name": "16 db",
+            "factor": 1,
+            "pieces": 16
+          },
+          {
+            "id": "dupla",
+            "name": "32 db",
+            "factor": 2,
+            "pieces": 32
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 25
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 160
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 5
+        }
+      ],
+      "steps": [
+        "Az élesztőt a langyos tejben felfuttatjuk.",
+        "A lisztet 60 g cukorral, a tojással, a sóval, az élesztős tejjel és 50 g olvasztott vajjal kalácstésztává dagasztjuk, majd megkelesztjük.",
+        "Téglalappá nyújtjuk, megkenjük a maradék vajjal, és megszórjuk a kakaós cukorral.",
+        "Feltekerjük, 16 szeletre vágjuk, és tepsiben még 20 percig kelesztjük.",
+        "180 °C-on 20–25 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 550,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 550,
+          "median": 550,
+          "max": 550
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 4400,
+          "alap": 8800,
+          "dupla": 17600
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "lekvaros_bukta",
+      "name": "Lekváros bukta",
+      "type": "sutemeny",
+      "category": "peksutemeny",
+      "seasons": [
+        "egesz_ev",
+        "osz"
+      ],
+      "description": "Foszlós élesztős bukta szilvalekvárral töltve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "16 db",
+        "base_pieces": 16,
+        "base_weight_g": 1100,
+        "options": [
+          {
+            "id": "fel",
+            "name": "8 db",
+            "factor": 0.5,
+            "pieces": 8
+          },
+          {
+            "id": "alap",
+            "name": "16 db",
+            "factor": 1,
+            "pieces": 16
+          },
+          {
+            "id": "dupla",
+            "name": "32 db",
+            "factor": 2,
+            "pieces": 32
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "eleszto",
+          "amount": 25
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "szilvalekvar",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 5
+        }
+      ],
+      "steps": [
+        "Az élesztős kalácstésztát a tejjel, a tojással, a cukorral és a vajjal bedagasztjuk, majd megkelesztjük.",
+        "Kinyújtjuk, és 16 négyzetre vágjuk.",
+        "Mindegyik közepére szilvalekvár kerül, majd a sarkokat összecsípjük.",
+        "Szorosan egymás mellé rakjuk, és vajjal megkenjük.",
+        "180 °C-on 25 percig sütjük, majd porcukorral megszórjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 550,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db",
+          "note": "szilvalekváros papucs"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 550,
+          "median": 550,
+          "max": 550
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 4400,
+          "alap": 8800,
+          "dupla": 17600
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "almas_pite",
+      "name": "Almás pite",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "osz",
+        "egesz_ev"
+      ],
+      "description": "Omlós tésztalapok között fahéjas almatöltelék.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 2400,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "alma",
+          "amount": 1500
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "fahej",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "buzadara",
+          "amount": 50
+        }
+      ],
+      "steps": [
+        "A lisztet a vajjal, a porcukorral, a sütőporral, a tojásokkal és a tejföllel összegyúrjuk, majd 2 lapra osztjuk.",
+        "Az almát lereszeljük, a cukorral és a fahéjjal megpároljuk, majd a levét elfőzzük.",
+        "Az alsó lapot tepsibe tesszük, megszórjuk búzadarával, rákenjük az almát, és befedjük a felső lappal.",
+        "Megszurkáljuk, és 180 °C-on 35–40 percig sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1180,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 920,
+          "source": "Budaörsi Szamos Cukrászda – kínálat – https://www.szamoscukraszda.hu/menu/",
+          "city": "Budaörs",
+          "date": "2026-12",
+          "source_id": "szamos_budaors",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 810,
+          "source": "Rétesbolt és Cukrászda – kínálat – https://retesboltescukraszda.hu/kinalatunk/",
+          "city": "Szigetszentmiklós",
+          "date": "2026-12",
+          "source_id": "retesbolt",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 3,
+        "price_per_piece": {
+          "min": 810,
+          "median": 920,
+          "max": 1180
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 11000,
+          "egesz": 22100,
+          "dupla": 44200
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "meggyes_pite",
+      "name": "Meggyes pite",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "nyar"
+      ],
+      "description": "Omlós tészta meggyes töltelékkel, porcukorral.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 2200,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "meggy_fagyasztott",
+          "amount": 1000
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "buzadara",
+          "amount": 50
+        }
+      ],
+      "steps": [
+        "Az omlós tésztát a vajjal, a porcukorral, a tojásokkal, a tejföllel és a sütőporral összegyúrjuk, majd 2 részre osztjuk.",
+        "A meggyet lecsepegtetjük, és cukorral elkeverjük.",
+        "Az alsó lapra búzadarát szórunk, majd rárakjuk a meggyet és befedjük.",
+        "180 °C-on 40 percig sütjük, és porcukorral megszórjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1280,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db",
+          "note": "meggyes linzer – hasonló"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 1280,
+          "median": 1280,
+          "max": 1280
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 15400,
+          "egesz": 30700,
+          "dupla": 61400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "gyumolcsos_piskota",
+      "name": "Gyümölcsös piskóta (szilvás/barackos)",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "nyar"
+      ],
+      "description": "Könnyű piskóta friss idénygyümölccsel sütve.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 60,
+      "default_tool_ids": [
+        "robotgep",
+        "suto"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 1800,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "szilva",
+          "amount": 800
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 20
+        }
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, majd hozzáadjuk az olajat és a tejet.",
+        "Beleforgatjuk a sütőporos lisztet.",
+        "Sütőpapíros tepsibe öntjük, és a tetejére rakjuk a félbevágott szilvát.",
+        "180 °C-on 30–35 percig sütjük, majd porcukorral megszórjuk."
+      ],
+      "market_prices": [],
+      "market_summary": null
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "egesz_ev",
+        "valentin"
+      ],
+      "description": "Tömör, krémes csokoládés-diós kocka.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 60,
+      "default_tool_ids": [
+        "suto",
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 1500,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 120
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 30
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 100
+        }
+      ],
+      "steps": [
+        "A csokoládét a vajjal megolvasztjuk.",
+        "A tojásokat a cukorral habosra keverjük, és hozzáöntjük a csokoládét.",
+        "Beleforgatjuk a lisztet, a kakaót és a darabolt diót.",
+        "Sütőpapíros tepsiben 175 °C-on 25 percig sütjük úgy, hogy a közepe krémes maradjon."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 990,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 990,
+          "median": 990,
+          "max": 990
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 11900,
+          "egesz": 23800,
+          "dupla": 47500
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "mezes_kremes",
+      "name": "Mézes krémes szelet",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "egesz_ev",
+        "karacsony"
+      ],
+      "description": "Mézes lapok grízes-vajas krémmel és baracklekvárral.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 180,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 30,
+        "base_weight_g": 2200,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 15
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 30
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 60
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "mez",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 350
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 350
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2
+        },
+        {
+          "ingredient_id": "szodabikarbona",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 800
+        },
+        {
+          "ingredient_id": "buzadara",
+          "amount": 110
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 200
+        }
+      ],
+      "steps": [
+        "A mézet 150 g cukorral, 50 g vajjal és a tojásokkal gőz fölött felmelegítjük, majd hozzáadjuk a szódabikarbónás lisztet, és 4 lapra osztjuk.",
+        "A lapokat a tepsi hátán 180 °C-on 6–8 percig sütjük.",
+        "A tejből és a búzadarából sűrű grízt főzünk, majd kihűtjük.",
+        "A maradék vajat a cukorral és a vaníliás cukorral habosra keverjük, és a grízhez adjuk.",
+        "Rétegezzük: lap, lekvár, krém, lap… majd egy éjszakát pihentetjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 934,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 7000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 513,
+          "median": 724,
+          "max": 934
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 10900,
+          "egesz": 21700,
+          "dupla": 43400
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "kokuszkocka",
+      "name": "Kókuszkocka",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Piskótakockák csokoládés mázba mártva, kókuszba forgatva.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 90,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 40,
+        "base_weight_g": 1500,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "kokuszreszelek",
+          "amount": 250
+        }
+      ],
+      "steps": [
+        "A piskótához a tojásokat a cukorral habosra verjük, hozzáadjuk az olajat és a sütőporos lisztet.",
+        "Tepsiben 180 °C-on 20 percig sütjük, majd kihűtjük és kockákra vágjuk.",
+        "A tejet a vajjal, a kakaóval és a porcukorral felforraljuk, hogy híg mázat kapjunk.",
+        "A kockákat a mázba mártjuk, majd kókuszreszelékbe forgatjuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 7000,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg"
+        }
+      ],
+      "market_summary": {
+        "source_count": 1,
+        "price_per_piece": {
+          "min": 262,
+          "median": 262,
+          "max": 262
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 5200,
+          "egesz": 10500,
+          "dupla": 21000
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "rakoczi_turos_szelet",
+      "name": "Rákóczi túrós szelet",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Omlós tészta, túrótöltelék, baracklekvár és habcsók rács.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 2500,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 350
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 80
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 8
+        },
+        {
+          "ingredient_id": "turo",
+          "amount": 1000
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "tejfol",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "citrom",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "baracklekvar",
+          "amount": 250
+        }
+      ],
+      "steps": [
+        "Az omlós tésztát a lisztből, a vajból, a porcukorból és 2 tojássárgájából összegyúrjuk, tepsibe nyomkodjuk, és 180 °C-on 15 percig elősütjük.",
+        "A túrót 200 g cukorral, a tejföllel, a pudingporral, 6 tojássárgájával és a citromhéjjal elkeverjük, majd a tésztára simítjuk, és 25 percig sütjük.",
+        "A tetejét megkenjük baracklekvárral.",
+        "A tojásfehérjékből és a maradék cukorból kemény habot verünk, rácsot nyomunk belőle a tetejére, és 160 °C-on 15 percig színesre sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1180,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 600,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 600,
+          "median": 890,
+          "max": 1180
+        },
+        "piece_label": "szelet",
+        "estimated_price_huf": {
+          "fel": 10700,
+          "egesz": 21400,
+          "dupla": 42700
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "somloi_galuska",
+      "name": "Somlói galuska (adagos)",
+      "type": "sutemeny",
+      "category": "desszert",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Háromféle piskóta rumos szirupban, vaníliakrém, csokoládéöntet, tejszínhab.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 150,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "adag",
+        "base_label": "10 adag",
+        "base_pieces": 10,
+        "base_weight_g": 2000,
+        "options": [
+          {
+            "id": "fel",
+            "name": "5 adag",
+            "factor": 0.5,
+            "pieces": 5
+          },
+          {
+            "id": "alap",
+            "name": "10 adag",
+            "factor": 1,
+            "pieces": 10
+          },
+          {
+            "id": "dupla",
+            "name": "20 adag",
+            "factor": 2,
+            "pieces": 20
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 300
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 180
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 20
+        },
+        {
+          "ingredient_id": "dio",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 50
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "narancs",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 100
+        }
+      ],
+      "steps": [
+        "Három piskótát sütünk: egy natúrt, egy kakaósat és egy diósat.",
+        "A cukrot 300 ml vízzel, a narancs- és citromhéjjal szirupnak főzzük, majd hozzáadjuk a rumot és a mazsolát.",
+        "A tejből, a pudingporból és a tojássárgájából vaníliakrémet főzünk.",
+        "Tálban rétegezzük a piskótákat, meglocsoljuk sziruppal, megkenjük krémmel, és megszórjuk dióval és mazsolával. Egy éjszakára hűtőbe tesszük.",
+        "Kanállal galuskákat szaggatunk, csokoládéöntettel és tejszínhabbal tálaljuk."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1680,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 990,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1825,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 3,
+        "price_per_piece": {
+          "min": 990,
+          "median": 1680,
+          "max": 1825
+        },
+        "piece_label": "adag",
+        "estimated_price_huf": {
+          "fel": 8400,
+          "alap": 16800,
+          "dupla": 33600
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "gesztenyepure_desszert",
+      "name": "Gesztenyepüré tejszínhabbal",
+      "type": "sutemeny",
+      "category": "desszert",
+      "seasons": [
+        "osz",
+        "karacsony"
+      ],
+      "description": "Rumos gesztenyepüré tejszínhabbal, adagonként.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 20,
+      "default_tool_ids": [
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "adag",
+        "base_label": "6 adag",
+        "base_pieces": 6,
+        "base_weight_g": 1200,
+        "options": [
+          {
+            "id": "fel",
+            "name": "3 adag",
+            "factor": 0.5,
+            "pieces": 3
+          },
+          {
+            "id": "alap",
+            "name": "6 adag",
+            "factor": 1,
+            "pieces": 6
+          },
+          {
+            "id": "dupla",
+            "name": "12 adag",
+            "factor": 2,
+            "pieces": 12
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "gesztenyepure",
+          "amount": 750
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 60
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 40
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 30
+        }
+      ],
+      "steps": [
+        "A gesztenyepürét a porcukorral és a rummal simára keverjük.",
+        "Krumplinyomón át poharakba nyomjuk.",
+        "A tejszínt felverjük, és a tetejére halmozzuk.",
+        "Csokoládéreszelékkel díszítjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1680,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "db"
+        },
+        {
+          "unit": "db",
+          "quantity": 1,
+          "price_huf": 1686,
+          "source": "Smankerli – hagyományos sütemények (szeletár) – https://www.smankerli.hu/hagyomanyos",
+          "city": "Budapest",
+          "date": "2026-12",
+          "source_id": "smankerli",
+          "type": "db"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 1680,
+          "median": 1683,
+          "max": 1686
+        },
+        "piece_label": "adag",
+        "estimated_price_huf": {
+          "fel": 5000,
+          "alap": 10100,
+          "dupla": 20200
+        },
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "sutotokos_pite",
+      "name": "Sütőtökös pite",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "osz"
+      ],
+      "description": "Omlós tészta fahéjas-gyömbéres sütőtökkrémmel.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 120,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "szitak_tal",
+        "merleg"
+      ],
+      "yield": {
+        "base_unit": "tepsi",
+        "base_label": "1 tepsi (30×40 cm)",
+        "base_pieces": 24,
+        "base_weight_g": 2300,
+        "options": [
+          {
+            "id": "fel",
+            "name": "Fél tepsi (20×30 cm)",
+            "factor": 0.5,
+            "pieces": 12
+          },
+          {
+            "id": "egesz",
+            "name": "Egész tepsi (30×40 cm)",
+            "factor": 1,
+            "pieces": 24
+          },
+          {
+            "id": "dupla",
+            "name": "Dupla adag (2 tepsi)",
+            "factor": 2,
+            "pieces": 48
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 450
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 230
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 100
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 4
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 10
+        },
+        {
+          "ingredient_id": "sutotok",
+          "amount": 1000
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 200
+        },
+        {
+          "ingredient_id": "fahej",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "mezeskalacs_fuszer",
+          "amount": 5
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 40
+        }
+      ],
+      "steps": [
+        "Az omlós tésztát a lisztből, a vajból, a porcukorból, 1 tojásból és a sütőporból összegyúrjuk, tepsibe nyomkodjuk, és 180 °C-on 15 percig elősütjük.",
+        "A sült sütőtökpépet a cukorral, 3 tojással, a tejszínnel, a pudingporral és a fűszerekkel simára turmixoljuk.",
+        "A krémet a tésztára öntjük.",
+        "170 °C-on 40 percig sütjük, amíg a közepe megdermed. Kihűlve szeleteljük."
+      ],
+      "market_prices": [],
+      "market_summary": null
+    },
+    {
+      "id": "sajtos_rud",
+      "name": "Sajtos rúd / masni",
+      "type": "sutemeny",
+      "category": "sos",
+      "seasons": [
+        "szilveszter",
+        "egesz_ev"
+      ],
+      "description": "Leveles tésztás sajtos rudak köménnyel vagy szezámmal.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 45,
+      "default_tool_ids": [
+        "suto",
+        "szitak_tal"
+      ],
+      "yield": {
+        "base_unit": "db",
+        "base_label": "40 db",
+        "base_pieces": 40,
+        "base_weight_g": 1200,
+        "options": [
+          {
+            "id": "fel",
+            "name": "20 db",
+            "factor": 0.5,
+            "pieces": 20
+          },
+          {
+            "id": "alap",
+            "name": "40 db",
+            "factor": 1,
+            "pieces": 40
+          },
+          {
+            "id": "dupla",
+            "name": "80 db",
+            "factor": 2,
+            "pieces": 80
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "leveles_teszta",
+          "amount": 1000
+        },
+        {
+          "ingredient_id": "sajt_reszelt",
+          "amount": 250
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 1
+        },
+        {
+          "ingredient_id": "so",
+          "amount": 5
+        }
+      ],
+      "steps": [
+        "A leveles tésztát kinyújtjuk, és felvert tojással megkenjük.",
+        "Megszórjuk a reszelt sajttal és a sóval, majd enyhén belenyomkodjuk.",
+        "1,5 cm-es csíkokra vágjuk, és csavarjuk vagy masnivá kötjük.",
+        "200 °C-on 12–15 percig aranybarnára sütjük."
+      ],
+      "market_prices": [
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 6800,
+          "source": "Aranyalma Cukrászda – árlista (2026.02.01-től) – https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+          "city": "Székesfehérvár",
+          "date": "2026-02",
+          "source_id": "aranyalma",
+          "type": "kg",
+          "note": "sajtos masni"
+        },
+        {
+          "unit": "kg",
+          "quantity": 1,
+          "price_huf": 5500,
+          "source": "Eszter-Házi Cukrászda és Fagyizó – árlista – https://eszter-hazi-cukraszda-es-fagyizo1.webnode.hu/arlista/",
+          "city": "n.a.",
+          "date": "2026-12",
+          "source_id": "eszterhazi",
+          "type": "kg",
+          "note": "sajtos masni"
+        }
+      ],
+      "market_summary": {
+        "source_count": 2,
+        "price_per_piece": {
+          "min": 165,
+          "median": 184,
+          "max": 204
+        },
+        "piece_label": "db",
+        "estimated_price_huf": {
+          "fel": 3700,
+          "alap": 7400,
+          "dupla": 14800
+        },
+        "updated": "2026-12-14"
+      }
+    }
+  ]
+}

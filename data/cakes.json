@@ -241,7 +241,18 @@
           "20": 19700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat szétválasztjuk, a sárgáját a cukor felével, a fehérjét a maradékkal felverjük, majd összeforgatjuk a liszttel. 6 vékony lapot sütünk 200 °C-on 6–8 perc alatt.",
+        "A krémhez a tojásokat a porcukorral gőz fölött sűrűre főzzük, kihűtjük, és a habosra kevert vajjal és az olvasztott csokoládéval simára keverjük.",
+        "5 lapot a krémmel megtöltünk, és az oldalát is bevonjuk.",
+        "A 6. lapot karamellel bevonjuk, és még melegen 12 cikkre vágjuk.",
+        "A cikkeket a torta tetejére állítjuk, és mogyoróval díszítjük."
+      ]
     },
     {
       "id": "eszterhazy",
@@ -502,7 +513,18 @@
           "20": 19500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásfehérjéket a porcukorral kemény habbá verjük, majd beleforgatjuk a diót és a lisztet.",
+        "5–6 vékony lapot sütünk 180 °C-on 10–12 perc alatt.",
+        "A tejből, a cukorból és a pudingporból krémet főzünk, kihűtjük, majd a habosra kevert vajjal és a rummal összekeverjük.",
+        "A lapokat megtöltjük a krémmel, a tetejét fondanttal bevonjuk, és olvasztott csokoládéval pókhálómintát húzunk rá.",
+        "Az oldalát mandulával megszórjuk, és egy éjszakát pihentetjük."
+      ]
     },
     {
       "id": "sacher",
@@ -755,7 +777,18 @@
           "20": 19200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A vajat a porcukorral habosra keverjük, majd hozzáadjuk a tojássárgákat és az olvasztott csokoládé felét.",
+        "A tojásfehérjéket a cukorral kemény habbá verjük, és a liszttel együtt a masszába forgatjuk.",
+        "170 °C-on 50–60 percig sütjük, majd kihűtve kettévágjuk.",
+        "Megkenjük forró baracklekvárral, és visszaillesztjük.",
+        "A tejszínből és a maradék csokoládéból glazúrt főzünk, és bevonjuk vele a tortát."
+      ]
     },
     {
       "id": "rigo_jancsi",
@@ -875,7 +908,17 @@
           "20": 14000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A csokoládét a forró tejszín harmadában felolvasztjuk, kihűtjük, majd a maradék tejszínnel és a porcukorral habbá verjük, és rummal ízesítjük.",
+        "Az alsó lapot vékonyan megkenjük lekvárral, rásimítjuk a vastag csokoládéhabot, és lehűtjük.",
+        "A felső lapot csokoládémázzal bevonjuk, felszeleteljük, és a krémre illesztjük."
+      ]
     },
     {
       "id": "gesztenyetorta",
@@ -1078,7 +1121,19 @@
           "20": 17200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "osz",
+        "karacsony"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A gesztenyepürét a puha vajjal, a porcukorral és a rummal simára keverjük.",
+        "A tejszínt felverjük, a zselatint feloldjuk, és a krém egy részével a habba forgatjuk.",
+        "Rétegezzük: lap, gesztenyekrém, tejszínhab.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük. A tetejét csokoládéval díszítjük."
+      ]
     },
     {
       "id": "oroszkrem",
@@ -1285,7 +1340,18 @@
           "20": 17400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A tejet a vaníliával felforraljuk, a tojássárgákat a cukorral kikeverjük, és angolkrémmé főzzük, majd hozzáadjuk a beáztatott zselatint.",
+        "Kihűtjük, és beleforgatjuk a felvert tejszínt, a rumos mazsolát és a tojásfehérje habot.",
+        "A lapokat rummal meglocsoljuk, majd tortakarikában rétegezzük a krémmel.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
+      ]
     },
     {
       "id": "puncs",
@@ -1520,7 +1586,17 @@
           "20": 18500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "szilveszter"
+      ],
+      "steps": [
+        "Világos és kakaós piskótát sütünk, és lapokra vágjuk.",
+        "A lapok egy részét felkockázzuk, és a lekvárokkal, a rummal, a narancs- és a citromlével puncsos töltelékké keverjük.",
+        "Tortakarikában: lap, puncsos töltelék, lap, majd lesúlyozva egy éjszakát hűtjük.",
+        "A tetejét és az oldalát vékonyan lekvárral, majd rózsaszínre festett fondanttal bevonjuk."
+      ]
     },
     {
       "id": "fekete_erdo",
@@ -1733,7 +1809,18 @@
           "20": 17600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A meggyet a levével, a cukorral és a keményítővel sűrűre főzzük.",
+        "A tejszínt a porcukorral és a habfixálóval kemény habbá verjük.",
+        "A lapokat rummal meglocsoljuk, majd rétegezzük: lap, meggy, hab.",
+        "Körbekenjük habbal, csokoládéforgáccsal és meggyel díszítjük, majd hűtjük."
+      ]
     },
     {
       "id": "tiramisu",
@@ -1937,7 +2024,17 @@
           "20": 22400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojássárgákat a cukorral gőz fölött habosra verjük, majd kihűtjük.",
+        "Hozzákeverjük a mascarponét, a felvert tejszínt és a feloldott zselatint.",
+        "A babapiskótát a rumos kávéba mártjuk, és tortakarikában rétegezzük a krémmel.",
+        "Egy éjszakát hűtjük, és tálalás előtt kakaóval megszórjuk."
+      ]
     },
     {
       "id": "csokolade_ganache",
@@ -2164,7 +2261,17 @@
           "20": 18500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, hozzáadjuk az olajat, majd a kakaós lisztet, és 170 °C-on 30 percig sütjük. Kihűtve 3 lapra vágjuk.",
+        "A csokoládét a forró tejszínnel ganache-sá keverjük, kihűtjük, majd egy részét krémesre verjük.",
+        "A lapokat megtöltjük a krémmel.",
+        "A maradék ganache-ba keverjük a vajat, és fényesre bevonjuk vele a tortát."
+      ]
     },
     {
       "id": "vanilia_eper",
@@ -2317,7 +2424,19 @@
           "20": 17200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar",
+        "anyak_napja"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A tejből, a vaníliából és a pudingporból krémet főzünk, kihűtjük, majd a mascarponéval és a felvert tejszínnel összekeverjük, és hozzáadjuk a zselatint.",
+        "Az epret felszeleteljük.",
+        "Rétegezzük: lap, krém, eper.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük. A tetejét friss eperrel díszítjük."
+      ]
     },
     {
       "id": "citrom_zseles",
@@ -2527,7 +2646,18 @@
           "20": 17200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A citromlevet és -héjat a cukorral, a vajjal és a tojásokkal sűrű citromkrémmé főzzük.",
+        "A mascarponét a felvert tejszínnel és a zselatinnal habkrémmé keverjük, majd a citromkrém felét belekeverjük.",
+        "Rétegezzük a lapokkal, a tetejére a maradék citromkrém kerül.",
+        "A tortazselét elkészítjük, a tetejére öntjük, és egy éjszakát hűtjük."
+      ]
     },
     {
       "id": "malnas_joghurt",
@@ -2702,7 +2832,17 @@
           "20": 15000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar"
+      ],
+      "steps": [
+        "Piskótalapot sütünk, és tortakarika aljába tesszük.",
+        "A málna felét a cukorral pürésítjük, majd a joghurttal, a feloldott zselatin kétharmadával és a felvert tejszínnel krémmé keverjük.",
+        "A krémet a lapra simítjuk, és 2 órát dermesztjük.",
+        "A maradék málnából és zselatinból zselét főzünk, a tetejére öntjük, majd friss málnával díszítjük."
+      ]
     },
     {
       "id": "meggyes_mascarpone",
@@ -2851,7 +2991,18 @@
           "20": 22400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A meggyet a keményítővel és a cukor felével raguvá főzzük.",
+        "A mascarponét a porcukorral, a felvert tejszínnel és a zselatinnal krémmé keverjük.",
+        "Rétegezzük: lap, meggyragu, krém.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
+      ]
     },
     {
       "id": "turotorta",
@@ -3108,7 +3259,17 @@
           "20": 20700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A lisztből, a vajból, a porcukorból és a tojásból omlós alapot sütünk.",
+        "A túrót áttörjük, a cukorral, a vaníliás cukorral és a citromhéjjal kikeverjük, majd hozzáadjuk a zselatint és a felvert tejszínt.",
+        "Az alapra baracklekvárt kenünk, és rásimítjuk a túrókrémet.",
+        "Egy éjszakát hűtjük, majd barackkal díszítjük."
+      ]
     },
     {
       "id": "rakoczi_turos",
@@ -3227,7 +3388,17 @@
           "20": 23600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Omlós tésztát gyúrunk, és a forma aljába nyomkodva elősütjük.",
+        "A túrót a cukor felével, a tejföllel, a pudingporral, a tojássárgákkal és a citromhéjjal összekeverjük, a tésztára simítjuk és megsütjük.",
+        "Megkenjük lekvárral.",
+        "A tojásfehérjékből és a maradék cukorból habot verünk, rácsot nyomunk belőle, és 160 °C-on színesre sütjük."
+      ]
     },
     {
       "id": "new_york_sajttorta",
@@ -3407,7 +3578,17 @@
           "20": 18000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A darált kekszet az olvasztott vajjal összekeverjük, a forma aljába nyomkodjuk, és 10 percig sütjük.",
+        "A krémsajtot a cukorral, a keményítővel és a vaníliával simára keverjük, majd egyenként hozzáadjuk a tojásokat és a tejfölt.",
+        "Az alapra öntjük, és vízfürdőben 150 °C-on 60–70 percig sütjük.",
+        "A kikapcsolt sütőben hűtjük ki, majd egy éjszakát hűtőben pihentetjük."
+      ]
     },
     {
       "id": "madartej",
@@ -3553,7 +3734,18 @@
           "20": 20600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A tojásfehérjéket kevés cukorral habbá verjük, és a forró tejben galuskákat főzünk belőle.",
+        "A tejből, a tojássárgákból, a vaníliából és a pudingporból krémet főzünk, majd hozzáadjuk a zselatint, és kihűtés után a felvert tejszínt.",
+        "Rétegezzük a lapokkal, a tetejére a habgaluskák kerülnek.",
+        "Karamellcsíkokkal díszítjük, és hűtjük."
+      ]
     },
     {
       "id": "makosguba",
@@ -3662,7 +3854,17 @@
           "20": 26500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "karacsony"
+      ],
+      "steps": [
+        "Mákos piskótát sütünk, és 3 lapra vágjuk.",
+        "A tejből és a pudingporból krémet főzünk, majd a mák egy részét, a mascarponét és a felvert tejszínt hozzákeverjük, és zselatinnal stabilizáljuk.",
+        "A lapokat vékonyan tejkaramellel megkenjük, majd rétegezzük a krémmel.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük. A tetejét mákkal megszórjuk."
+      ]
     },
     {
       "id": "zserbo_torta",
@@ -3745,7 +3947,17 @@
           "20": 19300
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "karacsony"
+      ],
+      "steps": [
+        "Az élesztős tésztát bedagasztjuk, és 4 vékony korongra nyújtjuk.",
+        "Formában rétegezzük: lap, lekvár, dió.",
+        "170 °C-on 40 percig sütjük.",
+        "Kihűlve a tetejét csokoládéval bevonjuk."
+      ]
     },
     {
       "id": "kokusz",
@@ -3844,7 +4056,17 @@
           "20": 17600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kókusz felét, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A tejből és a pudingporból krémet főzünk, majd hozzáadjuk az olvasztott fehér csokoládét, és kihűtve a habosra kevert vajjal krémmé keverjük.",
+        "Rétegezzük a lapokkal.",
+        "Körbekenjük, és kókuszreszelékkel beborítjuk."
+      ]
     },
     {
       "id": "dios",
@@ -3987,7 +4209,17 @@
           "20": 18600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Diós piskótát sütünk, és 3 lapra vágjuk.",
+        "A tejből, a cukorból és a pudingporból krémet főzünk, kihűtjük, majd a vajjal, a porcukorral, a dió felével és a rummal krémmé keverjük.",
+        "Rétegezzük a lapokkal.",
+        "Körbekenjük, és dióval díszítjük."
+      ]
     },
     {
       "id": "red_velvet",
@@ -4158,7 +4390,17 @@
           "20": 18500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "valentin"
+      ],
+      "steps": [
+        "A lisztet a cukorral, a kakaóval és a szódabikarbónával elkeverjük, majd hozzáadjuk a tojást, az olajat, a joghurtot és a piros ételfestéket.",
+        "3 lapot sütünk 170 °C-on 25 percig.",
+        "A vajat a porcukorral habosra keverjük, majd hozzáadjuk a hideg krémsajtot és a vaníliát.",
+        "A lapokat megtöltjük, és körbekenjük a krémmel. A tetejét morzsával díszítjük."
+      ]
     },
     {
       "id": "repatorta",
@@ -4298,7 +4540,17 @@
           "20": 20700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "husvet"
+      ],
+      "steps": [
+        "A tojásokat a nádcukorral és az olajjal kikeverjük, majd hozzáadjuk a lisztet, a sütőport, a fahéjat, a reszelt répát és a diót.",
+        "2–3 lapot sütünk 170 °C-on 30 percig.",
+        "A vajat a porcukorral habosra keverjük, majd beledolgozzuk a krémsajtot.",
+        "Rétegezzük, körbekenjük, és dióval díszítjük."
+      ]
     },
     {
       "id": "oreo",
@@ -4451,7 +4703,17 @@
           "20": 17600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A mascarponét a porcukorral és a felvert tejszínnel krémmé keverjük, zselatinnal stabilizáljuk, majd beleforgatjuk a durvára tört keksz felét.",
+        "Rétegezzük a lapokkal.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük. A tetejét egész keksszel díszítjük."
+      ]
     },
     {
       "id": "mogyoros_csoki",
@@ -4662,7 +4924,17 @@
           "20": 23000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A mogyorókrémet a mascarponéval simára keverjük, majd beleforgatjuk a felvert tejszínt és a zselatint.",
+        "Rétegezzük a lapokkal, és megszórjuk pörkölt mogyoróval.",
+        "Tejcsokoládé ganache-sal bevonjuk, és hűtjük."
+      ]
     },
     {
       "id": "sos_karamell",
@@ -4799,7 +5071,17 @@
           "20": 19300
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Karamellás piskótát sütünk, és 3 lapra vágjuk.",
+        "A cukorból száraz karamellt főzünk, majd a tejszín egy részével és a vajjal felengedjük, és megsózzuk.",
+        "A mascarponét a maradék felvert tejszínnel és a sós karamell felével krémmé keverjük.",
+        "Rétegezzük: lap, sós karamell, krém. Karamellcsurgatással díszítjük."
+      ]
     },
     {
       "id": "pisztacia_malna",
@@ -4969,7 +5251,18 @@
           "20": 23800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar"
+      ],
+      "steps": [
+        "Mandulás-pisztáciás piskótát sütünk.",
+        "A málnából és a cukorból zselés betétet főzünk, és kisebb formában lefagyasztjuk.",
+        "A fehér csokoládét a pisztáciakrémmel és a zselatinnal elkeverjük, majd beleforgatjuk a felvert tejszínt.",
+        "Szilikonformában összeállítjuk: mousse, betét, mousse, piskóta. Egy éjszakára lefagyasztjuk.",
+        "Tükörglazúrral bevonjuk, és pisztáciával díszítjük."
+      ]
     },
     {
       "id": "tripla_csoki_mousse",
@@ -5163,7 +5456,17 @@
           "20": 18000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Vékony brownie alapot sütünk.",
+        "Háromféle mousse-t készítünk: étcsokoládésat, tejcsokoládésat és fehércsokoládésat, a csokoládéba zselatint és felvert tejszínt forgatva.",
+        "Rétegenként öntjük a karikába, mindegyiket 20 percig dermesztve.",
+        "Egy éjszakát hűtjük, majd kakaóval vagy csokoládéval díszítjük."
+      ]
     },
     {
       "id": "gyumolcstorta_tejszines",
@@ -5340,7 +5643,17 @@
           "20": 17700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A tejszínt a porcukorral és a habfixálóval kemény habbá verjük.",
+        "Rétegezzük a lapokat habbal és felvágott gyümölccsel.",
+        "A tetejét gyümölccsel kirakjuk, és tortazselével bevonjuk."
+      ]
     },
     {
       "id": "naked_cake_vanilia",
@@ -5441,7 +5754,18 @@
           "20": 19300
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar",
+        "anyak_napja"
+      ],
+      "steps": [
+        "Vaníliás vajas piskótát sütünk 2 formában, és mindkettőt kettévágjuk.",
+        "A mascarponét a porcukorral, a vaníliával és a felvert tejszínnel krémmé keverjük.",
+        "4 réteget építünk krémmel és bogyós gyümölccsel.",
+        "Az oldalát vékonyan, félig áttetszően bekenjük, majd bogyókkal és virággal díszítjük."
+      ]
     },
     {
       "id": "fondant_alap",
@@ -5535,7 +5859,19 @@
           "20": 38000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "anyak_napja",
+        "valentin"
+      ],
+      "steps": [
+        "Vaníliás vagy csokis piskótát sütünk, és 3 lapra vágjuk.",
+        "Ganache-t készítünk, és a lapokat megtöltjük vele.",
+        "Ganache-sal élesre kenjük, és egy éjszakát hűtjük.",
+        "A fondantot kinyújtjuk, ráterítjük a tortára, majd elsimítjuk és levágjuk a felesleget.",
+        "Egyedi figurákkal díszítjük."
+      ]
     },
     {
       "id": "habcsok_pavlova_torta",
@@ -5615,7 +5951,17 @@
           "20": 19300
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar"
+      ],
+      "steps": [
+        "A tojásfehérjéket kemény habbá verjük, majd apránként hozzáadjuk a cukrot, a keményítőt és a citromlevet.",
+        "Sütőpapírra 20 cm-es korongot formázunk, és 120 °C-on 90 percig sütjük, majd a sütőben hűtjük ki.",
+        "A mascarponét a felvert tejszínnel és a porcukorral krémmé keverjük.",
+        "Tálalás előtt a habcsókra halmozzuk a krémet és a gyümölcsöket."
+      ]
     },
     {
       "id": "somloi_galuska_torta",
@@ -5803,7 +6149,18 @@
           "20": 17200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Háromféle piskótát sütünk (natúr, kakaós, diós), lapokra vágva.",
+        "Rumos-citrusos szirupot főzünk a mazsolával.",
+        "Vaníliakrémet főzünk zselatinnal, majd a felvert tejszín egy részét beleforgatjuk.",
+        "Rétegezzük: lap, szirup, krém, dió, mazsola. Egy éjszakát hűtjük.",
+        "Csokoládéöntettel és tejszínhabbal díszítjük."
+      ]
     },
     {
       "id": "mezes_kremes_torta",
@@ -5915,7 +6272,17 @@
           "20": 13400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "karacsony"
+      ],
+      "steps": [
+        "A mézes tésztát gőz fölött összemelegítjük, majd 4 korongot sütünk belőle.",
+        "A tejből és a grízből sűrű krémet főzünk, kihűtjük, és a habosra kevert vajjal és cukorral összekeverjük.",
+        "Rétegezzük: lap, lekvár, krém.",
+        "Egy éjszakát pihentetjük, hogy a lapok megpuhuljanak."
+      ]
     },
     {
       "id": "ludlab",
@@ -6095,7 +6462,17 @@
           "20": 17600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A vaníliás krémet megfőzzük, majd kihűtve a vajjal habosítjuk, és felét csokoládéval ízesítjük.",
+        "A lapra a csokoládés krém kerül, belenyomkodjuk a rumos meggyet, majd a vaníliás krémet rásimítjuk.",
+        "A tetejét csokoládé ganache-sal bevonjuk, és hűtjük."
+      ]
     },
     {
       "id": "raffaello",
@@ -6257,7 +6634,17 @@
           "20": 22400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Kókuszos-mandulás piskótát sütünk, és 3 lapra vágjuk.",
+        "A fehér csokoládét a tejszín egy részével felolvasztjuk, kihűtjük, majd a mascarponéval, a zselatinnal és a felvert tejszínnel krémmé keverjük, és kókuszt adunk hozzá.",
+        "Rétegezzük a lapokkal.",
+        "Körbekenjük, kókuszreszelékkel beborítjuk, és egész mandulával díszítjük."
+      ]
     },
     {
       "id": "bounty",
@@ -6385,7 +6772,17 @@
           "20": 14700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A kókusztejet a fehér csokoládéval és a zselatinnal felmelegítjük, majd belekeverjük a kókuszreszeléket és a felvert tejszínt.",
+        "Rétegezzük a lapokkal.",
+        "Étcsokoládé ganache-sal bevonjuk."
+      ]
     },
     {
       "id": "mozart",
@@ -6509,7 +6906,18 @@
           "20": 15400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A marcipánt a pisztáciakrémmel elgyúrjuk, és vékony korongra nyújtjuk.",
+        "A mogyorókrémet a felolvasztott csokoládéval és a felvert tejszínnel krémmé keverjük, és zselatinnal stabilizáljuk.",
+        "Rétegezzük: lap, krém, marcipánkorong, krém, lap.",
+        "Csokoládéval bevonjuk."
+      ]
     },
     {
       "id": "banan_csoki",
@@ -6622,7 +7030,18 @@
           "20": 15400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "Vaníliás pudingkrémet főzünk, és felvert tejszínnel lazítjuk.",
+        "A csokoládét a tejszín egy részével ganache-sá keverjük.",
+        "Rétegezzük: lap, ganache, citromleves banánszeletek, vaníliakrém.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
+      ]
     },
     {
       "id": "narancsos_csoki",
@@ -6723,7 +7142,18 @@
           "20": 15000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "karacsony"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A narancslevet kevés cukorral és rummal szirupnak főzzük.",
+        "A csokoládét a forró tejszínnel ganache-sá keverjük, kihűtjük, majd a vajjal krémesre verjük, és narancshéjjal ízesítjük.",
+        "A lapokat meglocsoljuk sziruppal, és megtöltjük a krémmel.",
+        "Kandírozott narancshéjjal díszítjük."
+      ]
     },
     {
       "id": "malnas_csoki",
@@ -6836,7 +7266,18 @@
           "20": 15400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "valentin"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet és a kakaót, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "A málnából zselés betétet főzünk zselatinnal, és lefagyasztjuk.",
+        "Étcsokoládé mousse-t készítünk olvasztott csokoládéból és felvert tejszínből.",
+        "Rétegezzük: lap, mousse, málnabetét, mousse.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
+      ]
     },
     {
       "id": "mangos_maracuja_mousse",
@@ -6954,7 +7395,18 @@
           "20": 18200
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar"
+      ],
+      "steps": [
+        "Kókuszos piskótát sütünk.",
+        "A mangó- és maracujapüréből zselatinnal betétet készítünk, és lefagyasztjuk.",
+        "A fehér csokoládé mousse-hoz a csokoládét zselatinnal megolvasztjuk, majd beleforgatjuk a felvert tejszínt.",
+        "Szilikonformában összeállítjuk, és egy éjszakára lefagyasztjuk.",
+        "Narancssárga tükörglazúrral bevonjuk."
+      ]
     },
     {
       "id": "szabolcsi_almas_mak",
@@ -7087,7 +7539,19 @@
           "20": 26600
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "osz",
+        "nyar"
+      ],
+      "steps": [
+        "Mákos piskótát sütünk.",
+        "Az almát a cukor egy részével, a fahéjjal és a citromlével raguvá pároljuk.",
+        "A mascarponét a vaníliával, a felvert tejszínnel és a zselatinnal krémmé keverjük.",
+        "Rétegezzük: lap, almaragu, krém.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
+      ]
     },
     {
       "id": "szatmari_szilva",
@@ -7202,7 +7666,19 @@
           "20": 21300
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "nyar",
+        "osz"
+      ],
+      "steps": [
+        "Diós-kakaós piskótát sütünk.",
+        "A friss szilvát a lekvárral és a fahéjjal összefőzzük.",
+        "Fahéjas mascarponés tejszínkrémet készítünk zselatinnal.",
+        "Rétegezzük: lap, szilva, krém.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
+      ]
     },
     {
       "id": "meggyes_makos",
@@ -7294,7 +7770,18 @@
           "20": 18800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "karacsony"
+      ],
+      "steps": [
+        "Mákos piskótát sütünk.",
+        "A meggyet a keményítővel és a cukorral raguvá főzzük.",
+        "A tejből és a pudingporból krémet főzünk, majd mákot, felvert tejszínt és zselatint adunk hozzá.",
+        "Rétegezzük: lap, meggy, krém.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük."
+      ]
     },
     {
       "id": "kaves_karamell",
@@ -7393,7 +7880,17 @@
         },
         "updated": "2026-12-14",
         "estimate_basis": "becslés a pultban mért szeletárból (× 0.76, a többi torta teljes torta / szeletár arányának mediánja)"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Kávés piskótát sütünk (az instant kávét a tojásos masszába keverjük).",
+        "A cukorból karamellt főzünk, majd a tejszín egy részével és a vajjal felengedjük, és megsózzuk.",
+        "A mascarponét a felvert tejszínnel és az eszpresszóval krémmé keverjük.",
+        "A lapokat kávéval meglocsoljuk, és rétegezzük a karamellel és a krémmel. Csokoládéval díszítjük."
+      ]
     },
     {
       "id": "baszk_sajttorta",
@@ -7477,7 +7974,17 @@
           "20": 37800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A krémsajtot a cukorral simára keverjük, majd egyenként hozzáadjuk a tojásokat, a tejszínt, a lisztet, a sót és a vaníliát.",
+        "Gyűrt sütőpapírral bélelt formába öntjük.",
+        "230 °C-on 25–30 percig sütjük, amíg a teteje sötétre karamellizálódik, a közepe pedig remegős marad.",
+        "Kihűtjük, és egy éjszakát pihentetjük."
+      ]
     },
     {
       "id": "malnas_sajttorta",
@@ -7582,7 +8089,17 @@
           "20": 18000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A kekszes alapot a New York sajttortához hasonlóan elkészítjük.",
+        "A krémsajtos tölteléket ráöntjük, és vízfürdőben megsütjük.",
+        "A málnát a cukorral és a zselatinnal zselévé főzzük.",
+        "A kihűlt torta tetejére öntjük, és dermesztjük."
+      ]
     },
     {
       "id": "marcipan_torta",
@@ -7703,7 +8220,17 @@
           "20": 31500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "karacsony"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "Vaníliás pudingkrémet főzünk, kihűtjük, majd vajjal habosítjuk.",
+        "A lapokat rummal meglocsoljuk, majd vékonyan lekvárral és vastagon krémmel rétegezzük.",
+        "Körbekenjük, és kinyújtott marcipánnal bevonjuk."
+      ]
     },
     {
       "id": "vegan_csoki",
@@ -7838,7 +8365,17 @@
           "20": 23000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A lisztet a cukorral, a kakaóval és a szódabikarbónával elkeverjük, majd hozzáadjuk a zabitalt, az olajat és a citromlevet.",
+        "2 lapot sütünk 175 °C-on 30 percig.",
+        "A csokoládét a forró kókusztejjel és a kókuszolajjal ganache-sá keverjük, majd hidegen kihabosítjuk.",
+        "Rétegezzük, és körbekenjük."
+      ]
     },
     {
       "id": "paleo_csoki",
@@ -7940,7 +8477,17 @@
           "20": 30000
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat az eritrittel habosra verjük, hozzáadjuk az olvasztott kókuszolajat, majd a mandulalisztet, a kakaót és a sütőport.",
+        "2 lapot sütünk 170 °C-on 25 percig.",
+        "A csokoládét a forró tejszínnel ganache-sá keverjük, kihűtjük és felverjük.",
+        "Rétegezzük, és körbekenjük."
+      ]
     },
     {
       "id": "grillazs_mezes",
@@ -8033,7 +8580,17 @@
           "20": 17800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "karacsony"
+      ],
+      "steps": [
+        "Mézes piskótát sütünk.",
+        "A cukor egy részéből és a mézből karamellt főzünk, majd belekeverjük a diót és a mandulát, és sütőpapíron kihűtjük. Ez a grillázs.",
+        "Mézes-vajkaramellt főzünk, kihűtjük, és a mascarponéval, a felvert tejszínnel és a zselatinnal krémmé keverjük.",
+        "Rétegezzük, és összetört grillázzsal díszítjük."
+      ]
     },
     {
       "id": "sztracsatella",
@@ -8130,7 +8687,17 @@
           "20": 13300
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tojásokat a cukorral habosra verjük, beleforgatjuk a lisztet, majd 22 cm-es formában 170 °C-on 25–30 percig sütjük, és kihűtve 3 lapra vágjuk.",
+        "Vaníliás pudingkrémet főzünk zselatinnal, majd kihűtve beleforgatjuk a felvert tejszínt és az apróra vágott csokoládét.",
+        "Rétegezzük a lapokkal.",
+        "Körbekenjük, díszítjük, és legalább 4 órára (inkább egy éjszakára) hűtőbe tesszük. A tetejét csokoládéreszelékkel szórjuk meg."
+      ]
     },
     {
       "id": "lotus_biscoff",
@@ -8229,7 +8796,17 @@
           "20": 17800
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Fahéjas piskótát sütünk nádcukorral.",
+        "A mascarponét a kekszkrém felével, a porcukorral és a felvert tejszínnel krémmé keverjük.",
+        "Rétegezzük, és mindegyik réteget megszórjuk kekszmorzsával.",
+        "A tetejére a felmelegített kekszkrémet csurgatjuk, és egész keksszel díszítjük."
+      ]
     },
     {
       "id": "mangos_turo",
@@ -8324,7 +8901,17 @@
           "20": 24700
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Piskótalapot sütünk, és tortakarikába tesszük.",
+        "A túrót a cukorral és a citromlével kikeverjük, majd hozzáadjuk a zselatin kétharmadát és a felvert tejszínt.",
+        "Rásimítjuk a lapra, és dermesztjük.",
+        "A mangópürét a maradék zselatinnal a tetejére öntjük, majd hűtjük."
+      ]
     },
     {
       "id": "csokis_keksz",
@@ -8442,7 +9029,17 @@
           "20": 18400
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A tejből, a kakaóból, a cukorból és a pudingporból sűrű csokoládés krémet főzünk, majd belekeverjük a vajat.",
+        "Tortakarikában rétegezzük: rumos tejbe mártott keksz, krém.",
+        "A tetejét olvasztott csokoládé és tejszín ganache-ával bevonjuk.",
+        "Egy éjszakát hűtjük."
+      ]
     },
     {
       "id": "truffel_csoki",
@@ -8570,7 +9167,18 @@
           "20": 18500
         },
         "updated": "2026-12-14"
-      }
+      },
+      "type": "torta",
+      "seasons": [
+        "szilveszter",
+        "valentin"
+      ],
+      "steps": [
+        "Vékony kakaós piskótát sütünk, és tortakarika aljába tesszük.",
+        "A couverture-t a forró tejszínnel, a glükózzal és a vajjal trüffelkrémmé keverjük, majd rummal ízesítjük.",
+        "A krémet a piskótára öntjük, és egy éjszakát dermesztjük.",
+        "Kakaóval megszórva melegített késsel szeleteljük."
+      ]
     }
   ]
 }

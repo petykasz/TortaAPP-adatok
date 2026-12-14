@@ -937,6 +937,66 @@
       "package_size": 450,
       "package_price_huf": 1290,
       "allergens": []
+    },
+    {
+      "id": "eleszto",
+      "name": "Friss élesztő",
+      "category": "egyeb",
+      "unit": "g",
+      "package_size": 42,
+      "package_price_huf": 150,
+      "allergens": []
+    },
+    {
+      "id": "mezeskalacs_fuszer",
+      "name": "Mézeskalács fűszerkeverék",
+      "category": "aroma",
+      "unit": "g",
+      "package_size": 20,
+      "package_price_huf": 350,
+      "allergens": []
+    },
+    {
+      "id": "sajt_reszelt",
+      "name": "Reszelt sajt (trappista/ementáli)",
+      "category": "tejtermek",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 1190,
+      "allergens": [
+        "tej"
+      ]
+    },
+    {
+      "id": "leveles_teszta",
+      "name": "Leveles tészta (hűtött/fagyasztott)",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 990,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "reteslap",
+      "name": "Réteslap",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 400,
+      "package_price_huf": 1190,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "sutotok",
+      "name": "Sütőtök (sütve, pépesítve)",
+      "category": "gyumolcs",
+      "unit": "g",
+      "package_size": 1000,
+      "package_price_huf": 490,
+      "allergens": []
     }
   ],
   "allergen_note": "Allergének (gluten, tej, tojas, diofelek, foldimogyoro, szoja, szezam) a tipikus bolti termék alapján. Nyomokban előforduló allergéneket nem jelöl; a konkrét termék címkéje az irányadó."

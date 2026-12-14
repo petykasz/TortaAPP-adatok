@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "note": "start/end: MM-DD; ha end < start, az időszak átnyúlik az év végén. Mozgó ünnep: *_rule='easter' + *_offset_days a húsvétvasárnaphoz képest. Átfedésnél a nagyobb priority nyer. Az 'egesz_ev' nem időszak, csak azt jelzi, hogy nincs kiemelt szezonja.",
+  "seasons": [
+    {
+      "id": "karacsony",
+      "name": "Karácsony",
+      "start": "12-01",
+      "end": "12-26",
+      "highlight": "bejgli, mézeskalács, linzer, zserbó",
+      "theme": "karacsony",
+      "priority": 10
+    },
+    {
+      "id": "szilveszter",
+      "name": "Szilveszter és újév",
+      "start": "12-27",
+      "end": "01-02",
+      "highlight": "pogácsa, sós aprósütemények",
+      "theme": "szilveszter",
+      "priority": 9
+    },
+    {
+      "id": "farsang",
+      "name": "Farsang",
+      "start": "01-07",
+      "end_rule": "easter",
+      "end_offset_days": -47,
+      "highlight": "fánk, csöröge",
+      "theme": "farsang",
+      "priority": 7
+    },
+    {
+      "id": "valentin",
+      "name": "Valentin-nap",
+      "start": "02-07",
+      "end": "02-14",
+      "highlight": "szív alakú torták, vörös bársony",
+      "theme": "valentin",
+      "priority": 8
+    },
+    {
+      "id": "husvet",
+      "name": "Húsvét",
+      "start_rule": "easter",
+      "start_offset_days": -21,
+      "end_rule": "easter",
+      "end_offset_days": 1,
+      "highlight": "kalács, fonott kalács, répatorta",
+      "theme": "husvet",
+      "priority": 9
+    },
+    {
+      "id": "anyak_napja",
+      "name": "Anyák napja",
+      "start": "04-25",
+      "end": "05-10",
+      "highlight": "virágos és epres torták",
+      "theme": "anyak_napja",
+      "priority": 8
+    },
+    {
+      "id": "nyar",
+      "name": "Nyár és augusztus 20.",
+      "start": "06-01",
+      "end": "08-31",
+      "highlight": "gyümölcsös sütemények, Magyarország tortája",
+      "theme": "nyar",
+      "priority": 5
+    },
+    {
+      "id": "osz",
+      "name": "Ősz és Mikulás",
+      "start": "09-01",
+      "end": "12-06",
+      "highlight": "sütőtökös és almás sütemények",
+      "theme": "osz",
+      "priority": 5
+    }
+  ],
+  "easter_dates": {
+    "2026": "2026-04-05",
+    "2027": "2027-03-28",
+    "2028": "2028-04-16",
+    "2029": "2029-04-01",
+    "2030": "2030-04-21",
+    "2031": "2031-04-13",
+    "2032": "2032-03-28"
+  }
+}
