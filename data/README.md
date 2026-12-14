@@ -47,3 +47,18 @@ A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `ra
 - A receptmennyiségek szakmai becslések egy 22 cm-es, 8 cm magas tortára, nem konkrét forrásból másolt receptek.
 - Az alapanyagárak egy része (liszt, cukor, tojás, tej, olaj) 2026. decemberi bolti/KSH adat, a többi becslés. Az app úgyis a felhasználó saját vásárlási árát használja.
 - A "házi tortás" ársáv becslés (a cukrászdai ár kb. 75–90%-a), mert nincs nyilvános összesítő róla.
+
+## Tortaképek
+- `cakes[].image_url`: alapértelmezett kép a Wikimedia Commonsról (`Special:FilePath/...?width=800`, 800 px széles). Az app első letöltéskor gyorsítótárazza, és a felhasználó saját fotója felülírja.
+- `cakes[].image_credit`: "Szerző, licenc, Wikimedia Commons". CC BY / CC BY-SA képeknél ezt az appban meg kell jeleníteni.
+- `cakes[].image_source_page`, `cakes[].image_license`: a forrásoldal és a licenc (opcionális mezők).
+- `data/images.json`: a képek teljes listája szerzővel, licenccel és licenc URL-lel, valamint a `missing` lista. Ezekhez a tortákhoz nem találtunk olyan szabad licencű képet, ami tényleg az adott tortát ábrázolja, ezért ott `image_url = null`, és az app helyőrzőt mutat.
+
+## Tortánkénti piaci árak (2026-12-14 bővítés)
+- `cakes[].market_prices[]` új mezői: `source_id` (→ `market_prices.json` `sources[].id`), `type` (`egesz` = teljes torta ára adott szeletszámra, `szelet` = pultban mért szeletár, ekkor `slices = 1`), `note`.
+- `cakes[].market_summary` (új, opcionális):
+  - `source_count`: hány forrásból van ár,
+  - `whole_cake_price_per_slice`: {min, median, max} Ft/szelet a teljes tortás árakból,
+  - `shop_slice_price_median`: a pultban mért szeletárak mediánja (ez jellemzően drágább a teljes tortánál),
+  - `estimated_price_huf`: {"8","12","16","20"} becsült piaci ár, medián × szeletszám × méretfaktor (1,04 / 1,00 / 0,97 / 0,95), 100 Ft-ra kerekítve. Ha nincs teljes tortás ár, `null`.
+- A források 11 új cukrászdai árlistával bővültek (Budapest, Eger, Sopron, Székesfehérvár, Nyíregyháza, Kozármisleny, Zala megye). A Hoffer "-tól" árai induló árak, és 8 szeletre vannak felvéve. A Marján egész torta árai szeletár × 16.

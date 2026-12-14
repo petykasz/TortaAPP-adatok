@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "refresh_interval_days": 90,
   "refresh_note": "Negyedévente frissítendő: a sources[].url oldalakat újra kell nézni, a bands és a cakes.json market_prices értékeit új date mezővel felülírni.",
   "sources": [
@@ -71,6 +71,114 @@
       "city": "Országos",
       "accessed": "2026-12-13",
       "published": "2026-03-01"
+    },
+    {
+      "id": "ulveczki",
+      "name": "Ulveczki Kézműves Cukrászműhely – árlista (2025.09.01-től)",
+      "url": "http://www.ulveczkicukraszda.hu/arlista.pdf",
+      "type": "cukraszda",
+      "city": "n.a.",
+      "accessed": "2026-12-14",
+      "price_list_date": "2025-09"
+    },
+    {
+      "id": "tortusz",
+      "name": "Tortusz Cukrászda – klasszikus és vegán torták",
+      "url": "https://tortusz.hu/",
+      "type": "cukraszda",
+      "city": "n.a.",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "jegbufe",
+      "name": "Jégbüfé – árlista",
+      "url": "https://jegbufe.hu/arlista",
+      "type": "cukraszda",
+      "city": "Budapest",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "aranyalma",
+      "name": "Aranyalma Cukrászda – árlista (2026.02.01-től)",
+      "url": "https://aranyalmacukraszda.hu/wp-content/uploads/2026/02/Cukraszda-arlista-2026.02.01-tol.pdf",
+      "type": "cukraszda",
+      "city": "Székesfehérvár",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-02"
+    },
+    {
+      "id": "marjan",
+      "name": "Marján Cukrászda – árlista (2025.04.07-től)",
+      "url": "https://marjancukraszda.hu/arlista/",
+      "type": "cukraszda",
+      "city": "Eger",
+      "accessed": "2026-12-14",
+      "price_list_date": "2025-04"
+    },
+    {
+      "id": "nandori",
+      "name": "Nándori Cukrászda – árlista",
+      "url": "https://nandori.hu/arlista",
+      "type": "cukraszda",
+      "city": "Budapest",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-11"
+    },
+    {
+      "id": "gajdos",
+      "name": "Gajdos Cukrászda – torták",
+      "url": "http://gajdoscukraszda.hu/tortak/",
+      "type": "cukraszda",
+      "city": "Kozármisleny (Pécs)",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "hoffer",
+      "name": "Hoffer Cukrászda – torták (induló árak)",
+      "url": "https://www.hoffercukraszda.com/tort%C3%A1k-1",
+      "type": "cukraszda",
+      "city": "Sopron",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "szieszta",
+      "name": "Szieszta Cukrászda – torták",
+      "url": "https://hotelszieszta.hu/gasztronomia/szieszta-cukraszda/",
+      "type": "cukraszda",
+      "city": "Sopron",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "gero",
+      "name": "Gerő Cukrászda – webshop",
+      "url": "https://gerocukraszda.hu/rendeles/tortak/klasszikus-tortak/somloi-galuska-torta/",
+      "type": "cukraszda",
+      "city": "Nagykanizsa / Zalaegerszeg",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "mokka",
+      "name": "Mokka Cukrászda – torták",
+      "url": "http://mokkacukraszda.hu/termekek/tortak/12/page:5",
+      "type": "cukraszda",
+      "city": "Nyíregyháza",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
+    },
+    {
+      "id": "smankerli",
+      "name": "Smankerli – hagyományos sütemények (szeletár)",
+      "url": "https://www.smankerli.hu/hagyomanyos",
+      "type": "cukraszda",
+      "city": "Budapest",
+      "accessed": "2026-12-14",
+      "price_list_date": "2026-12"
     }
   ],
   "segments": [
@@ -398,5 +506,6 @@
         "aria"
       ]
     }
-  ]
+  ],
+  "cake_summary_note": "A cakes.json market_summary mezője tortánként: a teljes tortás árakból számolt Ft/szelet (min/medián/max), a pultban mért szeletár mediánja, és becsült ár 8/12/16/20 szeletre (medián × szelet × méretfaktor 1,04/1,00/0,97/0,95, 100 Ft-ra kerekítve)."
 }
