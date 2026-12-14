@@ -9,7 +9,10 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 250
+      "package_price_huf": 250,
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "liszt_retes",
@@ -17,7 +20,10 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 290
+      "package_price_huf": 290,
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "mandulaliszt",
@@ -25,7 +31,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 1290
+      "package_price_huf": 1290,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "kukoricakemenyito",
@@ -33,7 +42,8 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 250,
-      "package_price_huf": 450
+      "package_price_huf": 450,
+      "allergens": []
     },
     {
       "id": "sutopor",
@@ -41,7 +51,8 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 12,
-      "package_price_huf": 60
+      "package_price_huf": 60,
+      "allergens": []
     },
     {
       "id": "szodabikarbona",
@@ -49,7 +60,8 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 50,
-      "package_price_huf": 150
+      "package_price_huf": 150,
+      "allergens": []
     },
     {
       "id": "kakaopor",
@@ -57,7 +69,8 @@
       "category": "csokolade",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 890
+      "package_price_huf": 890,
+      "allergens": []
     },
     {
       "id": "pudingpor_vanilia",
@@ -65,7 +78,8 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 40,
-      "package_price_huf": 160
+      "package_price_huf": 160,
+      "allergens": []
     },
     {
       "id": "piskotatorta_keksz",
@@ -73,7 +87,10 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 450
+      "package_price_huf": 450,
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "babpiskota",
@@ -81,7 +98,11 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": [
+        "gluten",
+        "tojas"
+      ]
     },
     {
       "id": "oreo_keksz",
@@ -89,7 +110,11 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 154,
-      "package_price_huf": 650
+      "package_price_huf": 650,
+      "allergens": [
+        "gluten",
+        "szoja"
+      ]
     },
     {
       "id": "zabpehely",
@@ -97,7 +122,10 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 450
+      "package_price_huf": 450,
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "kristalycukor",
@@ -105,7 +133,8 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 320
+      "package_price_huf": 320,
+      "allergens": []
     },
     {
       "id": "porcukor",
@@ -113,7 +142,8 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 350
+      "package_price_huf": 350,
+      "allergens": []
     },
     {
       "id": "vaniliacukor",
@@ -121,7 +151,8 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 10,
-      "package_price_huf": 60
+      "package_price_huf": 60,
+      "allergens": []
     },
     {
       "id": "vanilia_rud",
@@ -129,7 +160,8 @@
       "category": "aroma",
       "unit": "db",
       "package_size": 1,
-      "package_price_huf": 1200
+      "package_price_huf": 1200,
+      "allergens": []
     },
     {
       "id": "vanilia_kivonat",
@@ -137,7 +169,8 @@
       "category": "aroma",
       "unit": "ml",
       "package_size": 50,
-      "package_price_huf": 1890
+      "package_price_huf": 1890,
+      "allergens": []
     },
     {
       "id": "mez",
@@ -145,7 +178,8 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 2400
+      "package_price_huf": 2400,
+      "allergens": []
     },
     {
       "id": "barna_cukor",
@@ -153,7 +187,8 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": []
     },
     {
       "id": "glukozszirup",
@@ -161,7 +196,8 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 1490
+      "package_price_huf": 1490,
+      "allergens": []
     },
     {
       "id": "tojas",
@@ -169,7 +205,10 @@
       "category": "tojas",
       "unit": "db",
       "package_size": 10,
-      "package_price_huf": 650
+      "package_price_huf": 650,
+      "allergens": [
+        "tojas"
+      ]
     },
     {
       "id": "vaj",
@@ -177,7 +216,10 @@
       "category": "zsiradek",
       "unit": "g",
       "package_size": 250,
-      "package_price_huf": 1150
+      "package_price_huf": 1150,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "margarin_sutes",
@@ -185,7 +227,8 @@
       "category": "zsiradek",
       "unit": "g",
       "package_size": 250,
-      "package_price_huf": 450
+      "package_price_huf": 450,
+      "allergens": []
     },
     {
       "id": "napraforgo_olaj",
@@ -193,7 +236,8 @@
       "category": "zsiradek",
       "unit": "ml",
       "package_size": 1000,
-      "package_price_huf": 850
+      "package_price_huf": 850,
+      "allergens": []
     },
     {
       "id": "tej",
@@ -201,7 +245,10 @@
       "category": "tejtermek",
       "unit": "ml",
       "package_size": 1000,
-      "package_price_huf": 330
+      "package_price_huf": 330,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "habtejszin",
@@ -209,7 +256,10 @@
       "category": "tejtermek",
       "unit": "ml",
       "package_size": 500,
-      "package_price_huf": 1100
+      "package_price_huf": 1100,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "tejfol",
@@ -217,7 +267,10 @@
       "category": "tejtermek",
       "unit": "g",
       "package_size": 330,
-      "package_price_huf": 520
+      "package_price_huf": 520,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "mascarpone",
@@ -225,7 +278,10 @@
       "category": "tejtermek",
       "unit": "g",
       "package_size": 250,
-      "package_price_huf": 1150
+      "package_price_huf": 1150,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "krem_sajt",
@@ -233,7 +289,10 @@
       "category": "tejtermek",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 990
+      "package_price_huf": 990,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "turo",
@@ -241,7 +300,10 @@
       "category": "tejtermek",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 1290
+      "package_price_huf": 1290,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "joghurt",
@@ -249,7 +311,10 @@
       "category": "tejtermek",
       "unit": "g",
       "package_size": 400,
-      "package_price_huf": 450
+      "package_price_huf": 450,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "etcsokolade",
@@ -257,7 +322,10 @@
       "category": "csokolade",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": [
+        "szoja"
+      ]
     },
     {
       "id": "tejcsokolade",
@@ -265,7 +333,11 @@
       "category": "csokolade",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 590
+      "package_price_huf": 590,
+      "allergens": [
+        "tej",
+        "szoja"
+      ]
     },
     {
       "id": "feher_csokolade",
@@ -273,7 +345,11 @@
       "category": "csokolade",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 650
+      "package_price_huf": 650,
+      "allergens": [
+        "tej",
+        "szoja"
+      ]
     },
     {
       "id": "couverture_et",
@@ -281,7 +357,10 @@
       "category": "csokolade",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 7500
+      "package_price_huf": 7500,
+      "allergens": [
+        "szoja"
+      ]
     },
     {
       "id": "mogyorokrem",
@@ -289,7 +368,12 @@
       "category": "csokolade",
       "unit": "g",
       "package_size": 400,
-      "package_price_huf": 1690
+      "package_price_huf": 1690,
+      "allergens": [
+        "diofelek",
+        "tej",
+        "szoja"
+      ]
     },
     {
       "id": "dio",
@@ -297,7 +381,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 1590
+      "package_price_huf": 1590,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "mogyoro",
@@ -305,7 +392,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 1290
+      "package_price_huf": 1290,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "mandula_szeletelt",
@@ -313,7 +403,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 890
+      "package_price_huf": 890,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "pisztacia",
@@ -321,7 +414,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 1990
+      "package_price_huf": 1990,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "pisztaciakrem",
@@ -329,7 +425,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 3490
+      "package_price_huf": 3490,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "mak_daralt",
@@ -337,7 +436,8 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": []
     },
     {
       "id": "kokuszreszelek",
@@ -345,7 +445,8 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 590
+      "package_price_huf": 590,
+      "allergens": []
     },
     {
       "id": "gesztenyepure",
@@ -353,7 +454,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 250,
-      "package_price_huf": 990
+      "package_price_huf": 990,
+      "allergens": []
     },
     {
       "id": "eper",
@@ -361,7 +463,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 1990
+      "package_price_huf": 1990,
+      "allergens": []
     },
     {
       "id": "malna",
@@ -369,7 +472,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 125,
-      "package_price_huf": 890
+      "package_price_huf": 890,
+      "allergens": []
     },
     {
       "id": "malna_fagyasztott",
@@ -377,7 +481,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 300,
-      "package_price_huf": 1290
+      "package_price_huf": 1290,
+      "allergens": []
     },
     {
       "id": "meggy_befott",
@@ -385,7 +490,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 350,
-      "package_price_huf": 890
+      "package_price_huf": 890,
+      "allergens": []
     },
     {
       "id": "baracklekvar",
@@ -393,7 +499,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 450,
-      "package_price_huf": 990
+      "package_price_huf": 990,
+      "allergens": []
     },
     {
       "id": "malnalekvar",
@@ -401,7 +508,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 450,
-      "package_price_huf": 1190
+      "package_price_huf": 1190,
+      "allergens": []
     },
     {
       "id": "citrom",
@@ -409,7 +517,8 @@
       "category": "gyumolcs",
       "unit": "db",
       "package_size": 1,
-      "package_price_huf": 150
+      "package_price_huf": 150,
+      "allergens": []
     },
     {
       "id": "narancs",
@@ -417,7 +526,8 @@
       "category": "gyumolcs",
       "unit": "db",
       "package_size": 1,
-      "package_price_huf": 150
+      "package_price_huf": 150,
+      "allergens": []
     },
     {
       "id": "alma",
@@ -425,7 +535,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 450
+      "package_price_huf": 450,
+      "allergens": []
     },
     {
       "id": "sargarepa",
@@ -433,7 +544,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 350
+      "package_price_huf": 350,
+      "allergens": []
     },
     {
       "id": "banan",
@@ -441,7 +553,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 650
+      "package_price_huf": 650,
+      "allergens": []
     },
     {
       "id": "aszalt_szolo",
@@ -449,7 +562,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 590
+      "package_price_huf": 590,
+      "allergens": []
     },
     {
       "id": "vegyes_gyumolcs",
@@ -457,7 +571,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 1990
+      "package_price_huf": 1990,
+      "allergens": []
     },
     {
       "id": "zselatin_lap",
@@ -465,7 +580,8 @@
       "category": "zselatin_sures",
       "unit": "db",
       "package_size": 12,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": []
     },
     {
       "id": "zselatin_por",
@@ -473,7 +589,8 @@
       "category": "zselatin_sures",
       "unit": "g",
       "package_size": 20,
-      "package_price_huf": 290
+      "package_price_huf": 290,
+      "allergens": []
     },
     {
       "id": "tortazsele",
@@ -481,7 +598,8 @@
       "category": "zselatin_sures",
       "unit": "g",
       "package_size": 12,
-      "package_price_huf": 120
+      "package_price_huf": 120,
+      "allergens": []
     },
     {
       "id": "habfixalo",
@@ -489,7 +607,8 @@
       "category": "zselatin_sures",
       "unit": "g",
       "package_size": 10,
-      "package_price_huf": 120
+      "package_price_huf": 120,
+      "allergens": []
     },
     {
       "id": "rum",
@@ -497,7 +616,8 @@
       "category": "aroma",
       "unit": "ml",
       "package_size": 500,
-      "package_price_huf": 2490
+      "package_price_huf": 2490,
+      "allergens": []
     },
     {
       "id": "rumaroma",
@@ -505,7 +625,8 @@
       "category": "aroma",
       "unit": "ml",
       "package_size": 38,
-      "package_price_huf": 150
+      "package_price_huf": 150,
+      "allergens": []
     },
     {
       "id": "kave_instant",
@@ -513,7 +634,8 @@
       "category": "aroma",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 1490
+      "package_price_huf": 1490,
+      "allergens": []
     },
     {
       "id": "kave_eszpresszo",
@@ -521,7 +643,8 @@
       "category": "aroma",
       "unit": "ml",
       "package_size": 1000,
-      "package_price_huf": 1200
+      "package_price_huf": 1200,
+      "allergens": []
     },
     {
       "id": "fahej",
@@ -529,7 +652,8 @@
       "category": "aroma",
       "unit": "g",
       "package_size": 20,
-      "package_price_huf": 250
+      "package_price_huf": 250,
+      "allergens": []
     },
     {
       "id": "so",
@@ -537,7 +661,8 @@
       "category": "egyeb",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 150
+      "package_price_huf": 150,
+      "allergens": []
     },
     {
       "id": "etelfestek_gel",
@@ -545,7 +670,8 @@
       "category": "egyeb",
       "unit": "g",
       "package_size": 20,
-      "package_price_huf": 990
+      "package_price_huf": 990,
+      "allergens": []
     },
     {
       "id": "marcipan",
@@ -553,7 +679,10 @@
       "category": "egyeb",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 1290
+      "package_price_huf": 1290,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "fondant_feher",
@@ -561,7 +690,8 @@
       "category": "egyeb",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 3990
+      "package_price_huf": 3990,
+      "allergens": []
     },
     {
       "id": "tojasfeherje_por",
@@ -569,7 +699,10 @@
       "category": "tojas",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 1990
+      "package_price_huf": 1990,
+      "allergens": [
+        "tojas"
+      ]
     },
     {
       "id": "cukorgyongy",
@@ -577,7 +710,8 @@
       "category": "egyeb",
       "unit": "g",
       "package_size": 80,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": []
     },
     {
       "id": "gumicukor",
@@ -585,7 +719,8 @@
       "category": "egyeb",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": []
     },
     {
       "id": "ostyakep_a4",
@@ -593,7 +728,8 @@
       "category": "egyeb",
       "unit": "db",
       "package_size": 1,
-      "package_price_huf": 1500
+      "package_price_huf": 1500,
+      "allergens": []
     },
     {
       "id": "arany_fust",
@@ -601,7 +737,8 @@
       "category": "egyeb",
       "unit": "g",
       "package_size": 2,
-      "package_price_huf": 1990
+      "package_price_huf": 1990,
+      "allergens": []
     },
     {
       "id": "tejszinhab_spray",
@@ -609,7 +746,8 @@
       "category": "tejtermek",
       "unit": "ml",
       "package_size": 1000,
-      "package_price_huf": 1590
+      "package_price_huf": 1590,
+      "allergens": []
     },
     {
       "id": "karamell_tejkaramell",
@@ -617,7 +755,10 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 400,
-      "package_price_huf": 1290
+      "package_price_huf": 1290,
+      "allergens": [
+        "tej"
+      ]
     },
     {
       "id": "buzadara",
@@ -625,7 +766,10 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 350
+      "package_price_huf": 350,
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "mango_pure",
@@ -633,7 +777,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 2490
+      "package_price_huf": 2490,
+      "allergens": []
     },
     {
       "id": "maracuja_pure",
@@ -641,7 +786,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 3490
+      "package_price_huf": 3490,
+      "allergens": []
     },
     {
       "id": "lotus_keksz",
@@ -649,7 +795,11 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 250,
-      "package_price_huf": 1090
+      "package_price_huf": 1090,
+      "allergens": [
+        "gluten",
+        "szoja"
+      ]
     },
     {
       "id": "lotus_krem",
@@ -657,7 +807,11 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 400,
-      "package_price_huf": 1990
+      "package_price_huf": 1990,
+      "allergens": [
+        "gluten",
+        "szoja"
+      ]
     },
     {
       "id": "kokusztej",
@@ -665,7 +819,8 @@
       "category": "tejtermek",
       "unit": "ml",
       "package_size": 400,
-      "package_price_huf": 790
+      "package_price_huf": 790,
+      "allergens": []
     },
     {
       "id": "kokuszolaj",
@@ -673,7 +828,8 @@
       "category": "zsiradek",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 2490
+      "package_price_huf": 2490,
+      "allergens": []
     },
     {
       "id": "zabital",
@@ -681,7 +837,10 @@
       "category": "tejtermek",
       "unit": "ml",
       "package_size": 1000,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "foldimogyoro",
@@ -689,7 +848,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 690
+      "package_price_huf": 690,
+      "allergens": [
+        "foldimogyoro"
+      ]
     },
     {
       "id": "mandula_egesz",
@@ -697,7 +859,10 @@
       "category": "dio_mag",
       "unit": "g",
       "package_size": 200,
-      "package_price_huf": 1690
+      "package_price_huf": 1690,
+      "allergens": [
+        "diofelek"
+      ]
     },
     {
       "id": "szilva",
@@ -705,7 +870,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 1000,
-      "package_price_huf": 790
+      "package_price_huf": 790,
+      "allergens": []
     },
     {
       "id": "szilvalekvar",
@@ -713,7 +879,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 450,
-      "package_price_huf": 1190
+      "package_price_huf": 1190,
+      "allergens": []
     },
     {
       "id": "meggy_fagyasztott",
@@ -721,7 +888,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 450,
-      "package_price_huf": 1490
+      "package_price_huf": 1490,
+      "allergens": []
     },
     {
       "id": "ostyalap",
@@ -729,7 +897,10 @@
       "category": "szaraz",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 490
+      "package_price_huf": 490,
+      "allergens": [
+        "gluten"
+      ]
     },
     {
       "id": "narancshej_kandirozott",
@@ -737,7 +908,8 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 890
+      "package_price_huf": 890,
+      "allergens": []
     },
     {
       "id": "kakaovaj",
@@ -745,7 +917,8 @@
       "category": "csokolade",
       "unit": "g",
       "package_size": 100,
-      "package_price_huf": 1990
+      "package_price_huf": 1990,
+      "allergens": []
     },
     {
       "id": "erythrit",
@@ -753,7 +926,8 @@
       "category": "edesito",
       "unit": "g",
       "package_size": 500,
-      "package_price_huf": 2490
+      "package_price_huf": 2490,
+      "allergens": []
     },
     {
       "id": "eper_fagyasztott",
@@ -761,7 +935,9 @@
       "category": "gyumolcs",
       "unit": "g",
       "package_size": 450,
-      "package_price_huf": 1290
+      "package_price_huf": 1290,
+      "allergens": []
     }
-  ]
+  ],
+  "allergen_note": "Allergének (gluten, tej, tojas, diofelek, foldimogyoro, szoja, szezam) a tipikus bolti termék alapján. Nyomokban előforduló allergéneket nem jelöl; a konkrét termék címkéje az irányadó."
 }
