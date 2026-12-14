@@ -80,7 +80,8 @@
       "category": "figura",
       "unit": "db",
       "unit_price_huf": 1500,
-      "labor_minutes_per_unit": 2
+      "labor_minutes_per_unit": 2,
+      "allergens": []
     },
     {
       "id": "figura_3d_formatorta",
@@ -222,7 +223,12 @@
       "unit_price_huf": 350,
       "labor_minutes_per_unit": 0,
       "market_price_huf": 631,
-      "market_source": "https://forma-torta.hu/egyedi-torta"
+      "market_source": "https://forma-torta.hu/egyedi-torta",
+      "allergens": [
+        "diofelek",
+        "tojas",
+        "tej"
+      ]
     },
     {
       "id": "csoki_drip",
@@ -364,7 +370,12 @@
       "category": "csokoladedisz",
       "unit": "csomag",
       "unit_price_huf": 500,
-      "labor_minutes_per_unit": 5
+      "labor_minutes_per_unit": 5,
+      "allergens": [
+        "gluten",
+        "tej",
+        "szoja"
+      ]
     },
     {
       "id": "royal_icing",
@@ -552,7 +563,8 @@
       "category": "virag",
       "unit": "szett",
       "unit_price_huf": 2500,
-      "labor_minutes_per_unit": 15
+      "labor_minutes_per_unit": 15,
+      "allergens": []
     },
     {
       "id": "szaritott_virag",
@@ -560,7 +572,8 @@
       "category": "virag",
       "unit": "szett",
       "unit_price_huf": 1800,
-      "labor_minutes_per_unit": 10
+      "labor_minutes_per_unit": 10,
+      "allergens": []
     },
     {
       "id": "friss_bogyos",
@@ -714,7 +727,8 @@
       "unit_price_huf": 700,
       "labor_minutes_per_unit": 5,
       "market_price_huf": 1521,
-      "market_source": "https://forma-torta.hu/egyedi-torta"
+      "market_source": "https://forma-torta.hu/egyedi-torta",
+      "allergens": []
     },
     {
       "id": "cukorlap_kep",
@@ -722,7 +736,8 @@
       "category": "felirat_topper",
       "unit": "db",
       "unit_price_huf": 2200,
-      "labor_minutes_per_unit": 10
+      "labor_minutes_per_unit": 10,
+      "allergens": []
     },
     {
       "id": "topper_akril",
@@ -730,7 +745,8 @@
       "category": "felirat_topper",
       "unit": "db",
       "unit_price_huf": 2500,
-      "labor_minutes_per_unit": 2
+      "labor_minutes_per_unit": 2,
+      "allergens": []
     },
     {
       "id": "topper_papir",
@@ -738,7 +754,8 @@
       "category": "felirat_topper",
       "unit": "db",
       "unit_price_huf": 600,
-      "labor_minutes_per_unit": 10
+      "labor_minutes_per_unit": 10,
+      "allergens": []
     },
     {
       "id": "tortafelirat_tabla",
@@ -764,7 +781,8 @@
       "unit_price_huf": 500,
       "labor_minutes_per_unit": 0,
       "market_price_huf": 1000,
-      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf"
+      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf",
+      "allergens": []
     },
     {
       "id": "szalgyertya",
@@ -774,7 +792,8 @@
       "unit_price_huf": 400,
       "labor_minutes_per_unit": 0,
       "market_price_huf": 1000,
-      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf"
+      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf",
+      "allergens": []
     },
     {
       "id": "tortatuzijatek",
@@ -784,7 +803,8 @@
       "unit_price_huf": 500,
       "labor_minutes_per_unit": 0,
       "market_price_huf": 1000,
-      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf"
+      "market_source": "https://ariahotelbudapest.com/download/Tortabrossra_2025.pdf",
+      "allergens": []
     },
     {
       "id": "tortacsipke",
@@ -792,7 +812,8 @@
       "category": "egyeb",
       "unit": "torta",
       "unit_price_huf": 1240,
-      "labor_minutes_per_unit": 40
+      "labor_minutes_per_unit": 40,
+      "allergens": []
     },
     {
       "id": "izomalt_disz",
@@ -800,7 +821,8 @@
       "category": "egyeb",
       "unit": "torta",
       "unit_price_huf": 660,
-      "labor_minutes_per_unit": 40
+      "labor_minutes_per_unit": 40,
+      "allergens": []
     },
     {
       "id": "buborek_gombok",
@@ -808,7 +830,8 @@
       "category": "egyeb",
       "unit": "szett",
       "unit_price_huf": 600,
-      "labor_minutes_per_unit": 30
+      "labor_minutes_per_unit": 30,
+      "allergens": []
     },
     {
       "id": "gofri_ostyapapir_vitorla",
@@ -816,7 +839,8 @@
       "category": "egyeb",
       "unit": "szett",
       "unit_price_huf": 900,
-      "labor_minutes_per_unit": 20
+      "labor_minutes_per_unit": 20,
+      "allergens": []
     },
     {
       "id": "airbrush",
@@ -824,7 +848,8 @@
       "category": "egyeb",
       "unit": "torta",
       "unit_price_huf": 410,
-      "labor_minutes_per_unit": 20
+      "labor_minutes_per_unit": 20,
+      "allergens": []
     },
     {
       "id": "tobbemeletes_tamaszok",
@@ -832,7 +857,8 @@
       "category": "egyeb",
       "unit": "emelet",
       "unit_price_huf": 600,
-      "labor_minutes_per_unit": 20
+      "labor_minutes_per_unit": 20,
+      "allergens": []
     },
     {
       "id": "fa_tortatal",
@@ -840,7 +866,8 @@
       "category": "egyeb",
       "unit": "db",
       "unit_price_huf": 800,
-      "labor_minutes_per_unit": 5
+      "labor_minutes_per_unit": 5,
+      "allergens": []
     }
   ]
 }

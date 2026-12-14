@@ -62,3 +62,8 @@ A dinamikus (online) frissítéshez az app közvetlenül le tudja tölteni a `ra
   - `shop_slice_price_median`: a pultban mért szeletárak mediánja (ez jellemzően drágább a teljes tortánál),
   - `estimated_price_huf`: {"8","10","12","16","20"} becsült piaci ár, medián × szeletszám × méretfaktor (1,04 / 1,02 / 1,00 / 0,97 / 0,95), 100 Ft-ra kerekítve. Ha nincs teljes tortás ár, `null`.
 - A források 11 új cukrászdai árlistával bővültek (Budapest, Eger, Sopron, Székesfehérvár, Nyíregyháza, Kozármisleny, Zala megye). A Hoffer "-tól" árai induló árak, és 8 szeletre vannak felvéve. A Marján egész torta árai szeletár × 16.
+
+## Allergének
+- `ingredients[].allergens`: lista ezekből: `gluten`, `tej`, `tojas`, `diofelek`, `foldimogyoro`, `szoja`, `szezam`. Üres lista = nincs fő allergén. A tipikus bolti terméket veszi alapul, a nyomokban előforduló allergéneket nem jelöli.
+- `decorations[].allergens`: csak a recept nélküli (vásárolt) díszeknél. A recept alapú díszek allergénjeit az app az összetevőkből számolja.
+- A torta allergénjei = az összetevők és a kiválasztott díszek allergénjeinek uniója.
