@@ -9422,6 +9422,150 @@
         "Befejezés: 45 °C-os glazúrral bevonjuk, hőlégfúvóval kiformázzuk, 14 szeletre vágjuk. Tejszínhabbal, fehércsokoládé tollal és darált nyers tökmaggal díszítjük."
       ],
       "source": "https://www.cukraszat.net/component/phocadownload/category/12-magyarorszag-tortaja-2016?download=45:magyarorszag-tortaja-2016-recept"
+    },
+    {
+      "id": "oroszkrem_videos",
+      "name": "Oroszkrém torta (videós recept)",
+      "category": "klasszikus_magyar",
+      "description": "Klasszikus oroszkrém torta rumos mazsolával és kandírozott citrushéjjal, tejszínhabos-mandulás bevonattal. 22 cm-es tortára.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 16,
+      "base_height_cm": 10,
+      "prep_minutes": 240,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "tortaforma_22",
+        "tortakarika_allithato",
+        "kenoles_spatula",
+        "habzsak_csorek",
+        "merleg",
+        "szitak_tal",
+        "tortakarton_doboz",
+        "hutoszekreny"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 7,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 145,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 145,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 10,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 500,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 3,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 150,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "kukoricakemenyito",
+          "amount": 40,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "aszalt_szolo",
+          "amount": 120,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "rum",
+          "amount": 30,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "narancshej_kandirozott",
+          "amount": 65,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "zselatin_por",
+          "amount": 10,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 400,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 300,
+          "part": "Díszítés"
+        },
+        {
+          "ingredient_id": "mandula_szeletelt",
+          "amount": 100,
+          "part": "Díszítés"
+        },
+        {
+          "ingredient_id": "narancshej_kandirozott",
+          "amount": 20,
+          "part": "Díszítés"
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 20,
+          "part": "Díszítés"
+        }
+      ],
+      "market_prices": [],
+      "image_source_page": null,
+      "image_license": null,
+      "market_summary": {
+        "source_count": 7,
+        "whole_cake_price_per_slice": {
+          "min": 770,
+          "median": 916,
+          "max": 1300
+        },
+        "shop_slice_price_median": null,
+        "estimated_price_huf": {
+          "8": 7600,
+          "10": 9300,
+          "12": 11000,
+          "16": 14200,
+          "20": 17400
+        },
+        "updated": "2026-12-14",
+        "estimate_basis": "A piaci ár a klasszikus oroszkrém tortáé (oroszkrem), mert ugyanaz a torta, csak más recept."
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "A mazsolát előző este rumba áztatjuk.",
+        "Piskóta: a tojásokat a cukorral és a vaníliás cukorral sűrű habbá verjük, óvatosan beleforgatjuk a lisztet (a sütőpor elhagyható). 22 cm-es formában 170 °C-on kb. 30–35 percig sütjük, kihűtjük, és három lapra vágjuk.",
+        "Krém: a tejet a tojássárgájával, a cukorral és a kukoricakeményítővel sűrű krémmé főzzük, folpackkal letakarva kihűtjük.",
+        "A zselatint 60 ml hideg vízben beáztatjuk, felolvasztjuk, és a kihűlt krémbe keverjük. Hozzáadjuk a lecsepegtetett mazsolát és a kandírozott héjat, végül beleforgatjuk a 4 dl felvert habtejszínt.",
+        "Összeállítás: tortakarikában a piskótalapokat a krémmel rétegezzük (lap, krém, lap, krém, lap), és legalább 4 órára, inkább egy éjszakára hűtőbe tesszük.",
+        "Díszítés: a 3 dl felvert habtejszínnel bevonjuk, az oldalát pirított szeletelt mandulával szórjuk, a tetejét kandírozott citrushéjjal és csokiforgáccsal díszítjük."
+      ],
+      "source": "https://youtu.be/Qs-fMzNb7TE"
     }
   ]
 }
