@@ -927,7 +927,8 @@
       "unit": "g",
       "package_size": 500,
       "package_price_huf": 2490,
-      "allergens": []
+      "allergens": [],
+      "sweetness": 0.7
     },
     {
       "id": "eper_fagyasztott",
@@ -997,6 +998,35 @@
       "package_size": 1000,
       "package_price_huf": 490,
       "allergens": []
+    },
+    {
+      "id": "tokmagolaj",
+      "name": "Tökmagolaj",
+      "category": "zsiradek",
+      "unit": "ml",
+      "package_size": 250,
+      "package_price_huf": 2990,
+      "allergens": []
+    },
+    {
+      "id": "tokmag",
+      "name": "Tökmag (hántolt)",
+      "category": "dio_mag",
+      "unit": "g",
+      "package_size": 200,
+      "package_price_huf": 1590,
+      "allergens": []
+    },
+    {
+      "id": "edesitoszer",
+      "name": "Édesítőszer (eritrit-stevia keverék, 1:2)",
+      "category": "edesito",
+      "unit": "g",
+      "package_size": 500,
+      "package_price_huf": 2990,
+      "allergens": [],
+      "sweetness": 2.0,
+      "sweetness_note": "A sweetness a kristálycukorhoz viszonyított édesítőerő: 2.0 = feleannyi kell belőle. Tiszta eritrit kb. 0.7 (kb. 1,4-szer annyi kell), a boltban kapható keverékek 1:1 (1.0), 1:2 (2.0) vagy 1:4 (4.0, pl. Dia-Wellness 1:4) arányúak; a csomagon lévő arányt érdemes beállítani. Porcukor helyett is használható, ha porítjuk."
     }
   ],
   "allergen_note": "Allergének (gluten, tej, tojas, diofelek, foldimogyoro, szoja, szezam) a tipikus bolti termék alapján. Nyomokban előforduló allergéneket nem jelöl; a konkrét termék címkéje az irányadó."
