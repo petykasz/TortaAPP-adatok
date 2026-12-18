@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "price_note": "Tájékoztató bolti árak (2026. dec., Tesco/Auchan/Aldi/Lidl szint, KSH átlagok alapján, részben becslés). A felhasználó a saját vásárlásával felülírja.",
   "ingredients": [
     {
@@ -79,6 +79,15 @@
       "unit": "g",
       "package_size": 40,
       "package_price_huf": 160,
+      "allergens": []
+    },
+    {
+      "id": "pudingpor_csokolade",
+      "name": "Csokoládés pudingpor",
+      "category": "szaraz",
+      "unit": "g",
+      "package_size": 40,
+      "package_price_huf": 170,
       "allergens": []
     },
     {
@@ -371,6 +380,18 @@
       "package_price_huf": 1690,
       "allergens": [
         "diofelek",
+        "tej",
+        "szoja"
+      ]
+    },
+    {
+      "id": "kinder_csokolade",
+      "name": "Kinder csokoládé",
+      "category": "csokolade",
+      "unit": "g",
+      "package_size": 100,
+      "package_price_huf": 790,
+      "allergens": [
         "tej",
         "szoja"
       ]
