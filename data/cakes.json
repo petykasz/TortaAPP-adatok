@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "base_note": "Az összetevők a 12 szeletes, 20 cm átmérőjű, 8 cm magas alapméretre vonatkoznak (méretek: 8 sz. 16 cm, 10 sz. 18 cm, 12 sz. 20 cm, 16 sz. 22 cm, 20 sz. 24 cm).",
   "cakes": [
     {
@@ -9566,6 +9566,142 @@
         "Díszítés: a 3 dl felvert habtejszínnel bevonjuk, az oldalát pirított szeletelt mandulával szórjuk, a tetejét kandírozott citrushéjjal és csokiforgáccsal díszítjük."
       ],
       "source": "https://youtu.be/Qs-fMzNb7TE"
+    },
+    {
+      "id": "kinder_torta",
+      "name": "Kinder torta",
+      "category": "mousse_premium",
+      "description": "Kakaós piskóta, ét- és fehércsokis habos krém, Kinder csokis-Nutellás bevonat. Petykas saját, kézzel írt receptje; a 20 cm-es forma becslés.",
+      "image_url": null,
+      "image_credit": null,
+      "base_slices": 12,
+      "base_height_cm": 8,
+      "prep_minutes": 240,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "tortakarika_allithato",
+        "homero",
+        "acetatfolia",
+        "kenoles_spatula",
+        "merleg",
+        "tortakarton_doboz",
+        "hutoszekreny"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 80,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 20,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 4,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 90,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 45,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 2,
+          "part": "Piskóta"
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 8,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 150,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "feher_csokolade",
+          "amount": 150,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "zselatin_por",
+          "amount": 15,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 500,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "kinder_csokolade",
+          "amount": 150,
+          "part": "Bevonó"
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 50,
+          "part": "Bevonó"
+        },
+        {
+          "ingredient_id": "mogyorokrem",
+          "amount": 30,
+          "part": "Bevonó"
+        },
+        {
+          "ingredient_id": "habtejszin",
+          "amount": 200,
+          "part": "Bevonó"
+        }
+      ],
+      "market_prices": [],
+      "image_source_page": null,
+      "image_license": null,
+      "market_summary": {
+        "source_count": 7,
+        "whole_cake_price_per_slice": {
+          "min": 838,
+          "median": 950,
+          "max": 1658
+        },
+        "shop_slice_price_median": 1660,
+        "estimated_price_huf": {
+          "8": 7900,
+          "10": 9700,
+          "12": 11400,
+          "16": 14700,
+          "20": 18000
+        },
+        "updated": "2026-12-14",
+        "estimate_basis": "A piaci ár a hasonló csokoládé mousse tortáké (tripla_csoki_mousse), Kinder tortára külön árat még nem gyűjtöttünk."
+      },
+      "type": "torta",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "steps": [
+        "Piskóta: a tojásokat a cukorral habosra verjük, hozzáadjuk az olajat, majd beleforgatjuk az átszitált lisztet, kakaót és sütőport. Sütőpapírral bélelt formában 2-3 lapnak elegendő tésztát sütünk, lapokként kb. 20-30 percig (vagy egyben, és utána vágjuk lapokra). Kihűtjük.",
+        "Krém: a zselatint 75 g hideg vízbe szórjuk és beáztatjuk. A 100 g kristálycukrot 50 g vízzel 118 °C-ig főzzük, és vékony sugárban a habosra vert 8 tojássárgájához (M-es; L-esből 7) adjuk, majd kihűlésig verjük.",
+        "Az étcsokit és a fehércsokit külön felolvasztjuk, a zselatint is felolvasztjuk. A tojássárgájás habba keverjük a csokikat és a zselatint, végül beleforgatjuk a 5 dl lágy habbá vert tejszínt.",
+        "Összeállítás: tortakarikában (acetátfóliával) a piskótalapokat a krémmel rétegezzük, és legalább 4 órára, inkább egy éjszakára hűtőbe tesszük.",
+        "Bevonó: a 2 dl tejszínt felforrósítjuk, ráöntjük a feldarabolt Kinder csokira és az étcsokira, simára keverjük, hozzáadjuk a 2 ek Nutellát. Langyosra hűtve a dermedt tortára öntjük."
+      ]
     }
   ]
 }

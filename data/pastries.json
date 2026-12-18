@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "note": "Sütemények. A mennyiségek a yield.base_* alapadagra vonatkoznak; másik adag: amount × options[].factor. market_summary.price_per_piece: egy darab (rúd/szelet/db/adag) piaci ára; a kg-os árakat a base_weight_g / base_pieces darabsúllyal számoltuk át; a 'bolti' típusú árak nincsenek a mediánban.",
   "pastries": [
     {
@@ -4798,6 +4798,195 @@
       },
       "image_source_page": "https://commons.wikimedia.org/wiki/File:Cheese_straws_-_Skipton%2C_North_Yorkshire%2C_England_-_DSC01040.jpg",
       "image_license": "CC0"
+    },
+    {
+      "id": "meteres_kalacs",
+      "name": "Méteres kalács",
+      "type": "sutemeny",
+      "category": "szeletes",
+      "seasons": [
+        "egesz_ev"
+      ],
+      "description": "Vaníliás és kakaós piskótacsíkok pudingos vajkrémmel rúddá rakva, csokimázzal. Petykas saját, kézzel írt receptje, 4 rúdhoz.",
+      "image_url": null,
+      "image_credit": null,
+      "prep_minutes": 240,
+      "default_tool_ids": [
+        "robotgep",
+        "suto",
+        "kenoles_spatula",
+        "merleg",
+        "szitak_tal",
+        "hutoszekreny"
+      ],
+      "yield": {
+        "base_unit": "rud",
+        "base_label": "4 rúd",
+        "base_pieces": 4,
+        "base_weight_g": 4800,
+        "options": [
+          {
+            "id": "1rud",
+            "name": "1 rúd",
+            "factor": 0.25,
+            "pieces": 1
+          },
+          {
+            "id": "2rud",
+            "name": "2 rúd",
+            "factor": 0.5,
+            "pieces": 2
+          },
+          {
+            "id": "4rud",
+            "name": "4 rúd",
+            "factor": 1,
+            "pieces": 4
+          },
+          {
+            "id": "8rud",
+            "name": "8 rúd",
+            "factor": 2,
+            "pieces": 8
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "ingredient_id": "tojas",
+          "amount": 6,
+          "part": "Vaníliás tészta"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200,
+          "part": "Vaníliás tészta"
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 350,
+          "part": "Vaníliás tészta"
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 150,
+          "part": "Vaníliás tészta"
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 150,
+          "part": "Vaníliás tészta"
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 12,
+          "part": "Vaníliás tészta"
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 10,
+          "part": "Vaníliás tészta"
+        },
+        {
+          "ingredient_id": "tojas",
+          "amount": 6,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 200,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "liszt_bl55",
+          "amount": 350,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 150,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "napraforgo_olaj",
+          "amount": 150,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "sutopor",
+          "amount": 12,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "vaniliacukor",
+          "amount": 10,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 20,
+          "part": "Kakaós tészta"
+        },
+        {
+          "ingredient_id": "pudingpor_vanilia",
+          "amount": 80,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "pudingpor_csokolade",
+          "amount": 80,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 1200,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 500,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "porcukor",
+          "amount": 400,
+          "part": "Krém"
+        },
+        {
+          "ingredient_id": "tej",
+          "amount": 200,
+          "part": "Máz"
+        },
+        {
+          "ingredient_id": "kakaopor",
+          "amount": 100,
+          "part": "Máz"
+        },
+        {
+          "ingredient_id": "kristalycukor",
+          "amount": 100,
+          "part": "Máz"
+        },
+        {
+          "ingredient_id": "etcsokolade",
+          "amount": 50,
+          "part": "Máz"
+        },
+        {
+          "ingredient_id": "vaj",
+          "amount": 250,
+          "part": "Máz"
+        }
+      ],
+      "steps": [
+        "Tészta: a tojásokat a cukorral és a vaníliás cukorral habosra verjük, hozzáadjuk a tejet és az olajat, majd a sütőporos lisztet. Ebből az adagból kettőt sütünk: az egyik vaníliás marad, a másikba 2 ek holland kakaót keverünk.",
+        "Mindkét adagot sütőpapíros tepsiben 170 °C-on kb. 30 percig sütjük, kihűtjük, majd hosszanti csíkokra vágjuk.",
+        "Krém: a 4 csomag pudingot (2 vaníliás, 2 csokis, vagy ízlés szerint) az 1,2 l tejjel sűrűre főzzük, letakarva teljesen kihűtjük. Az 50 dkg vajat a 40 dkg porcukorral habosra keverjük, és kanalanként hozzáadjuk a kihűlt pudingot.",
+        "Összeállítás: a vaníliás és kakaós csíkokat felváltva, krémmel összeragasztva 4 rúddá rakjuk, kívülről is vékonyan bekenjük krémmel, és hűtőben megdermesztjük.",
+        "Máz: a 2 dl tejet a kakaóval és a cukorral felforraljuk, levesszük a tűzről, belekeverjük az étcsokit és a vajat. Kicsit hűlni hagyjuk, majd a rudakat bevonjuk vele. Szeletelés előtt legalább 2 órát hűtjük."
+      ],
+      "market_prices": [],
+      "market_summary": null
     }
   ]
 }
